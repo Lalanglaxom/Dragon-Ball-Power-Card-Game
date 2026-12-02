@@ -20,19 +20,19 @@ func _on_gui_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton:
 		if event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
 			if !isSelect:
-				Global.faux_cards_chosen.append(card2d)
-				if Global.faux_cards_chosen.size() > 2:
-					Global.faux_cards_chosen.erase(Global.faux_cards_chosen[0])
-				Global.faux_chosen.emit(self)
+				Utility.faux_cards_chosen.append(card2d)
+				if Utility.faux_cards_chosen.size() > 2:
+					Utility.faux_cards_chosen.erase(Utility.faux_cards_chosen[0])
+				Utility.faux_chosen.emit(self)
 				
 			
 			else:
-				Global.faux_cards_chosen.erase(card2d)
-				Global.faux_chosen.emit(self)
+				Utility.faux_cards_chosen.erase(card2d)
+				Utility.faux_chosen.emit(self)
 			
-			Global.faux_id_chosen.clear()
-			for card in Global.faux_cards_chosen:
-				Global.faux_id_chosen.append(card.card_data.id)
+			Utility.faux_id_chosen.clear()
+			for card in Utility.faux_cards_chosen:
+				Utility.faux_id_chosen.append(card.card_data.id)
 
 
 func _on_mouse_entered() -> void:

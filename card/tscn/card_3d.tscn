@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://bktr32a4r1ojo"]
+
+[ext_resource type="Script" uid="uid://cmfgl1h8jab5s" path="res://card/script/card_3d.gd" id="1_ixhj2"]
+[ext_resource type="Texture2D" uid="uid://biey7dhkm2mpk" path="res://card/battle/image/battle_Ikuyo_Kita.png" id="2_ixhj2"]
+[ext_resource type="Texture2D" uid="uid://bpmpexkxhvyap" path="res://card/back.png" id="3_ixhj2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5tc7q"]
+size = Vector3(1, 0.01, 1.4)
+
+[sub_resource type="Animation" id="Animation_thnju"]
+length = 0.001
+
+[sub_resource type="Animation" id="Animation_ixhj2"]
+resource_name = "flip_down"
+
+[sub_resource type="Animation" id="Animation_fsas2"]
+resource_name = "flip_up"
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_thnju"]
+_data = {
+&"RESET": SubResource("Animation_thnju"),
+&"flip_down": SubResource("Animation_ixhj2"),
+&"flip_up": SubResource("Animation_fsas2")
+}
+
+[node name="Card3D" type="Area3D" unique_id=416573849]
+script = ExtResource("1_ixhj2")
+
+[node name="Front" type="Sprite3D" parent="." unique_id=473156784]
+transform = Transform3D(0.135, 0, 0, 0, -5.9010374e-09, 0.135, 0, -0.135, -5.9010374e-09, 0, 0, 0)
+double_sided = false
+texture = ExtResource("2_ixhj2")
+region_rect = Rect2(521, 558, 89, 58)
+
+[node name="Back" type="Sprite3D" parent="." unique_id=2036906580]
+transform = Transform3D(-0.135, 1.1802075e-08, 5.9010374e-09, -5.9010374e-09, 2.5794255e-16, -0.135, -1.1802075e-08, -0.135, 2.5794255e-16, 0, 0, 0)
+double_sided = false
+texture = ExtResource("3_ixhj2")
+
+[node name="InteractZone" type="CollisionShape3D" parent="." unique_id=149061823]
+shape = SubResource("BoxShape3D_5tc7q")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1913477111]
+libraries/ = SubResource("AnimationLibrary_thnju")
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

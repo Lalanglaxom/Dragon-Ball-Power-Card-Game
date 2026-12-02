@@ -1,6 +1,6 @@
 [gd_scene load_steps=34 format=3 uid="uid://0u0xoqfym0sm"]
 
-[ext_resource type="Script" path="res://scenes/3d/game_controller.gd" id="1_tpmse"]
+[ext_resource type="Script" path="res://scenes/scripts/game_controller.gd" id="1_tpmse"]
 [ext_resource type="Texture2D" uid="uid://dqaebtakgg5l3" path="res://environment/texture/space.jpg" id="2_qu00h"]
 [ext_resource type="Script" path="res://players/p1_hand.gd" id="2_s5h1q"]
 [ext_resource type="Script" path="res://free_look_camera.gd" id="2_ytu0f"]

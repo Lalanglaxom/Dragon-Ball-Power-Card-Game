@@ -13,10 +13,10 @@ var remove_hand: Array[Card2D]
 var player_turn: int
 
 func _ready() -> void:
-	Global.card_returned.connect(add_remove_card)
-	Global.end_turn_pressed.connect(normalize_hand_all)
-	Global.card_chosen.connect(normalize_hand)
-	Global.card2d_button_needed.connect(normalize_hand)
+	Events.card_returned.connect(add_remove_card)
+	Events.end_turn_pressed.connect(normalize_hand_all)
+	Events.card_chosen.connect(normalize_hand)
+	Events.card2d_button_needed.connect(normalize_hand)
 	
 	set_multiplayer_authority(multiplayer.get_unique_id())
 
@@ -74,7 +74,6 @@ func normalize_hand_all():
 
 
 func card_chosen(card2d: Card2D):
-	remove_hand.append(card2d)
 	hand_pile_p1.erase(card2d)
 	remove_child(card2d)
 	arrange_hand_card()
@@ -82,14 +81,15 @@ func card_chosen(card2d: Card2D):
 
 func add_card(card: Card2D):
 	add_child(card)
+	card.reparent(self, true)
 	arrange_hand_card()
 
 
-func add_remove_card(card3d):
-	if multiplayer.get_unique_id() == card3d.get_multiplayer_authority():
-		var card = Global.create_card_ui(card3d.card_data.nice_name, get_multiplayer_authority())
-		hand_pile_p1.append(card)
-		add_child(card)
+func add_remove_card(card2d):
+	if multiplayer.get_unique_id() == card2d.get_multiplayer_authority():
+		hand_pile_p1.append(card2d)
+		card2d.set_hover_chosen(true)
+		add_child(card2d)
 		arrange_hand_card()
 
 
@@ -98,7 +98,13 @@ func set_turn(turn_num: int):
 	player_turn = turn_num
 
 func switch_state(current_player_turn: int):
-	if  player_turn == current_player_turn:
+	if player_turn == current_player_turn:
 		Global.state = Global.State.YOUR_TURN
+		
+		for card2d in hand_pile_p1:
+			card2d.set_hover_chosen(true)
 	else:
 		Global.state = Global.State.OTHER_TURN
+		
+		for card2d in hand_pile_p1:
+			card2d.set_hover(true)

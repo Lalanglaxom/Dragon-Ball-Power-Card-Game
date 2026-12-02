@@ -1,7 +1,10 @@
-class_name Battle extends CardData
+extends CardData
+class_name BattlerData 
 
 @export var power : int
-@export var health : int = 2
+@export var age : int = 2
+@export var upFormCard: BattlerData
+@export var downFormCard: BattlerData
 
 func activate_skill():
 	print("Use Skill")

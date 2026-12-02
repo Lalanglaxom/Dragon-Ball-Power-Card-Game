@@ -10,17 +10,17 @@ var offset = Vector2(5, -225)
 var base_end_text_pos: Vector2
 
 func _ready() -> void:
-	Global.card_hover.connect(show_big_image)
-	Global.card_unhover.connect(hide_big_image)
-	Global.card_3d_hover.connect(show_big_image_3d)
-	Global.card_3d_unhover.connect(hide_big_image_3d)
-	Global.finished_set_turn.connect(show_player_turn.rpc)
+	Events.card_hover.connect(show_big_image)
+	Events.card_unhover.connect(hide_big_image)
+	Events.card_3d_hover.connect(show_big_image_3d)
+	Events.card_3d_unhover.connect(hide_big_image_3d)
+	Events.finished_set_turn.connect(show_player_turn.rpc)
 	
 	base_end_text_pos = end_turn_text.position
 
 
 func _process(delta: float) -> void:
-	big_image.position = get_viewport().get_mouse_position() + offset
+	#big_image.position = get_viewport().get_mouse_position() + offset
 	pass
 
 
@@ -56,6 +56,7 @@ func show_player_win(player: int):
 func show_big_image(card: Card2D):
 	big_image.show()
 	big_image.texture = load(card.card_data.front_image_path)
+	big_image.position = card.target_position + Vector2(625, 310)
 
 
 func hide_big_image(card: Card2D):
@@ -66,7 +67,8 @@ func hide_big_image(card: Card2D):
 func show_big_image_3d(card: Card3D):
 	big_image.show()
 	big_image.texture = load(card.card_data.front_image_path)
-
+	big_image.position = get_viewport().get_camera_3d()\
+						.unproject_position(card.global_position) + Vector2(0, -300)
 
 func hide_big_image_3d(card: Card3D):
 	big_image.texture = null
@@ -74,11 +76,11 @@ func hide_big_image_3d(card: Card3D):
 
 
 func _on_end_turn_pressed() -> void:
-	Global.end_turn_pressed.emit()
+	Events.end_turn_pressed.emit()
 
 
 func _on_test_button_pressed() -> void:
-	Global.game_turn_end.emit()
+	Events.game_turn_end.emit()
 
 
 func _on_quit_game_pressed() -> void:

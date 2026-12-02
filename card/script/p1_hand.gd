@@ -16,9 +16,9 @@ func _ready() -> void:
 	
 	#Global.card_hover.connect(handle_hover)
 	#Global.card_chosen.connect(card_chosen)
-	Global.card_return.connect(add_remove_card)
-	Global.card_return_local.connect(add_remove_card)
-	Global.draw_pile_updated.connect(arrange_hand_card)
+	Events.card_return.connect(add_remove_card)
+	Events.card_return_local.connect(add_remove_card)
+	Events.draw_pile_updated.connect(arrange_hand_card)
 
 
 func _process(delta: float) -> void:

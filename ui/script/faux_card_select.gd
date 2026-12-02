@@ -15,17 +15,17 @@ func _ready() -> void:
 	load_json_path()
 	reset_faux_collection()
 	
-	Global.faux_cards_chosen.append(Global.faux_cards[0])
-	Global.faux_cards_chosen.append(Global.faux_cards[1])
-	Global.faux_id_chosen.append(Global.faux_cards[0].card_data.id)
-	Global.faux_id_chosen.append(Global.faux_cards[1].card_data.id)
+	Utility.faux_cards_chosen.append(Utility.faux_cards[0])
+	Utility.faux_cards_chosen.append(Utility.faux_cards[1])
+	Utility.faux_id_chosen.append(Utility.faux_cards[0].card_data.id)
+	Utility.faux_id_chosen.append(Utility.faux_cards[1].card_data.id)
 	
-	Global.faux_chosen.connect(set_color)
+	Events.faux_chosen.connect(set_color)
 	
 
 func load_json_path():
-	Global.faux_database = _load_json_cards_from_path(json_faux_database_path)
-	Global.faux_collection = _load_json_cards_from_path(json_faux_collection_path)
+	Utility.faux_database = _load_json_cards_from_path(json_faux_database_path)
+	Utility.faux_collection = _load_json_cards_from_path(json_faux_collection_path)
 
 
 func _load_json_cards_from_path(path : String):
@@ -40,14 +40,14 @@ func _load_json_cards_from_path(path : String):
 
 
 func reset_faux_collection():
-	Global.faux_collection.shuffle()
+	Utility.faux_collection.shuffle()
 	
-	for nice_name in Global.faux_collection:
+	for nice_name in Utility.faux_collection:
 		var card_ui = create_card_ui(nice_name)
 		
 		
 func get_card_data_by_nice_name(nice_name : String):
-	for json_data in Global.faux_database:
+	for json_data in Utility.faux_database:
 		if json_data.nice_name == nice_name:
 			return json_data
 	return null
@@ -61,7 +61,7 @@ func create_card_ui(card_name: String):
 	card_ui.frontface_texture = card_ui.card_data.front_mini_path
 	card_ui.backface_texture = card_ui.card_data.back_mini_path
 
-	Global.faux_cards.append(card_ui)
+	Utility.faux_cards.append(card_ui)
 	
 	var faux_image = FAUX_IMAGE.instantiate()
 	faux_image.get_node("TextureRect").texture = load(card_ui.card_data.front_mini_path)
@@ -90,14 +90,14 @@ func set_color(image: Control):
 
 
 func start_set_faux_card():
-	if Global.faux_cards_chosen.size() == 0:
-		Global.faux_cards_chosen.append(Global.faux_cards[0])
-		Global.faux_cards_chosen.append(Global.faux_cards[1])
+	if Utility.faux_cards_chosen.size() == 0:
+		Utility.faux_cards_chosen.append(Utility.faux_cards[0])
+		Utility.faux_cards_chosen.append(Utility.faux_cards[1])
 		
-	if Global.faux_cards_chosen.size() == 1:
-		for card in Global.faux_cards:
-			if card != Global.faux_cards_chosen[0]:
-				Global.faux_cards_chosen.append(card)
+	if Utility.faux_cards_chosen.size() == 1:
+		for card in Utility.faux_cards:
+			if card != Utility.faux_cards_chosen[0]:
+				Utility.faux_cards_chosen.append(card)
 
 
 func _on_faux_button_pressed() -> void:

@@ -18,15 +18,15 @@ var player_id: int
 
 
 func _ready() -> void:
-	Global.card3d_button_needed.connect(show_button_3d)
-	Global.card2d_button_needed.connect(show_button_2d)
-	Global.card2d_button_unneeded.connect(self.hide)
-	Global.card3d_button_unneeded.connect(self.hide)
-	Global.end_turn_pressed.connect(self.hide)
-	Global.card_chosen.connect(hide_button) # HACK: SUPER DUPER HACKED FUCK
+	Events.card2d_button_needed.connect(show_button_2d)
+	Events.card3d_button_needed.connect(show_button_3d)
+	Events.card2d_button_unneeded.connect(self.hide)
+	Events.card3d_button_unneeded.connect(self.hide)
+	Events.end_turn_pressed.connect(self.hide)
+	Events.card_chosen.connect(hide_button) # HACK: SUPER DUPER HACKED FUCK
 
 
-func show_button_3d(card, card_id):
+func show_button_3d(card, card_name):
 	if Global.state != Global.State.YOUR_TURN: return
 	if card.direction == Vector2.UP: return
 	
@@ -41,7 +41,7 @@ func show_button_3d(card, card_id):
 	
 	
 	self.card = card
-	self.card_id = card_id
+	self.card_name = card_name
 	
 	position = get_viewport().get_camera_3d().unproject_position(card.global_transform.origin + offset_3d)
 
@@ -68,7 +68,7 @@ func hide_button(card: Card2D, name: String):
 
 
 func _on_flip_pressed() -> void:
-	flip_button_pressed.emit(self.card, self.card_id, card.get_multiplayer_authority())
+	flip_button_pressed.emit(self.card, self.card_name, card.get_multiplayer_authority())
 	self.hide()
 
 

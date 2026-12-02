@@ -32,8 +32,8 @@ var name_pile_effect := []
 
 
 func _ready() -> void:
-	Global.battle_collection = _load_json_cards_from_path(json_battle_collection_path)
-	Global.effect_collection = _load_json_cards_from_path(json_effect_collection_path)
+	Utility.battle_collection = _load_json_cards_from_path(json_battle_collection_path)
+	Utility.effect_collection = _load_json_cards_from_path(json_effect_collection_path)
 	
 	if multiplayer.is_server():
 		reset_battle_collection()
@@ -64,24 +64,24 @@ func sync_draw_pile(battle_pile, effect_pile):
 	name_pile_effect = effect_pile
 	
 	for card_name in name_pile_battle:
-		var card = Global.create_card_ui(card_name, 0)
+		var card = Utility.create_card_ui(card_name, 0)
 		draw_pile_battle.append(card)
 		add_child(card)
 	
 	for card_name in name_pile_effect:
-		var card = Global.create_card_ui(card_name, 0)
+		var card = Utility.create_card_ui(card_name, 0)
 		draw_pile_effect.append(card)
 		add_child(card)
 	
-	Global.emit_signal("draw_pile_updated")
+	Events.emit_signal("draw_pile_updated")
 
 
 func load_json_path():
 	battle_database = _load_json_cards_from_path(json_battle_database_path)
 	battle_collection = _load_json_cards_from_path(json_battle_collection_path)
 	# TODO: FIX THE NAME IN JSON PYTHON
-	Global.battle_database = battle_database
-	Global.battle_collection = battle_collection
+	Utility.battle_database = battle_database
+	Utility.battle_collection = battle_collection
 
 
 func _load_json_cards_from_path(path : String):
@@ -96,12 +96,12 @@ func _load_json_cards_from_path(path : String):
 
 
 func reset_battle_collection():
-	for nice_name in Global.battle_collection:
-		var card_ui = Global.create_card_ui(nice_name, 0)
+	for nice_name in Utility.battle_collection:
+		var card_ui = Utility.create_card_ui(nice_name, 0)
 		add_child(card_ui)
 	
-	for nice_name in Global.effect_collection:
-		var card_ui = Global.create_card_ui(nice_name, 0)
+	for nice_name in Utility.effect_collection:
+		var card_ui = Utility.create_card_ui(nice_name, 0)
 		add_child(card_ui)
 
 

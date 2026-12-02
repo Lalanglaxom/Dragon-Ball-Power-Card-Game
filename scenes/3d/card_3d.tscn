@@ -1,28 +1,28 @@
-[gd_scene load_steps=5 format=3 uid="uid://dwleps5an3bwi"]
+[gd_scene format=3 uid="uid://dwleps5an3bwi"]
 
-[ext_resource type="Script" path="res://card/script/card_3d.gd" id="1_jfsc6"]
+[ext_resource type="Script" uid="uid://cmfgl1h8jab5s" path="res://card/script/card_3d.gd" id="1_jfsc6"]
 [ext_resource type="Texture2D" uid="uid://ci7hlcca2jmhq" path="res://card/battle/image/742x1122/05_Caulifla Super Saiyan 2.png" id="2_it1o3"]
 [ext_resource type="Texture2D" uid="uid://dg4kpc5i7lnaw" path="res://card/battle/image/742x1122/back.png" id="3_et54n"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_5tc7q"]
 size = Vector3(1, 0.01, 1.4)
 
-[node name="Card_3D" type="Area3D"]
+[node name="Card3D" type="Area3D" unique_id=416573849]
 script = ExtResource("1_jfsc6")
 
-[node name="Front" type="Sprite3D" parent="."]
+[node name="Front" type="Sprite3D" parent="." unique_id=473156784]
 transform = Transform3D(0.135, 0, 0, 0, -5.90104e-09, 0.135, 0, -0.135, -5.90104e-09, 0, 0, 0)
 shaded = true
 double_sided = false
 texture = ExtResource("2_it1o3")
 region_rect = Rect2(521, 558, 89, 58)
 
-[node name="Back" type="Sprite3D" parent="."]
+[node name="Back" type="Sprite3D" parent="." unique_id=2036906580]
 transform = Transform3D(-0.135, -2.03844e-08, 8.91032e-16, 0, -5.90104e-09, -0.135, 2.03844e-08, -0.135, 5.90104e-09, 0, 0, 0)
 double_sided = false
 texture = ExtResource("3_et54n")
 
-[node name="CardShape" type="CollisionShape3D" parent="."]
+[node name="CardShape" type="CollisionShape3D" parent="." unique_id=149061823]
 shape = SubResource("BoxShape3D_5tc7q")
 
 [connection signal="input_event" from="." to="." method="_on_input_event"]

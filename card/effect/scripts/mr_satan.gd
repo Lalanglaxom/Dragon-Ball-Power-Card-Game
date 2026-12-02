@@ -76,9 +76,7 @@ func activate_effect(game_controller, this_card):
 	
 	game_controller.p1_battle_pile = faux_1_array
 	game_controller.p2_battle_pile = faux_2_array
-	
-	Global.print_multi(game_controller.neutral_slot.name_array)
-	
+
 	game_controller.get_tree().create_timer(1).timeout
 	
 	if game_controller.get_multiplayer_authority() == this_card.get_multiplayer_authority():
@@ -124,7 +122,6 @@ func activate_effect(game_controller, this_card):
 		var i = 0
 		for slot in game_controller.player_1_pos.get_children():
 			if slot.get_child_count() < 2 and slot is BattleSlot:
-				Global.print_multi(total_card_p1)
 				var card = card_array[i + total_card_p2]
 				card.reparent(slot, true)
 				card.rotation.y = deg_to_rad(randf_range(-3,3))

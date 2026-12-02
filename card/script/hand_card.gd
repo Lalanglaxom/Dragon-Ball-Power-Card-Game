@@ -1,6 +1,10 @@
 class_name Card2D
 extends Control
 
+signal card_hovered
+signal card_unhovered
+signal card_chosen
+
 @export var card_data : CardData
 @export var return_speed := 0.2
 
@@ -21,6 +25,9 @@ var is_click: bool = false
 
 ## Properties
 var properties: CardProperties = CardProperties.new()
+var can_be_hover: bool = false
+var can_be_chosen: bool = false
+
 
 func _ready() -> void:
 	get_node("Frontface").material = null
@@ -62,9 +69,10 @@ func set_direction(direction: Vector2):
 
 
 func _on_mouse_entered() -> void:
-	if is_multiplayer_authority():
-		Global.card_hover.emit(self)
-	
+	if can_be_hover:
+		#card_hovered.emit(self)
+		Events.card_hover.emit(self)
+		
 		is_hover = true
 		get_node("Frontface").material = HOVER_MATERIAL
 		
@@ -76,26 +84,18 @@ func _on_mouse_entered() -> void:
 
 
 func _on_mouse_exited() -> void:
-	Global.card_unhover.emit(self)
+	Events.card_unhover.emit(self)
 	is_hover = false
 	get_node("Frontface").material = null
 
-	
+
 func _on_gui_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton:
 		if event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
-			var parent = get_parent()
-			if parent.name == "FullPile":
-				Global.on_draw_pressed.emit() 
-			
-			if Global.state != Global.State.YOUR_TURN:
-				return
-				
 			if Global.current_phase == Global.Phase.DAMAGE:
 				return
 			
-			if !is_multiplayer_authority():
-				return
+			if !can_be_chosen: return
 			
 			if is_hover and card_data is not Effect:
 				choose_card()
@@ -111,14 +111,14 @@ func choose_card():
 	tween.tween_property(self, "position", Vector2(position.x, position.y + 150), 0.15)
 	await tween.finished
 	
-	Global.card_chosen.emit(self, card_data.nice_name)
+	card_chosen.emit(self, card_data.nice_name)
 
 
 func choose_effect():
 	if is_click == true:
 		is_click = false
 		is_hover = false
-		Global.card2d_button_unneeded.emit()
+		Events.card2d_button_unneeded.emit()
 		return
 	
 	is_click = true
@@ -129,4 +129,17 @@ func choose_effect():
 	tween.set_parallel()
 	tween.tween_property(self, "rotation", 0, 0.15)
 	
-	Global.card2d_button_needed.emit(self, card_data.nice_name)
+	Events.card2d_button_needed.emit(self, card_data.nice_name)
+
+
+func set_hover_chosen(boolean):
+	can_be_hover = boolean
+	can_be_chosen = boolean
+
+func set_hover(hover_bool):
+	can_be_hover = hover_bool
+	can_be_chosen = false
+
+func set_chosen(chosen_bool):
+	can_be_chosen = chosen_bool
+	can_be_hover = false
