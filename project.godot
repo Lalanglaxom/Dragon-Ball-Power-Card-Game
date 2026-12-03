@@ -22,19 +22,13 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 
 config/name="Dragon Ball Power Card Game"
 config/description="Bộ bài sức mạnh Dragon Ball"
-run/main_scene="res://scenes/main_menu.tscn"
+run/main_scene="uid://bmishxt54cltt"
 config/features=PackedStringArray("4.7")
 boot_splash/bg_color=Color(0, 0, 0, 1)
 boot_splash/show_image=false
 boot_splash/stretch_mode=0
-boot_splash/image="res://ui/texture/dragonball.png"
+boot_splash/image="res://hud/texture/dragonball.png"
 config/icon="res://icon.png"
-
-[autoload]
-
-Global="*res://scenes/scripts/Global.gd"
-Utility="*res://scenes/scripts/Utility.gd"
-Events="*res://scenes/scripts/Events.gd"
 
 [display]
 
@@ -53,11 +47,15 @@ enabled=PackedStringArray("res://addons/Todo_Manager/plugin.cfg", "res://addons/
 folder_colors={
 "res://card/": "yellow",
 "res://environment/": "green",
+"res://hud/": "pink",
 "res://players/": "red",
 "res://scenes/": "orange",
-"res://sound/": "purple",
-"res://ui/": "pink"
+"res://sound/": "purple"
 }
+
+[global_group]
+
+Player=""
 
 [input]
 

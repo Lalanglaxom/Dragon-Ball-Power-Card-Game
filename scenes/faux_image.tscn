@@ -1,8 +1,8 @@
-[gd_scene load_steps=5 format=3 uid="uid://bc20e3st7fl8q"]
+[gd_scene format=3 uid="uid://bc20e3st7fl8q"]
 
-[ext_resource type="Texture2D" uid="uid://civoefkhtw7l5" path="res://card/faux/image/160x240/Frieren.png" id="2_7x23f"]
+[ext_resource type="Texture2D" uid="uid://5gvpdeacwe3g" path="res://card/faux/image/160x240/Frieren.png" id="2_7x23f"]
 [ext_resource type="Material" uid="uid://q6cfppc7lsq1" path="res://card/faux/faux_highlight.tres" id="2_28jc4"]
-[ext_resource type="Script" path="res://ui/script/faux_image.gd" id="2_qso78"]
+[ext_resource type="Script" uid="uid://b51s2ib0hnmrb" path="res://hud/script/faux_image.gd" id="2_qso78"]
 [ext_resource type="Material" uid="uid://bwjld7a1nmcrb" path="res://card/faux/faux_image.tres" id="3_71lxc"]
 
 [node name="FauxImage" type="Control"]

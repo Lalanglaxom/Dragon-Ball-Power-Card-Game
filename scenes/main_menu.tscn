@@ -1,8 +1,8 @@
-[gd_scene load_steps=6 format=3 uid="uid://2qr2cpxlrumy"]
+[gd_scene format=3 uid="uid://2qr2cpxlrumy"]
 
-[ext_resource type="Script" path="res://scenes/scripts/multiplayer_menu.gd" id="1_rcsq5"]
-[ext_resource type="Script" path="res://ui/script/faux_card_select.gd" id="2_yyewi"]
-[ext_resource type="Texture2D" uid="uid://ny08g27rcwch" path="res://ui/texture/bg1.png" id="3_gs2q4"]
+[ext_resource type="Script" uid="uid://db57la3fo2fwt" path="res://scenes/scripts/multiplayer_menu.gd" id="1_rcsq5"]
+[ext_resource type="Script" uid="uid://duxituyporetd" path="res://hud/script/faux_card_select.gd" id="2_yyewi"]
+[ext_resource type="Texture2D" uid="uid://ny08g27rcwch" path="res://hud/texture/bg1.png" id="3_gs2q4"]
 [ext_resource type="AudioStream" uid="uid://snvx013l2f4f" path="res://sound/music/Dragon Soul.mp3" id="4_x64jb"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b0np0"]

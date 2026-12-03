@@ -1,6 +1,6 @@
-[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://bwjld7a1nmcrb"]
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bwjld7a1nmcrb"]
 
-[ext_resource type="Shader" path="res://ui/script/faux_material.gdshader" id="1_4l8x8"]
+[ext_resource type="Shader" uid="uid://c7tks8dhxamlb" path="res://hud/script/faux_material.gdshader" id="1_4l8x8"]
 
 [resource]
 shader = ExtResource("1_4l8x8")

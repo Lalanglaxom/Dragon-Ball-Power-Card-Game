@@ -7,41 +7,95 @@
 [sub_resource type="BoxShape3D" id="BoxShape3D_5tc7q"]
 size = Vector3(1, 0.01, 1.4)
 
-[sub_resource type="Animation" id="Animation_thnju"]
+[sub_resource type="Animation" id="Animation_fsas2"]
 length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CardTexture:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
 
 [sub_resource type="Animation" id="Animation_ixhj2"]
-resource_name = "flip_down"
-
-[sub_resource type="Animation" id="Animation_fsas2"]
-resource_name = "flip_up"
-
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_thnju"]
-_data = {
-&"RESET": SubResource("Animation_thnju"),
-&"flip_down": SubResource("Animation_ixhj2"),
-&"flip_up": SubResource("Animation_fsas2")
+resource_name = "jump"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CardTexture:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.23333333, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 1, 0), Vector3(0, 0, 0)]
 }
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_fsas2"]
+_data = {
+&"RESET": SubResource("Animation_fsas2"),
+&"jump": SubResource("Animation_ixhj2")
+}
+
+[sub_resource type="SystemFont" id="SystemFont_ixhj2"]
+font_names = PackedStringArray("Agency FB")
+generate_mipmaps = true
+
+[sub_resource type="SystemFont" id="SystemFont_fsas2"]
+font_names = PackedStringArray("Footlight MT")
+generate_mipmaps = true
 
 [node name="Card3D" type="Area3D" unique_id=416573849]
 script = ExtResource("1_ixhj2")
 
-[node name="Front" type="Sprite3D" parent="." unique_id=473156784]
-transform = Transform3D(0.135, 0, 0, 0, -5.9010374e-09, 0.135, 0, -0.135, -5.9010374e-09, 0, 0, 0)
+[node name="CardTexture" type="Node3D" parent="." unique_id=2095801443]
+
+[node name="Front" type="Sprite3D" parent="CardTexture" unique_id=473156784]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+extra_cull_margin = 10.0
+pixel_size = 0.00135
+transparent = false
+shaded = true
 double_sided = false
 texture = ExtResource("2_ixhj2")
 region_rect = Rect2(521, 558, 89, 58)
 
-[node name="Back" type="Sprite3D" parent="." unique_id=2036906580]
-transform = Transform3D(-0.135, 1.1802075e-08, 5.9010374e-09, -5.9010374e-09, 2.5794255e-16, -0.135, -1.1802075e-08, -0.135, 2.5794255e-16, 0, 0, 0)
+[node name="Back" type="Sprite3D" parent="CardTexture" unique_id=2036906580]
+transform = Transform3D(-1, 1.509958e-07, -6.600236e-15, 0, -4.371139e-08, -1, -1.509958e-07, -1, 4.371139e-08, 0, 0, 0)
+extra_cull_margin = 10.0
+pixel_size = 0.00135
+transparent = false
+shaded = true
 double_sided = false
 texture = ExtResource("3_ixhj2")
 
 [node name="InteractZone" type="CollisionShape3D" parent="." unique_id=149061823]
 shape = SubResource("BoxShape3D_5tc7q")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1913477111]
-libraries/ = SubResource("AnimationLibrary_thnju")
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=458260689]
+libraries/ = SubResource("AnimationLibrary_fsas2")
+
+[node name="PowerLabel" type="Label3D" parent="." unique_id=1932761383]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, -0.9)
+billboard = 1
+text = "9600"
+font = SubResource("SystemFont_ixhj2")
+font_size = 64
+
+[node name="AgeLabel" type="Label3D" parent="." unique_id=13148847]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.59400475, 0.1, -0.8)
+billboard = 1
+modulate = Color(0.49599993, 1, 0.37, 1)
+text = "2"
+font = SubResource("SystemFont_fsas2")
+font_size = 64
 
 [connection signal="input_event" from="." to="." method="_on_input_event"]
 [connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]

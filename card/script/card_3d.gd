@@ -1,20 +1,14 @@
 extends Area3D
 class_name Card3D
 
+var player: Player
 
-@export var card_data : CardData
-@onready var frontface: Sprite3D = $Front
-@onready var backface: Sprite3D = $Back
-var frontface_texture: String
-var backface_texture: String
+@export var data : CardData
+@onready var front: Sprite3D = $CardTexture/Front
+@onready var back: Sprite3D = $CardTexture/Back
+@onready var texture_holder: Node3D = $CardTexture
 
-const HOVER_MATERIAL = preload("res://card/properties/hover_material.tres")
-
-# Properties
-var properties: CardProperties = CardProperties.new()
-var can_be_return: bool = false
-var can_be_flip: bool = false
-var can_activate_effect: bool = false
+@onready var anim_player: AnimationPlayer = $AnimationPlayer
 
 enum Status {DEAD, ALIVE, OUTGAME}
 @export var status: Status = Status.OUTGAME
@@ -22,134 +16,92 @@ enum Status {DEAD, ALIVE, OUTGAME}
 enum Facing {FACEUP, FACEDOWN}
 @export var facing: Facing = Facing.FACEUP
 
-var player: Player
+enum State {ONFIELD, ONHAND, DRAG, FLIPPING}
+@export var state: State = State.ONFIELD
+
+enum Side {ALLY, ENEMY, NEUTRAL}
+@export var side = Side.ALLY
+
+var is_dragged: bool = false
+
+@onready var power_label: Label3D = $PowerLabel
+@onready var age_label: Label3D = $AgeLabel
 
 
-#func _ready() -> void:
-	#if frontface_texture:
-		#frontface.texture = load(frontface_texture)
-		##backface.texture = load(backface_texture)
-	#
-	#if card_data is not Effect:
-		#direction = Vector2.DOWN	
-		#set_direction(direction)
-	#else:
-		#direction = Vector2.UP
-		#set_direction(direction)
-		#
-	#if card_data is Battle:
-		#properties.power = card_data.power
-		#properties.health = 2
-	#
-	#base_y_pos = position.y
-	#move_in()
-#
-#
-#func _process(delta: float) -> void:
-	#pass
-#
-#
-#func move_in():
-	#var base_z_pos = position.z
-	#position.z += 5
-	#
-	#var tween = get_tree().create_tween()
-	#tween.tween_property(self, "position", Vector3(0,0,base_z_pos), 0.5) \
-	#.set_trans(Tween.TRANS_EXPO)\
-	#.set_ease(Tween.EASE_OUT)
-#
-#
-#func move_out():
-	#var new_z_pos = position.z + 5
-	#
-	#var tween = get_tree().create_tween()
-	#tween.tween_property(self, "position", Vector3(0,0,new_z_pos), 0.8) \
-	#.set_trans(Tween.TRANS_EXPO)\
-	#.set_ease(Tween.EASE_OUT)
-	#
-	#await tween.finished
-	#queue_free()
-#
-#
-#func move_to_grave(new_pos: Vector3, time: float):
-	#var tween = get_tree().create_tween()
-	#tween.tween_property(self, "position", new_pos, time) \
-	#.set_trans(Tween.TRANS_QUART)\
-	#.set_ease(Tween.EASE_OUT)
-	#await tween.finished
-	#
-	#moved_to_grave.emit()
-#
-#
-#func move_to(new_pos: Vector3, time: float):
-	#var tween = get_tree().create_tween()
-	#tween.tween_property(self, "position", new_pos, time) \
-	#.set_trans(Tween.TRANS_EXPO)\
-	#.set_ease(Tween.EASE_OUT)
-#
-#
-#func flip():
-	#var tween = get_tree().create_tween()
-	#if direction == Vector2.DOWN:
-		#direction = Vector2.UP
-		#
-		#tween.tween_property(self, "position", Vector3(0, position.y + 0.5, 0), 0.1)
-		#
-		#tween.tween_property(self, "rotation", Vector3(0,0,deg_to_rad(0)), 0.2) \
-		#.set_trans(Tween.TRANS_LINEAR)\
-		#.set_ease(Tween.EASE_OUT)
-		#
-		#tween.tween_property(self, "position", Vector3(0, base_y_pos, 0), 0.1) 
-	#
-		#await tween.finished
-		#
-	#else:
-		#direction = Vector2.DOWN
-		#
-		#tween.tween_property(self, "position", Vector3(0, position.y + 0.5, 0), 0.1)
-		#
-		#tween.tween_property(self, "rotation", Vector3(0,0,deg_to_rad(180)), 0.2) \
-		#.set_trans(Tween.TRANS_LINEAR)\
-		#.set_ease(Tween.EASE_OUT)
-		#
-		#tween.tween_property(self, "position", Vector3(0, base_y_pos, 0), 0.1) 
-	#
-		#await tween.finished
-		#
-	#
-	#
-#func set_direction(new_direction: Vector2):
-	#direction = new_direction
-	#if direction == Vector2.DOWN:
-		#rotation.z = deg_to_rad(180)
-	#else:
-		#rotation.z = 0
-#
-#
-#func show_power():
-	#if card_data is Battle:
-		#var card_slot = self.get_parent()
-		#card_slot.set_target_power(self.properties.power, self.direction)
-#
-#
-#func _on_input_event(camera: Node, event: InputEvent, event_position: Vector3, normal: Vector3, shape_idx: int) -> void:
-	#if event is InputEventMouseButton:
-		#if event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
-			#if !is_multiplayer_authority(): return 
-			#
-			#if Global.state != Global.State.YOUR_TURN: return
-			#
-			#if Global.current_phase == Global.Phase.BATTLE:
-				#Events.card3d_button_needed.emit(self, card_data.nice_name)
-			#
-			#elif Global.current_phase == Global.Phase.STANDOFF and direction == Vector2.DOWN:
-				#Events.return_chosen.emit(self, card_data.nice_name, get_multiplayer_authority())
-#
-#
-#func _on_mouse_entered() -> void:
-	#if direction == Vector2.UP or is_multiplayer_authority():
-		#Events.card_3d_hover.emit(self)
-#
-#
-#func _on_mouse_exited() -> void:
-	#Events.card_3d_unhover.emit(self)
+func _ready() -> void:
+	player = get_tree().get_nodes_in_group("Player")[0]
+
+
+func _process(delta: float) -> void:
+	if state == State.ONFIELD:
+		position.y = lerp(position.y, 0.0, 20 * delta)
+	
+	if side == Side.ALLY:
+		texture_holder.rotation_degrees.y = lerp(
+			texture_holder.rotation_degrees.y, 0.0, 20 * delta)
+		power_label.position.z = -0.9
+		age_label.position.z = -0.8
+	elif side == Side.ENEMY:
+		texture_holder.rotation_degrees.y = lerp(
+			texture_holder.rotation_degrees.y, 180.0, 20 * delta)
+		power_label.position.z = 0.9
+		age_label.position.z = 0.8
+	
+	if facing == Facing.FACEUP:
+		texture_holder.rotation_degrees.z = lerp(
+			texture_holder.rotation_degrees.z, 0.0, 8 * delta)
+	elif facing == Facing.FACEDOWN:
+		texture_holder.rotation_degrees.z = lerp(
+			texture_holder.rotation_degrees.z, 180.0, 8 * delta)
+
+
+func add_age(val: int):
+	data.age
+
+
+func flip():
+	if state == State.FLIPPING:
+		return
+		
+	if facing == Facing.FACEUP:
+		facing = Facing.FACEDOWN
+		power_label.hide()
+		age_label.hide()
+		anim_player.play("jump")
+
+	elif facing == Facing.FACEDOWN:
+		facing = Facing.FACEUP
+		power_label.show()
+		age_label.show()
+		anim_player.play("jump")
+
+
+func switch_state(new_state: State):
+	state = new_state
+	update_follow_state()
+
+func switch_side():
+	if side == Side.ALLY:
+		side = Side.ENEMY
+	else:
+		side = Side.ALLY
+		
+	update_follow_side()
+
+
+func update_follow_state():
+	if state == State.DRAG:
+		is_dragged = true
+
+func update_follow_side():
+	if side == Side.ALLY:
+		pass
+
+
+
+func _on_mouse_entered() -> void:
+	player.card_is_hover = self
+
+
+func _on_mouse_exited() -> void:
+	player.card_is_hover = null

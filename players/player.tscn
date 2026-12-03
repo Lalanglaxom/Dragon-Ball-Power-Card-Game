@@ -1,31 +1,117 @@
-[gd_scene load_steps=5 format=3 uid="uid://dkx6uk6xtw1yr"]
+[gd_scene format=3 uid="uid://dkx6uk6xtw1yr"]
 
-[ext_resource type="Script" path="res://players/player.gd" id="1_jnab5"]
-[ext_resource type="Script" path="res://players/player_piles.gd" id="2_hn3um"]
-[ext_resource type="Curve" uid="uid://cilxr3u0kmg7y" path="res://card/hand_rotation_curve.tres" id="4_gjawx"]
-[ext_resource type="Curve" uid="uid://cj8wyoiq7cx6r" path="res://card/hand_vertical_curve.tres" id="5_5vqu0"]
+[ext_resource type="Script" uid="uid://dkcaoaa0pjqav" path="res://players/player.gd" id="1_jnab5"]
+[ext_resource type="Script" uid="uid://by3fc084wfy47" path="res://players/hud.gd" id="2_i6aj8"]
 
-[node name="Player" type="Node"]
+[sub_resource type="SystemFont" id="SystemFont_l271l"]
+font_names = PackedStringArray("Century Gothic")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l271l"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.1, 0.1, 0.1, 0.8666667)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wu7mp"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.02, 0.02, 0.02, 0.92156863)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i6aj8"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.14406255, 0.14406255, 0.14406255, 0.78431374)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[node name="Player" type="Node" unique_id=1164593419 groups=["Player"]]
 script = ExtResource("1_jnab5")
 
-[node name="PlayerPiles" type="Control" parent="." node_paths=PackedStringArray("hand_pile_position_node")]
-layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-script = ExtResource("2_hn3um")
-draw_pile_position = Vector2(200, 662)
-hand_pile_position_node = NodePath("PilePosition")
-stack_display_gap = 3
-card_return_speed = 0.3
-max_hand_size = 18
-drag_when_clicked = false
-hand_rotation_curve = ExtResource("4_gjawx")
-hand_vertical_curve = ExtResource("5_5vqu0")
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=637057904]
+script = ExtResource("2_i6aj8")
 
-[node name="PilePosition" type="Node2D" parent="PlayerPiles"]
-position = Vector2(580, 564)
+[node name="CardFieldOption" type="HBoxContainer" parent="CanvasLayer" unique_id=697578502]
+custom_maximum_size = Vector2(280, -1)
+offset_left = -333.0
+offset_top = 39.0
+offset_right = 65.0
+offset_bottom = 129.0
 
-[node name="CanvasLayer" type="CanvasLayer" parent="."]
+[node name="HBoxContainer" type="VBoxContainer" parent="CanvasLayer/CardFieldOption" unique_id=1008364342]
+layout_mode = 2
+
+[node name="FlipButton" type="Button" parent="CanvasLayer/CardFieldOption/HBoxContainer" unique_id=1342697750]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_l271l")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_l271l")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_wu7mp")
+theme_override_styles/hover = SubResource("StyleBoxFlat_i6aj8")
+text = "Lật"
+
+[node name="SwitchButton" type="Button" parent="CanvasLayer/CardFieldOption/HBoxContainer" unique_id=605954507]
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_l271l")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_l271l")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_wu7mp")
+theme_override_styles/hover = SubResource("StyleBoxFlat_i6aj8")
+text = "Đổi Phe"
+
+[node name="DeadButton" type="Button" parent="CanvasLayer/CardFieldOption/HBoxContainer" unique_id=134102744]
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_l271l")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_l271l")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_wu7mp")
+theme_override_styles/hover = SubResource("StyleBoxFlat_i6aj8")
+text = "Chết"
+
+[node name="HBoxContainer2" type="VBoxContainer" parent="CanvasLayer/CardFieldOption" unique_id=1804274320]
+layout_mode = 2
+
+[node name="UpFormButton" type="Button" parent="CanvasLayer/CardFieldOption/HBoxContainer2" unique_id=203922657]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_l271l")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_l271l")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_wu7mp")
+theme_override_styles/hover = SubResource("StyleBoxFlat_i6aj8")
+text = "Nâng Form"
+
+[node name="DownFormButton" type="Button" parent="CanvasLayer/CardFieldOption/HBoxContainer2" unique_id=1330172353]
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_l271l")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_l271l")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_wu7mp")
+theme_override_styles/hover = SubResource("StyleBoxFlat_i6aj8")
+text = "Hạ Form"
+
+[connection signal="pressed" from="CanvasLayer/CardFieldOption/HBoxContainer/FlipButton" to="." method="_on_flip_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/CardFieldOption/HBoxContainer/SwitchButton" to="." method="_on_switch_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/CardFieldOption/HBoxContainer2/UpFormButton" to="." method="_on_up_form_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/CardFieldOption/HBoxContainer2/DownFormButton" to="." method="_on_down_form_button_pressed"]
