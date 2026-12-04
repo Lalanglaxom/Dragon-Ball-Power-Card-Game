@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://fh5gd0llqbet"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_8ax8k"]
+
+[resource]
+script = ExtResource("1_8ax8k")
+power = 27000
+card_name = "Perfect Friezell Max"
+desc = "[FUSION] Hợp thể giữa Black Frieza và Perfect Cell Max.
+[PASSIVE] Chiếm 3 slot. Ở cuối mỗi lượt, Friezell có thể tấn công một lá ngẫu nhiên trên tay người khác."
+race = "Divine"
+ki = "Normal Ki"
+moral = "Evil"
+lore = null

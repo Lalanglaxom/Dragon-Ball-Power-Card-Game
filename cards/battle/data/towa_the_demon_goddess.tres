@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cj0cp2hi0nd35"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_uwc51"]
+
+[resource]
+script = ExtResource("1_uwc51")
+power = 1600
+card_name = "Towa the Demon Goddess"
+desc = "[PASSIVE] Truyền hắc ki tăng 600 sức mạnh cho mỗi lá trên sân (x2 trong vũ trụ giả). 
+[SKILL] Towa có khả năng Buff tối đa 50% sức mạnh từ lá này cho lá khác cùng phe."
+race = "Demon"
+ki = "Dark Ki"
+moral = "Evil"
+lore = null

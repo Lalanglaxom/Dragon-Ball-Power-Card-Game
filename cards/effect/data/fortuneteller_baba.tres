@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://dvxpws4q5ove8"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_hhk3s"]
+
+[resource]
+script = ExtResource("1_hhk3s")
+card_name = "Fortuneteller Baba"
+desc = "[EFFECT] Hồi sinh 1 lá vào slot trống của mình, lá này chết vào lượt sau."
+race = "Human"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

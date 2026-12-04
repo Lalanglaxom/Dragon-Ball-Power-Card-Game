@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://d2qboci3lt1og"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_udxww"]
+
+[resource]
+script = ExtResource("1_udxww")
+power = 7400
+card_name = "Goku Ultra Instinct"
+desc = "[SKILL] Thay vì phải chết, lá bài này có thể thực hiện \"kỹ năng né tránh\" và quay về trên tay mình. Nếu làm thế thì mất 1 tuổi."
+race = "Saiyan"
+ki = "God Ki"
+moral = "Good"
+lore = null

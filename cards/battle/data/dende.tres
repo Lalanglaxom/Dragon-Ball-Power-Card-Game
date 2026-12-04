@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://d0xm1k3hviplf"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_uk5oq"]
+
+[resource]
+script = ExtResource("1_uk5oq")
+power = 50
+card_name = "Dende"
+desc = "[PASSIVE] Sử dụng như lá bài chiến đấu thứ 4, nhưng tách biệt hoàn toàn khỏi sân đấu & chỉ chết khi đồng đội không thể bảo vệ được.  
+[SKILL] Khi kết thúc lượt, sẽ hồi phục sức mạnh của các đấu sĩ về trạng thái tốt nhất. Nếu dende chết, thì rồng trái đất phe Dende vô dụng."
+race = "Alien"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

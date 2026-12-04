@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://c8apv07vck356"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_cbsyd"]
+
+[resource]
+script = ExtResource("1_cbsyd")
+power = 7600
+card_name = "Gas"
+desc = "[SKILL] Cưỡng chế dịch chuyển một lá yếu hơn Gas lên tay và thay từ tay vào bằng một đấu sĩ ngẫu nhiên."
+race = "Alien"
+ki = "God Ki"
+moral = "Evil"
+lore = null

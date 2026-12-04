@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cor7bwold04xv"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_36nen"]
+
+[resource]
+script = ExtResource("1_36nen")
+power = 4400
+card_name = "Goku Perfected SSJ Blue"
+desc = "[SKILL] Tấn công Hakai một lá úp trên sân.
+[SKILL] Khi bị mục tiêu, có thể dịch chuyển sang một slot trống trên sân mà không đổi phe."
+race = "Saiyan"
+ki = "God Ki"
+moral = "Good"
+lore = null

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://b85cqe3l183lb"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_axedh"]
+
+[resource]
+script = ExtResource("1_axedh")
+card_name = "Universe Tree"
+desc = "[EFFECT] Khi điểm sức mạnh trong mộ bất kì người chơi nào 30000 điểm thì có thể tạo ra vũ trụ giả.
+[EFFECT] Có thể đảo nghịch kỹ năng lá úp. Lá bị đảo nghịch bắt buộc lật lên và dùng kỹ năng."
+race = "Divine"
+ki = "God Ki"
+moral = "Neutral"
+lore = null

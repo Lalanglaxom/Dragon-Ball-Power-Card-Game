@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://dqfab1u4fy6e3"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_obyfi"]
+
+[resource]
+script = ExtResource("1_obyfi")
+card_name = "Dark Shenron"
+desc = "[EFFECT] Thách đấu với 1 lá ở bộ bài mạnh bên ngoài. Nếu thắng thì được lá đó. Nếu thua thì mỗi đối phương được lấy một lá yếu ngẫu nhiên."
+race = "Demon"
+ki = "Dark Ki"
+moral = "Evil"
+lore = null

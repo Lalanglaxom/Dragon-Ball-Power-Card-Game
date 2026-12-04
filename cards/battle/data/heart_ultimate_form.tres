@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://ce560uqmant1x"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_y70s5"]
+
+[resource]
+script = ExtResource("1_y70s5")
+power = 7500
+card_name = "Heart Ultimate Form"
+desc = "[SKILL] Mục tiêu 1 lá bài trên sân đối phương. nếu lá này sức mạnh bé hơn 3500 điểm thì bị úp xuống không tham gia lượt này.
+[SKILL] Có thể biến Lagss trên sân thành khối pha lê 5000 sức mạnh."
+race = "Alien"
+ki = "Normal Ki"
+moral = "Evil"
+lore = null

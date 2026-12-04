@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://b8te8vnrl67ax"]
+
+[ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="1_shg3v"]
+
+[resource]
+script = ExtResource("1_shg3v")
+card_name = "Torisaki Kurumi"
+desc = "Kurumi Tokisaki is a charismatic, enigmatic Spirit from Date A Live known as Nightmare. Sporting twin-tails, gothic Lolita attire, and a clock-face eye, she wields the time-manipulating Angel Zafkiel. Ruthless yet tragic, she absorbs others' lifespans to fuel her quest to travel back in time and erase the first Spirit."
+race = "Human"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

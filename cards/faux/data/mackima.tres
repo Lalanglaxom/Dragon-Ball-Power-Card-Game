@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://dcwvfjomk8jov"]
+
+[ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="1_6638f"]
+
+[resource]
+script = ExtResource("1_6638f")
+card_name = "MacKima"
+desc = "A cheeky, fast-food-themed nickname for Chainsaw Man's enigmatic, manipulative Control Devil. Leading Public Safety's Special Division 4 with a calm smile and piercing ringed eyes, she orchestrates tragic events behind the scenes, using absolute domination and cold psychological control to reshape humanity's destiny."
+race = "Demon"
+ki = "Normal Ki"
+moral = "Evil"
+lore = null

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://banjhl7rufsc0"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_k4f2k"]
+
+[resource]
+script = ExtResource("1_k4f2k")
+card_name = "Omni King Goku"
+desc = "[FUSION] Zeno & Goku Infinity fusion lại với nhau thông qua potara.
+[PASSIVE] Sở hữu kỹ năng & hiệu ứng của tất cả các lá bài còn lại. 
+"
+race = "Divine"
+ki = "Divine Ki"
+moral = "Neutral"
+lore = null

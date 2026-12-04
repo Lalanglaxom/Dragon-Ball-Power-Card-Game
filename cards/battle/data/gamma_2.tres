@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bxyopsnrb8ocq"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_xrlmq"]
+
+[resource]
+script = ExtResource("1_xrlmq")
+power = 3100
+age = 3
+card_name = "Gamma 2"
+desc = "[SKILL] Trước bước lật bài, có thể chỉ định một lá trên sân đối phương, hy sinh Gamma 2, nếu lá đó từ 200% sức mạnh Gamma 2 trở xuống thì bị giảm 50% sức mạnh. "
+race = "Android"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

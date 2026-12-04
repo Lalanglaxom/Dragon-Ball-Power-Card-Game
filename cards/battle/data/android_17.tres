@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://vbyxjy1m1rld"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_mmi6h"]
+
+[resource]
+script = ExtResource("1_mmi6h")
+power = 3000
+age = 3
+card_name = "Android 17"
+desc = "[SKILL] Có thể úp lại trên sân ở cuối lượt."
+race = "Android/Human"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

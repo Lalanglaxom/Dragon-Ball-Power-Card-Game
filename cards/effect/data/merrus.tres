@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://cj88rgbqc4v35"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_qh76r"]
+
+[resource]
+script = ExtResource("1_qh76r")
+card_name = "Merrus"
+desc = "[SUMMON] Được phép chiêu mộ khi mày có 2 sự kiện ức chế (hoặc 1 nếu sự kiện ức chế đó do người da đen gây ra).
+[EFFECT] Sử dụng trước khi vào bước lật bài. Bất kỳ đấu sĩ nào có màu đen trên cơ thể dưới 10k sức mạnh phải chết."
+race = "Divine"
+ki = "God Ki"
+moral = "Good"
+lore = null

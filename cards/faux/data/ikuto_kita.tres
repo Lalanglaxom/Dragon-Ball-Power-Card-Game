@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://c1fmr2c6q3wcc"]
+
+[ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="1_yl3vj"]
+
+[resource]
+script = ExtResource("1_yl3vj")
+card_name = "Ikuto Kita"
+desc = "The bright, extroverted vocalist and rhythm guitarist of Kessoku Band in Bocchi the Rock!. Fueled by boundless social energy and genuine admiration for Ryo Yamada, she overcomes her initial lack of musical experience through relentless practice, radiating contagious optimism that uplifts her introverted bandmates."
+race = "Human"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

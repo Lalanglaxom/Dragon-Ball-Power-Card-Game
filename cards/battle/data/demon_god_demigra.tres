@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://d1gond8sukaub"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_b5r7w"]
+
+[resource]
+script = ExtResource("1_b5r7w")
+power = 6000
+card_name = "Demon God Demigra"
+desc = "[PASSIVE] Phản lại các năng lực mục tiêu lá này. 
+[SKILL] Khi sử dụng phản đòn chủ động chỉ dưới sân, sức mạnh bị giảm 50%."
+race = "Demon"
+ki = "Dark Ki"
+moral = "Evil"
+lore = null

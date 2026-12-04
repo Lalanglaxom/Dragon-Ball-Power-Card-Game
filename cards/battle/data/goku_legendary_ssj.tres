@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bvjgrdgmmxs02"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_6fx45"]
+
+[resource]
+script = ExtResource("1_6fx45")
+power = 6000
+card_name = "Goku Legendary SSJ"
+desc = "[SKILL] Goku được tăng 200 sức mạnh cho mỗi chiến binh đối phương mạnh hơn mở trên sân."
+race = "Saiyan"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

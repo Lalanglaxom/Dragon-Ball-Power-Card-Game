@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://c55utcxjh6n76"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_nvlrf"]
+
+[resource]
+script = ExtResource("1_nvlrf")
+power = 2300
+card_name = "Vegeta Super Saiyan God"
+desc = "[EVOLUTION] Khi sắp dính hiệu ứng từ đối phương, Vegeta trở thành form Blue Evolution tới cuối lượt. Blue Evolution không thể dùng kỹ năng."
+race = "Saiyan"
+ki = "God Ki"
+moral = "Good"
+lore = null

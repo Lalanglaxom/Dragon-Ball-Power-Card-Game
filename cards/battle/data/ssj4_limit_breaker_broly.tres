@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://d34nbfsalyp30"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_61v88"]
+
+[resource]
+script = ExtResource("1_61v88")
+power = 8200
+card_name = "SSJ4 Limit Breaker Broly"
+desc = "[SKILL] [FLIP] Tấn công lá mạnh nhất đang mở của đối phương."
+race = "Saiyan"
+ki = "Normal Ki"
+moral = "Evil"
+lore = null

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://c7ym1v7i2r8of"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_466kb"]
+
+[resource]
+script = ExtResource("1_466kb")
+power = 500
+card_name = "Goku Ginyu"
+desc = "[SKILL] Có thể ném một con ếch 0 điểm khi một lá đồng minh bị kỹ năng mục tiêu. Nếu con ếch chết thì kỹ năng vẫn sẽ tiếp tục tác động lá đồng minh."
+race = "Alien"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

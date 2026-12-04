@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dy6unsfvsvist"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_srhq5"]
+
+[resource]
+script = ExtResource("1_srhq5")
+power = 1000
+card_name = "Caway"
+desc = "[SKILL] Mục tiêu 1 lá úp trên sân. Nếu lá đó là nam, kỹ năng lá đó chỉ có thể tác động lá này."
+race = "Alien"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

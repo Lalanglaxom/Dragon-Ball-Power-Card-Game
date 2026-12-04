@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://ct2hrqx3vmkn8"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_68gke"]
+
+[resource]
+script = ExtResource("1_68gke")
+power = 150
+card_name = "Hitler - Đức Quốc Xã"
+desc = "[FUSION] Chiến binh hợp thể bởi Hit & Cooler. 
+[SKILL] Bất kỳ lá bài nào dưới 10K sức mạnh mà có IQ cao trên sân thì đều phải chết.
+"
+race = "Human"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://3ogvrn5yflfd"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_l3mi1"]
+
+[resource]
+script = ExtResource("1_l3mi1")
+power = 4100
+card_name = "Majin Android 21"
+desc = "[SKILL] Hấp thụ bắt buộc một lá phe ta vào cuối lượt. Kỹ năng lá hấp thụ bị giới hạn ở mức gấp rưỡi so với trước đó."
+race = "Demon"
+ki = "Normal Ki"
+moral = "Evil"
+lore = null

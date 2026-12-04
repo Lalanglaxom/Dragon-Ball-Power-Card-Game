@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://bdtcds4i3hd81"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_vmq6r"]
+
+[resource]
+script = ExtResource("1_vmq6r")
+card_name = "Super Shenron"
+desc = "[EFFECT] Nâng max form tất cả bài trên sân của người sử dụng. 
+[EFFECT] Hoán đổi 1 lá.
+[EFFECT] Hồi sinh 1 lá."
+race = "Divine"
+ki = "God Ki"
+moral = "Neutral"
+lore = null

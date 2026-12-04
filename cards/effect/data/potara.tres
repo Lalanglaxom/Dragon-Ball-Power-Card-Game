@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://ccbnvi6j5il7y"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_pdcyh"]
+
+[resource]
+script = ExtResource("1_pdcyh")
+card_name = "Potara"
+desc = "[EFFECT] Cho phép hợp thể 2 chiến binh với nhau tạo ra 1 siêu chiến binh mới (có sẵn). Có thể sử dụng ngay trên tay hoặc trên sân."
+race = "Object"
+ki = "No Ki"
+moral = "Neutral"
+lore = null

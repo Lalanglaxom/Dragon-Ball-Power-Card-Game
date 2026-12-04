@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://w1hmvcd8aax1"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_o6m7x"]
+
+[resource]
+script = ExtResource("1_o6m7x")
+card_name = "Blue Sky"
+desc = "[PASSIVE] Buff 3000 điểm cho các lá bài trên sân của mình nhưng bị phê đá. Nếu bị dịch chuyển đi khỏi vị trí ban đầu, ai cầm phải sẽ không được cộng điểm mà bị phê đá trên sân hoặc trên tay trong 3 lượt. Không tính vào tổng điểm."
+race = "Object"
+ki = "No Ki"
+moral = "Neutral"
+lore = null

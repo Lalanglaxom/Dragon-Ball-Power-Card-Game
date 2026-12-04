@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dgdwn2u3gp7jy"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_brhow"]
+
+[resource]
+script = ExtResource("1_brhow")
+power = 5800
+card_name = "Vegeta \"Dark Aura\""
+desc = "[PASSIVE] Miễn nhiễm với Ki tà ác. 
+[SKILL] Hấp thụ các lá có ki tà ác trên sân, mỗi lá hấp thụ 300 sức mạnh.
+[SKILL] Giải trừ các lá đồng minh bị nhiễm ki tà ác."
+race = "Saiyan"
+ki = "Dark Ki"
+moral = "Good"
+lore = null

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://gt20aj36yrru"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_yhjfn"]
+
+[resource]
+script = ExtResource("1_yhjfn")
+power = 7300
+card_name = "Ultra Ego Vegeta"
+desc = "[SKILL] Khi bị tấn công mục tiêu, Vegeta có thể phản đòn bằng một đòn tấn công Hakai một lá ngẫu nhiên đối phương."
+race = "Saiyan"
+ki = "God Ki"
+moral = "Good"
+lore = null

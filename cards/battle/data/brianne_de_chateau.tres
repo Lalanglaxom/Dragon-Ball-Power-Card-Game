@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://oat6t7ql00yj"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_nw0of"]
+
+[resource]
+script = ExtResource("1_nw0of")
+power = 1300
+card_name = "Brianne de Chateau"
+desc = "[SKILL] Đổi mục tiêu của 1 hiệu ứng mục tiêu về bản thân."
+race = "Alien"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

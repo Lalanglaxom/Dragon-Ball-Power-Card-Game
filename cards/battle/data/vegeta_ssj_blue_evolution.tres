@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cl5w0q64hfjpy"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_4dsqk"]
+
+[resource]
+script = ExtResource("1_4dsqk")
+power = 4500
+card_name = "Vegeta SSJ Blue Evolution"
+desc = "[SKILL] Tung ra đòn tự sát với sức mạnh là 5000. Toàn bộ lá trên sân dưới 5000 sức mạnh sẽ chết."
+race = "Saiyan"
+ki = "God Ki"
+moral = "Good"
+lore = null

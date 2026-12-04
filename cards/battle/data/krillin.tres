@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bnh16qklbwf0c"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_0airk"]
+
+[resource]
+script = ExtResource("1_0airk")
+power = 650
+card_name = "Krillin"
+desc = "[PASSIVE] Khi Krillin chết đi, thì ngay lập tức 1 thằng Goku team mình được nâng cấp lên 1 form.
+[SKILL] Krillin có thể ném senzu cho một lá trên sân.
+"
+race = "Human"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

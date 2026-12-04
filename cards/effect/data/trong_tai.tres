@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://xom4iapet6ni"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_jyhy5"]
+
+[resource]
+script = ExtResource("1_jyhy5")
+card_name = "Trọng Tài"
+desc = "[EFFECT] Khi sử dụng, lượt đi của các bên sẽ do người sở hữu lá bài này quyết định"
+race = "Human"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

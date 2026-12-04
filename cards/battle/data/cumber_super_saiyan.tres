@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://c0gs07bxuf8p0"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_8y7sj"]
+
+[resource]
+script = ExtResource("1_8y7sj")
+power = 5000
+card_name = "Cumber Super Saiyan"
+desc = "[SKILL] Mục tiêu một lá mở trên sân yếu hơn Cumber, lá đó bị giảm 50% sức mạnh và trở thành đồng minh Cumber."
+race = "Saiyan"
+ki = "Normal Ki"
+moral = "Evil"
+lore = null

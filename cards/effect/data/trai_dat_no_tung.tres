@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://c8g01drekulxk"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_6bpw3"]
+
+[resource]
+script = ExtResource("1_6bpw3")
+card_name = "Trái Đất Nổ Tung"
+desc = "[SUMMON] Điều kiện chiêu mộ là phải tích đủ 3 sự kiện ức chế.
+[EFFECT] Trái đất nổ tung, toàn bộ chiến binh trên sân không thở được ngoài vũ trụ phải chết. Sử dụng bất kỳ lúc nào mày thích. 
+"
+race = "Object"
+ki = "No Ki"
+moral = "Neutral"
+lore = null

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://jgq21qbexfyl"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_63504"]
+
+[resource]
+script = ExtResource("1_63504")
+power = 3900
+card_name = "Xeno Baby Vegeta"
+desc = "[SKILL] Hoán đổi sức mạnh với 1 lá úp trên sân."
+race = "Saiyan"
+ki = "Normal Ki"
+moral = "Evil"
+lore = null

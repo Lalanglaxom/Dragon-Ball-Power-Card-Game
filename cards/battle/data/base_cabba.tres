@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://brxmndmuvwnpm"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_d5qy4"]
+
+[resource]
+script = ExtResource("1_d5qy4")
+power = 1600
+card_name = "Base Cabba"
+desc = "[PASSIVE] Khắc chế hoàn toàn Gogeta SSJ4."
+race = "Saiyan"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

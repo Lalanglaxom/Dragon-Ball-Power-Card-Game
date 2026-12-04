@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bllxecle5c10m"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_o12u3"]
+
+[resource]
+script = ExtResource("1_o12u3")
+power = 4800
+card_name = "Anilaza The Four-Fold Union"
+desc = "[PASSIVE] Lá này chỉ chết trong chiến đấu khi có một lá đối phương lớn hơn 5000 sức mạnh."
+race = "Alien"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

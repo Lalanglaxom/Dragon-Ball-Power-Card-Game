@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://mxq3m0f5at61"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_icqk6"]
+
+[resource]
+script = ExtResource("1_icqk6")
+power = 8500
+card_name = "Vegito SSJ 4 Limit Breaker"
+desc = "[SKILL] [TARGET] Khi sắp dính kỹ năng mục tiêu, chọn một lá ngẫu nhiên đối phương, lá đó sẽ dính năng lực thay cho Vegito 1 lần."
+race = "Saiyan"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

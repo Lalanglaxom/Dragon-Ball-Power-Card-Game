@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://bde5nmwte5uqd"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_higdq"]
+
+[resource]
+script = ExtResource("1_higdq")
+card_name = "Belmod"
+desc = "[EFFECT] Hủy diệt 1 lá bất kỳ trên sân của mỗi người chơi. 
+[PASSIVE] Lá này nếu bị Hakai thì sẽ Hakai lại 1 lá ngẫu nhiên trên tay những người còn lại. Thứ tự theo lượt."
+race = "Divine"
+ki = "God Ki"
+moral = "Neutral"
+lore = null

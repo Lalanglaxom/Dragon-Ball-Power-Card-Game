@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cywyam4fw7u6p"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_q5ivb"]
+
+[resource]
+script = ExtResource("1_q5ivb")
+power = 6500
+card_name = "Gamma 3"
+desc = "Hợp nhất bình thường giữa Gamma 1 & 2. 
+[SKILL] Có khả năng tự hủy, khiến toàn bộ đấu thủ từ 6000 điểm trở xuống của team địch phải chết."
+race = "Android"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

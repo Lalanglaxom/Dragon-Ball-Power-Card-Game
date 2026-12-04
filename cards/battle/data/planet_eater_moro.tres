@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cy8n4uuk21ty7"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_306cb"]
+
+[resource]
+script = ExtResource("1_306cb")
+power = 6400
+card_name = "Planet-Eater Moro"
+desc = "[SKILL] Copy được 1 kỹ năng của các lá mở trên sân."
+race = "Alien"
+ki = "God Ki"
+moral = "Evil"
+lore = null

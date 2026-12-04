@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dkcaoaa0pjqav" path="res://players/player.gd" id="1_jnab5"]
 [ext_resource type="Script" uid="uid://by3fc084wfy47" path="res://players/hud.gd" id="2_i6aj8"]
+[ext_resource type="Texture2D" uid="uid://c8lbrrxsldpj2" path="res://cards/battle/image/battle_Base_Cabba.png" id="3_wu7mp"]
 
 [sub_resource type="SystemFont" id="SystemFont_l271l"]
 font_names = PackedStringArray("Century Gothic")
@@ -41,6 +42,21 @@ corner_radius_top_right = 3
 corner_radius_bottom_right = 3
 corner_radius_bottom_left = 3
 corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_60y4r"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+bg_color = Color(0.1, 0.1, 0.1, 0.90588236)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="SystemFont" id="SystemFont_wu7mp"]
+font_names = PackedStringArray("Leelawadee")
 
 [node name="Player" type="Node" unique_id=1164593419 groups=["Player"]]
 script = ExtResource("1_jnab5")
@@ -110,6 +126,43 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_l271l")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_wu7mp")
 theme_override_styles/hover = SubResource("StyleBoxFlat_i6aj8")
 text = "Hạ Form"
+
+[node name="CardPreview" type="VBoxContainer" parent="CanvasLayer" unique_id=431885414]
+custom_minimum_size = Vector2(200, 280)
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 15.0
+offset_top = -210.0
+offset_right = 215.0
+offset_bottom = 210.0
+grow_vertical = 2
+
+[node name="PreviewImage" type="TextureRect" parent="CanvasLayer/CardPreview" unique_id=1603605552]
+custom_minimum_size = Vector2(200, 280)
+layout_mode = 2
+texture = ExtResource("3_wu7mp")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Panel" type="Panel" parent="CanvasLayer/CardPreview" unique_id=730859364]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_60y4r")
+
+[node name="PreviewText" type="RichTextLabel" parent="CanvasLayer/CardPreview/Panel" unique_id=1610588302]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/normal_font = SubResource("SystemFont_wu7mp")
+theme_override_font_sizes/normal_font_size = 14
+text = "[SUMMON] Khi Universe Tree hấp thụ 30000 sức mạnh từ mộ của bất kì người chơi nào thì có thể tạo ra.
+[FIELD] Mỗi lượt, hoặc khi lá này kích hoạt, một lá ngẫu nhiên úp hay mở mỗi người đều sẽ bị đảo nghịch kỹ năng và sử dụng nó.
+"
+fit_content = true
 
 [connection signal="pressed" from="CanvasLayer/CardFieldOption/HBoxContainer/FlipButton" to="." method="_on_flip_button_pressed"]
 [connection signal="pressed" from="CanvasLayer/CardFieldOption/HBoxContainer/SwitchButton" to="." method="_on_switch_button_pressed"]

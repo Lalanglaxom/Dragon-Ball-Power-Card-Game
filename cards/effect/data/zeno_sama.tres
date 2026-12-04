@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://bko5g86otcwmf"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_r5t4r"]
+
+[resource]
+script = ExtResource("1_r5t4r")
+card_name = "Zeno Sama"
+desc = "[SUMMON] Khi mày đã tích đủ 5 sự kiện ức chế thì được chiêu mộ lá bài này. 
+[EFFECT] Cho phép xóa bỏ môi trường và toàn bộ các lá bài hiệu ứng trên tay các người chơi. "
+race = "Divine"
+ki = "God Ki"
+moral = "Neutral"
+lore = null

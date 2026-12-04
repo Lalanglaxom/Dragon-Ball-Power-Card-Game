@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://db03jq78htspp"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_jymxh"]
+
+[resource]
+script = ExtResource("1_jymxh")
+power = 3800
+card_name = "Supreme Kai of Time Chronoa"
+desc = "[PASSIVE] Tăng thêm 1 tuổi cho toàn bộ đồng minh. Nếu hiến tế Toki Toki thì mỗi lượt Chronoa trên sân, đồng minh sẽ được cộng 1 tuổi."
+race = "God"
+ki = "God Ki"
+moral = "Good"
+lore = null

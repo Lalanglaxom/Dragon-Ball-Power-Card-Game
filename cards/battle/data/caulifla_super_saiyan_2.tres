@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cperulpw5x4ur"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_tdxqj"]
+
+[resource]
+script = ExtResource("1_tdxqj")
+power = 1800
+card_name = "Caulifla Super Saiyan 2"
+desc = "[SKILL] Khi sống qua 1 lượt, Caulifla sẽ có thể cướp Potara từ Kaioshin hoặc từ tay người chơi khác.
+[SKILL] Caulfla sẽ cướp Potara của Kaioshin nếu cùng ở trên sân."
+race = "Saiyan"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

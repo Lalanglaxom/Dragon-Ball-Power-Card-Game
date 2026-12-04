@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bkknqddu2n50y"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_28lpg"]
+
+[resource]
+script = ExtResource("1_28lpg")
+power = 4300
+card_name = "Cumber The Evil Saiyan"
+desc = "[SKILL] Tấn công điều khiển lá úp đối phương. Chết nếu yếu hơn lá mục tiêu."
+race = "Saiyan"
+ki = "Dark Ki"
+moral = "Evil"
+lore = null

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://28q0clsg0jeb"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_fwdw4"]
+
+[resource]
+script = ExtResource("1_fwdw4")
+power = 2300
+card_name = "Goku Super Saiyan God"
+desc = "[SKILL] Có thể khóa kỹ năng một lá mở có sức mạnh từ 200% Goku trở xuống trên sân."
+race = "Saiyan"
+ki = "God Ki"
+moral = "Good"
+lore = null

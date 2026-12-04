@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://dwleps5an3bwi"]
 
-[ext_resource type="Script" uid="uid://cmfgl1h8jab5s" path="res://card/script/card_3d.gd" id="1_jfsc6"]
-[ext_resource type="Texture2D" uid="uid://ci7hlcca2jmhq" path="res://card/battle/image/742x1122/05_Caulifla Super Saiyan 2.png" id="2_it1o3"]
-[ext_resource type="Texture2D" uid="uid://dg4kpc5i7lnaw" path="res://card/battle/image/742x1122/back.png" id="3_et54n"]
+[ext_resource type="Script" uid="uid://cmfgl1h8jab5s" path="res://cards/script/card_3d.gd" id="1_jfsc6"]
+[ext_resource type="Texture2D" uid="uid://ci7hlcca2jmhq" path="res://cards/battle/image/742x1122/05_Caulifla Super Saiyan 2.png" id="2_it1o3"]
+[ext_resource type="Texture2D" uid="uid://dg4kpc5i7lnaw" path="res://cards/battle/image/742x1122/back.png" id="3_et54n"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_5tc7q"]
 size = Vector3(1, 0.01, 1.4)

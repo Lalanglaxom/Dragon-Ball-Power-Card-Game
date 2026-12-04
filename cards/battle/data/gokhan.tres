@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://ce6pjk5pg38cu"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_c7bk2"]
+
+[resource]
+script = ExtResource("1_c7bk2")
+power = 23000
+card_name = "Gokhan"
+desc = "[FUSION] Hợp thể giữa Goku MUI và Gohan Beast.
+[PASSIVE] Mỗi khi có 1 sự kiện ức chế diễn ra , ngoài cộng 500 điểm thì Gokhan còn nhận được 1 lần né tránh như Mui Goku. "
+race = "Divine"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

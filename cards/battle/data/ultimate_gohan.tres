@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://btjb1tx3dvmok"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_ess10"]
+
+[resource]
+script = ExtResource("1_ess10")
+power = 2900
+card_name = "Ultimate Gohan"
+desc = "[EVOLUTION] Trở thành Beast Gohan nếu một lá người tốt đồng minh chết trên sân và Gohan cũng ở trên sân."
+race = "Saiyan"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

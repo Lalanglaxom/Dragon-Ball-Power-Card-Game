@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://de20qg4vlndk2"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_fht85"]
+
+[resource]
+script = ExtResource("1_fht85")
+power = 1200
+card_name = "Kakunsa"
+desc = "[SKILL] Mục tiêu 1 lá úp trên sân. Lá đó bị trừ 200 sức mạnh mỗi lượt."
+race = "Alien"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

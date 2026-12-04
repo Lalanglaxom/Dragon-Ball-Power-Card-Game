@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://b3n5x7i532c3q"]
+
+[ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="1_lx0ha"]
+
+[resource]
+script = ExtResource("1_lx0ha")
+card_name = "Nami"
+desc = "The sharp-witted, treasure-loving navigator of the Straw Hat Pirates in One Piece. Armed with her weather-manipulating Clima-Tact and unmatched meteorological intuition, she charts perilous Grand Line waters toward her dream of drawing a complete world map while keeping her reckless crewmates from financial ruin."
+race = "Human"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

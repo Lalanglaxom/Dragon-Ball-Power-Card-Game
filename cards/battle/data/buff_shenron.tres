@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://d01vmy74bmhq8"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_ber8b"]
+
+[resource]
+script = ExtResource("1_ber8b")
+power = 2850
+card_name = "Buff Shenron"
+desc = "[SKILL][FLIP] Hạ 1 form tất cả lá trên sân."
+race = "God"
+ki = "God Ki"
+moral = "Evil"
+lore = null

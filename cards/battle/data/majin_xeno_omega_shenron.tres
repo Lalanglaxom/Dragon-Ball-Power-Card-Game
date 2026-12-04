@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cpj7stm7fr0lj"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_6rx66"]
+
+[resource]
+script = ExtResource("1_6rx66")
+power = 5400
+card_name = "Majin Xeno Omega Shenron"
+desc = "[SKILL] Chọn 1 lá từ bộ bài bên ngoài rồi đưa vào sân làm đối thủ riêng biệt. Bất kỳ lá bài nào ở trên sân yếu hơn lá đó thì sẽ bị giết (trừ lá này)"
+race = "Demon"
+ki = "Dark Ki"
+moral = "Evil"
+lore = null

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bblm17qhmdgc1"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_ekgvp"]
+
+[resource]
+script = ExtResource("1_ekgvp")
+power = 8000
+card_name = "Dark King Mechikabura"
+desc = "[SUMMON] Khi 3 lá trên 7000 trong bộ bài của bị mất đi 1 cách vớ vẩn thì được hiến tế 1 lá bài chính nghĩa bất kỳ để chiêu mộ lá này. 
+[PASSIVE] Lá bài này truyền Ki tà ác cho toàn bộ đấu sĩ trên tay và Buff tất cả 1000 sức mạnh (không tính lá này)."
+race = "Demon"
+ki = "Dark Ki"
+moral = "Evil"
+lore = null

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://bgd5t3n8ylqv4"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_mgm16"]
+
+[resource]
+script = ExtResource("1_mgm16")
+card_name = "God Satan"
+desc = "[EFFECT] Hoán đổi tối đa 3 lá ngẫu nhiên trên tay của tất cả với mộ của đối phương, người dùng lá này được lựa chọn mộ cho từng người chơi."
+race = "Human"
+ki = "God Ki"
+moral = "Good"
+lore = null

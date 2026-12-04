@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://nty3vfwtatip"]
+
+[ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="1_1cp75"]
+
+[resource]
+script = ExtResource("1_1cp75")
+card_name = "Keqing"
+desc = "Ngọc Hành Tinh của Thất Tinh Liyue trong Genshin Impact, nổi tiếng với sự quyết đoán, thực tế và tinh thần tự lực cánh sinh. Không mù quáng ỷ lại vào thần linh, cô dùng kiếm pháp hệ Lôi chớp nhoáng để kiến tạo tương lai Liyue, dù sau vẻ ngoài nghiêm khắc vẫn thầm ngưỡng mộ Nham Vương Đế Quân."
+race = "Human"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

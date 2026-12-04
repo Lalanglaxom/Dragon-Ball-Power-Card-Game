@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://be68x2c12e687"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_f1q11"]
+
+[resource]
+script = ExtResource("1_f1q11")
+power = 8500
+card_name = "Gogeta SSGSS"
+desc = "[SKILL] Trong lượt đầu, Buff sức mạnh Gogeta lên 25%. Lượt sau Debuff sức mạnh 25%.
+[[SKILL] [TARGET] Tấn công một lá úp đối phương, nếu đó lá đó là kẻ xấu thì sẽ chết. Khi thất bại, Gogeta giảm 1000 sức mạnh.
+"
+race = "Saiyan"
+ki = "God Ki"
+moral = "Good"
+lore = null

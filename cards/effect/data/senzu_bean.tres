@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://cohtm3l7v84gg"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_5dcrn"]
+
+[resource]
+script = ExtResource("1_5dcrn")
+card_name = "Senzu Bean"
+desc = "[EFFECT] Hồi phục điểm sức mạnh của 1 lá bài về trạng thái bình thường
+[EFFECT] Tăng 1 tuổi cho lá bài dưới sân."
+race = "Object"
+ki = "No Ki"
+moral = "Neutral"
+lore = null

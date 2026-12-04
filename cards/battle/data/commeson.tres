@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dw66ni8fuuqir"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_i3bbo"]
+
+[resource]
+script = ExtResource("1_i3bbo")
+power = 1
+card_name = "Commeson"
+desc = "[PASSIVE] Trở thành một lá ngẫu nhiên bên phe đối phương.
+[PASSIVE] Nếu bị tấn công mục tiêu, Commeson sẽ trở thành lá tấn công."
+race = "Human"
+ki = "Variety Ki"
+moral = "Evil"
+lore = null

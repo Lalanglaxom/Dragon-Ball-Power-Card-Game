@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://dj4m3hfxa6uh5"]
+
+[ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="1_7caow"]
+
+[resource]
+script = ExtResource("1_7caow")
+card_name = "Nigolet Everplantation"
+desc = "A playful fandom wordplay on Violet Evergarden's stoic protagonist, the former child soldier turned Auto Memory Doll. Emotionally scarred by war, she travels across post-war lands writing heartfelt letters for clients, gradually learning empathy, human connection, and the true meaning behind the words \"I love you.\""
+race = "Spirit"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

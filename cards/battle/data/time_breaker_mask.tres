@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dbme7nluxo2gp"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_varry"]
+
+[resource]
+script = ExtResource("1_varry")
+card_name = "Time Breaker Mask"
+desc = "[SKILL] Nếu đối phương tấn công vào, thì sẽ trở thành phe ta. Có thể đeo cho một lá đồng minh. Lá nào đeo mặt nạ sẽ bị nhiễm hắc ki. Không tính vào tổng sức mạnh."
+race = "Object"
+ki = "Dark Ki"
+moral = "Neutral"
+lore = null

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://dxwsrp0gtporo"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_2q0sv"]
+
+[resource]
+script = ExtResource("1_2q0sv")
+card_name = "Kusu"
+desc = "[EFFECT] Copy hiệu ứng một lá bất kì, nếu làm thế Kusu sẽ không được sử dụng trong lượt đó."
+race = "Divine"
+ki = "God Ki"
+moral = "Neutral"
+lore = null

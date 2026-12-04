@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://uiphy1o53u4n"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_4dbly"]
+
+[resource]
+script = ExtResource("1_4dbly")
+card_name = "Porunga"
+desc = "[EFFECT] Có thể hồi sinh ngẫu nhiên 1 lá bài chiến binh.
+[EFFECT] Khai phá tiềm năng Buff 3000 sức mạnh cho 1 lá chiến binh dưới sân."
+race = "Demon"
+ki = "Normal Ki"
+moral = "Neutral"
+lore = null

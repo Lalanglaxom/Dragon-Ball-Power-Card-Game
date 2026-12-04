@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dsxf3ibdl8mrs"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_hveql"]
+
+[resource]
+script = ExtResource("1_hveql")
+power = 5300
+card_name = "Vegeta SSJ4 Limit Breaker"
+desc = "[SKILL] Có thể nhận dính chiêu 1 lần thay một lá Goku bất kì.
+[EVOLUTION] Có thể tiến hóa thành SSJ5 khi có một lá Goku trong trận đấu nâng form thành SSJ5 hay Ultra Instinct."
+race = "Saiyan"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://b7f3pa2cupn1d"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_g0lkk"]
+
+[resource]
+script = ExtResource("1_g0lkk")
+power = 8000
+card_name = "Ultra Demigra"
+desc = "[SUMMON] Khi 3 lá trên 7000 trong bộ bài của bị mất đi 1 cách vớ vẩn thì được hiến tế 1 lá bài chính nghĩa bất kỳ để chiêu mộ lá này.
+[SKILL] Có thể phản đòn điều hướng đến đối tượng chỉ định. 
+[PASSIVE] Khi trên sân, Demigra mở slot thứ 4 cho tất cả người chơi, nếu slot thứ 4 của bản thân là kẻ ác thì kẻ đó được +2000 sức mạnh."
+race = "Alien"
+ki = "God Ki"
+moral = "Evil"
+lore = null

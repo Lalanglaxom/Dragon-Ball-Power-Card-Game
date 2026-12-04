@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://gevtn6phm2hc"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_sif13"]
+
+[resource]
+script = ExtResource("1_sif13")
+card_name = "Toki Toki"
+desc = "[EFFECT] Vô hiệu hóa 1 đòn hakai .
+[EFFECT] Xóa bỏ mọi hiệu ứng xấu của các lá trên sàn đang dính."
+race = "God"
+ki = "God Ki"
+moral = "Good"
+lore = null

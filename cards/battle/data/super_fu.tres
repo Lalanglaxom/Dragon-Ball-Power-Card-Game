@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dua6bucugsvsv"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_fr2ku"]
+
+[resource]
+script = ExtResource("1_fr2ku")
+power = 4600
+card_name = "Super Fu"
+desc = "[SKILL] Mục tiêu 1 lá úp trên sân đối phương, lá này được tăng 300 sức mạnh nhưng không thể sử dụng kỹ năng. 
+[EVOLUTION] Hiến tế Towa the Demon Godess cho Super Fu thì sẽ trở thành Dark King Fu."
+race = "Demon"
+ki = "Dark Ki"
+moral = "Evil"
+lore = null

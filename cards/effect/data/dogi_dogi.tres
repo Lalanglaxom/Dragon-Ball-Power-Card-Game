@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://bobpwfthbe2nt"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_k43qn"]
+
+[resource]
+script = ExtResource("1_k43qn")
+card_name = "Dogi Dogi"
+desc = "[EFFECT] Thổi bay hakai ngẫu nhiên về phía của các người chơi. 
+[EFFECT] Xóa bỏ mọi hiệu ứng xấu của các lá trên sàn đang dính."
+race = "God"
+ki = "God Ki"
+moral = "Good"
+lore = null

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dnq2m5sae1x3i"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_jxhvu"]
+
+[resource]
+script = ExtResource("1_jxhvu")
+power = 2500
+card_name = "Lagss of the Glass Tribe"
+desc = "[SKILL] Đóng băng 1 lá mở có sức mạnh từ 150% của Lagss trở xuống ở trên sân. "
+race = "Alien"
+ki = "Normal Ki"
+moral = "Evil"
+lore = null

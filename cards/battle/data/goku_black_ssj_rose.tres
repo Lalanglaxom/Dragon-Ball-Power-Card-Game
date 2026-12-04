@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://3r6p2yreshwn"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_gj7fe"]
+
+[resource]
+script = ExtResource("1_gj7fe")
+power = 3700
+card_name = "Goku Black SSJ Rose"
+desc = "[SKILL] Triệu hồi một phân thân vào ô trống trên sân của đối phương, phân thân có 50% sức mạnh của Black. Phân thân tính điểm cho phe Black."
+race = "Saiyan/God"
+ki = "God Ki"
+moral = "Evil"
+lore = null

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cgq7wl800fbfi"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_55wb2"]
+
+[resource]
+script = ExtResource("1_55wb2")
+power = 5300
+card_name = "SSJ 4 Limit Breaker Goku"
+desc = "[SKILL] Tăng 200 sức mạnh cho mỗi Saiyan hoặc Xeno đồng minh mở trên sân. 
+[EVOLUTION] Nếu mộ của người sở hữu có ít nhất 8 chiến binh. Goku có thể tiến hóa thành SSJ5.
+"
+race = "Saiyan"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

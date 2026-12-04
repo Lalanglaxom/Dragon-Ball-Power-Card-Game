@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cd0skl1iwtuld"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_r1aa3"]
+
+[resource]
+script = ExtResource("1_r1aa3")
+power = 6200
+card_name = "Broly Legendary Super Saiyan"
+desc = "[PASSIVE] Tăng 500 sức mạnh mỗi lượt còn sống. Chỉ áp dụng cho hình thái này."
+race = "Saiyan"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

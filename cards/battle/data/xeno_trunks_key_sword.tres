@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dbk1c0e0elav0"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_ntcgm"]
+
+[resource]
+script = ExtResource("1_ntcgm")
+power = 8100
+card_name = "Xeno Trunks Key Sword"
+desc = "[SUMMON] Khi Trunks God được Chronoa truyền sức mạnh để mở phong ấn Key Sword.
+[SKILL] [TARGET] Trunks có thể sử dụng siêu vũ khí này để chém chết kẻ thù & phong ấn sức mạnh của hắn vào mê cung vĩnh cửu (khi dành chiến thắng)."
+race = "Saiyan"
+ki = "God Ki"
+moral = "Good"
+lore = null

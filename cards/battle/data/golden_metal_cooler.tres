@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://0ym54xrwvx3w"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_0bjiy"]
+
+[resource]
+script = ExtResource("1_0bjiy")
+power = 5100
+card_name = "Golden Metal Cooler"
+desc = "[PASSIVE] Tự sửa chữa trở về sức mạnh tốt nhất vào lượt sau."
+race = "Alien"
+ki = "Normal Ki"
+moral = "Evil"
+lore = null

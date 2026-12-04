@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://ct3enrmmi22pf"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_cl8ma"]
+
+[resource]
+script = ExtResource("1_cl8ma")
+power = 3600
+card_name = "Hit the Infallible"
+desc = "[SKILL] Bỏ qua 1 lượt tham gia trận đấu. Nếu làm vậy lượt sau có thể tấn công chỉ định 1 lá trên sân."
+race = "Alien"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

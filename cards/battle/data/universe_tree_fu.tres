@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://b1oqw1rtnft1m"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_sxery"]
+
+[resource]
+script = ExtResource("1_sxery")
+power = 12000
+card_name = "Universe Tree FU"
+desc = "[SUMMON] Khi hội tụ đủ Dark King Fu, Dogi Dogi & vũ trụ giả đang kích hoạt, thì được phép chiêu mộ lá bài này. 
+[SKILL] Hoán đổi vị trí các lá mở yếu hơn Fu trên sân
+[SKILL] Xóa năng lực xấu mà đấu sĩ đồng minh dính phải.
+[SKILL] Ở vũ trụ giả, Fu có thể hồi sinh tất cả các lá bài ác nhân trên mộ của tất cả người chơi."
+race = "Divine"
+ki = "Dark Ki"
+moral = "Evil"
+lore = null

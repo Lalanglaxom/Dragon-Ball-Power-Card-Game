@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://b3bt0f15ksdfd"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_ha8x7"]
+
+[resource]
+script = ExtResource("1_ha8x7")
+power = 3100
+card_name = "Buff Porunga"
+desc = "[SKILL][FLIP] nâng form 1 lá đồng minh và toàn bộ các lá trên sân đối phương."
+race = "God"
+ki = "God Ki"
+moral = "Evil"
+lore = null

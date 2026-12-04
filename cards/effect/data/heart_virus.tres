@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://bchmqj1aem1n5"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_0sxv8"]
+
+[resource]
+script = ExtResource("1_0sxv8")
+card_name = "Heart Virus"
+desc = "[EFFECT] Khi sử dụng, toàn bộ Goku dưới sân tất cả người chơi và trên tay người sỡ hữu lá này sẽ bị nhiễm Virus. Lá Goku bị nhiễm Virus sẽ bị hạ form mỗi lượt trôi qua trên sân."
+race = "Virus"
+ki = "Normal Ki"
+moral = "Neutral"
+lore = null

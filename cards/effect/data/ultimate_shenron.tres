@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://xcps0fm2fisy"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_l1v1x"]
+
+[resource]
+script = ExtResource("1_l1v1x")
+card_name = "Ultimate Shenron"
+desc = "[SUMMON] Điều kiện lấy là khi mày đã thua 4 trận.
+[EFFECT] Trộn tất cả các lá bài còn lại trên tay người chơi với nhau và chia với số lá của mỗi người giữ nguyên như ngay trước khi sử dụng lá này. 
+"
+race = "Demon"
+ki = "Normal Ki"
+moral = "Evil"
+lore = null

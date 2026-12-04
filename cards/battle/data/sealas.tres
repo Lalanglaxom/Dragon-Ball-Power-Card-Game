@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bi8lad8nwsq0t"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_a1v22"]
+
+[resource]
+script = ExtResource("1_a1v22")
+power = 6700
+card_name = "Sealas"
+desc = "[PASSIVE] Trừ Hakai, hiệu ứng nào tác động làm lá bài này mất điểm hoặc rời khỏi vị trí ban đầu cũng đều phải trả giá. Tùy vào độ moi gây ra, kẻ sử dụng hiệu ứng phải trả cho người kiểm soát sealas bằng lá bài vippro hoặc lá bài cùi."
+race = "Alien"
+ki = "Normal Ki"
+moral = "Evil"
+lore = null

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://yex6hanl1ktq"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_53t15"]
+
+[resource]
+script = ExtResource("1_53t15")
+power = 4400
+card_name = "Kefla Legendary SSJ2"
+desc = "[SKILL][FLIP]Khiêu khích một lá mở ngẫu nhiên của đối phương. Lá đó phải tấn công Kefla."
+race = "Saiyan"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

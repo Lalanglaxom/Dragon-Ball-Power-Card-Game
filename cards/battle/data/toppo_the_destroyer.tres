@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://c5q6uepymhmac"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_mvn4g"]
+
+[resource]
+script = ExtResource("1_mvn4g")
+power = 4000
+card_name = "Toppo the Destroyer"
+desc = "[SKILL] Tấn công Hakai một lá úp đối phương."
+race = "Alien"
+ki = "God Ki"
+moral = "Good"
+lore = null

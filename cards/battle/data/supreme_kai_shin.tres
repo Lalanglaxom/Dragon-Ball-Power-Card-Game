@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://4ogdlgqem0x0"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_3v1gy"]
+
+[resource]
+script = ExtResource("1_3v1gy")
+power = 1700
+card_name = "Supreme Kai Shin"
+desc = "[SKILL] Đối thủ tự chọn một lá úp của mình trên sân và nói tên cho người sỡ hữu Shin biết. 
+[SKILL] Có thể đưa đôi bông tai potara của mình cho đồng đội sử dụng trên sân."
+race = "God"
+ki = "God Ki"
+moral = "Good"
+lore = null

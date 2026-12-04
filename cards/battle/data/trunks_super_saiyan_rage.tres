@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://b66hwwbphr0h0"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_j4hy7"]
+
+[resource]
+script = ExtResource("1_j4hy7")
+power = 3300
+card_name = "Trunks Super Saiyan Rage"
+desc = "[SKILL] Hấp thụ 20% sức mạnh từ mỗi lá đồng minh. Có thể tấn công một lá úp đối phương. Điểm của Trunks về bình thường ở lượt sau."
+race = "Saiyan/Human"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

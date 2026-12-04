@@ -3,7 +3,17 @@ class_name HUD
 
 @onready var card_field_option: HBoxContainer = $CardFieldOption
 
+# Preview Card
+@onready var preview_image: TextureRect = $CardPreview/PreviewImage
+@onready var preview_text: RichTextLabel = $CardPreview/Panel/PreviewText
+
+
 var player: Player
+
+
+func _ready() -> void:
+	pass
+
 
 func toggle_field_card_options(val: bool):
 	if val:

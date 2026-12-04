@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bj7pqhg3dbq1n"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_6s2hm"]
+
+[resource]
+script = ExtResource("1_6s2hm")
+power = 4700
+age = 5
+card_name = "Fused Zamasu"
+desc = "[PASSIVE] Trở thành Infinite Zamasu 2 lượt nếu bị tấn công mục tiêu. Vô hạn lượt nếu bị mục tiêu bởi Trunks Rage."
+race = "Saiyan/God"
+ki = "God Ki"
+moral = "Evil"
+lore = null

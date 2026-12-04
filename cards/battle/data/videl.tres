@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cjuq6y1rq77gd"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_2vjqp"]
+
+[resource]
+script = ExtResource("1_2vjqp")
+power = 3
+card_name = "Videl"
+desc = "[PASSIVE] Khắc chế toàn bộ Gohan hoặc năng form 1 Gohan trên sân."
+race = "Human"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

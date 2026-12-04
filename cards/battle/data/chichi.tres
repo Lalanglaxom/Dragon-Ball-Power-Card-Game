@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://ctcr2qdecw8uq"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_gja1p"]
+
+[resource]
+script = ExtResource("1_gja1p")
+power = 4
+card_name = "Chichi"
+desc = "[PASSIVE] Khắc chế toàn bộ Goku hoặc năng form 1 Goku trên sân
+"
+race = "Human"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://bxcysn0wrncoe"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_e0yxn"]
+
+[resource]
+script = ExtResource("1_e0yxn")
+card_name = "Diêm Vương"
+desc = "[EFFECT]  Tác động lên 1 lá ngẫu nhiên trong số những lá dưới 3000 sức mạnh của mỗi người chơi trên sân. Lá bị tác động không thể bị tiêu diệt từ 1 đến 3 lượt. Vẫn tính lá thí."
+race = "God"
+ki = "God Ki"
+moral = "Good"
+lore = null

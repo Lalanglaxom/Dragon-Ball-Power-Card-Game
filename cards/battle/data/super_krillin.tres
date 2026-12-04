@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://w2yhh7kbfdqg"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_w7wyb"]
+
+[resource]
+script = ExtResource("1_w7wyb")
+power = 750
+card_name = "Super Krillin"
+desc = "[SUMMON] Khi Krillin được hồi sinh sẽ trở thành lá này.
+[PASSIVE] Lá này khi chết sẽ trở về trên tay, dùng được 2 lần."
+race = "Human"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

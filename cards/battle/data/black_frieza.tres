@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cogkafdcewo2j"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_2m6on"]
+
+[resource]
+script = ExtResource("1_2m6on")
+power = 10000
+card_name = "Black Frieza"
+desc = "[SKILL] Khi tiến hóa từ Golden Frieza, lá này có thể nốc ao một lá yếu hơn Frieza trên sân đối phương. Lá bị nốc ao hạ về form thấp nhất."
+race = "Alien"
+ki = "Normal Ki"
+moral = "Evil"
+lore = null

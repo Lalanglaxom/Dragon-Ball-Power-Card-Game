@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bn85fx15ujs4m"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_cfps1"]
+
+[resource]
+script = ExtResource("1_cfps1")
+power = 6000
+card_name = "Ozotto"
+desc = "[SKILL] Nếu sân có slot trống, hấp thụ được 1 đấu sĩ bại trận & tạo ra 1 bản sao mới tương tự nhưng giữ điểm sức mạnh như Ozotto."
+race = "Alien"
+ki = "Normal Ki"
+moral = "Evil"
+lore = null

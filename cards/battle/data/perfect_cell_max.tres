@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://sj37bwqi5ldv"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_kp8fm"]
+
+[resource]
+script = ExtResource("1_kp8fm")
+power = 6900
+age = 3
+card_name = "Perfect Cell Max"
+desc = "[PASSIVE] Cell Max sẽ tăng 1 tuổi nếu đối phương không có đấu sĩ nào sức mạnh lớn hơn lá này. Cell Max không thể tăng tuổi theo cách nào khác."
+race = "Android"
+ki = "Normal Ki"
+moral = "Evil"
+lore = null

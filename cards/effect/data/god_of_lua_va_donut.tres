@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://7xewpsrfehvx"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_k1ccp"]
+
+[resource]
+script = ExtResource("1_k1ccp")
+card_name = "God of Lửa và Donut"
+desc = "[SUMMON] Được chiêu mộ khi chết 10 lá đầu tiên và chọn đúng mặt đồng xu, nếu chọn sai sẽ được Donut 0 điểm.
+[EFFECT] Chọn ngẫu nhiên 1 lá bài trên tay đối phương. Lá bài \"được chọn\" sẽ có vô hạn tuổi & cứ mỗi lượt trôi qua còn sống, giảm 200 sức mạnh toàn bộ các lá bài trên tay. "
+race = "Donut hoặc Divine"
+ki = "God Ki hoặc No Ki"
+moral = "Neutral"
+lore = null

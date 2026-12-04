@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://ckpqxxuegtcc4"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_ow8bk"]
+
+[resource]
+script = ExtResource("1_ow8bk")
+power = 5500
+card_name = "Masked Saiyan SSJ Rose 3"
+desc = "[PASSIVE] Khi tồn tại trong vũ trụ giả do cây vũ trụ tạo ra,  Black Goku có thể hấp thụ sức mạnh của vũ trụ và tăng 2000 sức mạnh."
+race = "Saiyan"
+ki = "God Ki"
+moral = "Evil"
+lore = null

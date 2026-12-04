@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bh504r3s2s7j0"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_b8evx"]
+
+[resource]
+script = ExtResource("1_b8evx")
+power = 2200
+card_name = "Putine"
+desc = "[SKILL] Tạo ra 1 vùng không gian riêng biệt. Có thể để 1 lá bất kỳ trên tay vào vùng này để tránh khỏi mọi năng lực. Vùng không gian này tồn tại trong 3 lượt, sau đó lá bài được nâng form nếu cách biệt giữa 2 form dưới 3k điểm sm"
+race = "Demon"
+ki = "Dark Ki"
+moral = "Evil"
+lore = null

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://c518a8loiq15v"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_2ontq"]
+
+[resource]
+script = ExtResource("1_2ontq")
+power = 8000
+card_name = "Dark King Fu"
+desc = "[SKILL] Hoán đổi các lá đang mở có điểm sức mạnh thấp hơn Fu trên sân, trừ bản thân Fu. Trong vũ trụ giả có thể hoán đổi với tất cả các lá đang mở."
+race = "Demon"
+ki = "Dark Ki"
+moral = "Evil"
+lore = null

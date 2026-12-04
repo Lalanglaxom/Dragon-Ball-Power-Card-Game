@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://ylguaqgvdd0n"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_5hwyk"]
+
+[resource]
+script = ExtResource("1_5hwyk")
+power = 1500
+card_name = "Tienshinhan"
+desc = "[SKILL] Có thể sử dụng Kihoho để áp chế một lá úp không thể lật lên tham gia trận đấu trong lượt đó. Sau đó, Tienshinhan chết."
+race = "Human"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

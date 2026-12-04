@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://tib7xxq6y4dm"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_hjuqa"]
+
+[resource]
+script = ExtResource("1_hjuqa")
+power = 5700
+card_name = "Vegeto Super Saiyan"
+desc = "[SKILL] [TARGET] Mục tiêu một lá trên sân đối phương. Lá đó không thể bị di chuyển vị trí lượt này."
+race = "Saiyan"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

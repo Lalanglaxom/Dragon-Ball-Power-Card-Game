@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://biuw3gmpaay6b"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_1h56o"]
+
+[resource]
+script = ExtResource("1_1h56o")
+card_name = "Shinobu Kochou"
+desc = "[EFFECT] Hạ một form của 2 lá trên tay đối phương."
+race = "Human"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

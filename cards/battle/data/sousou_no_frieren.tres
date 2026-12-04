@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dwo4m73l3r56m"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_pjgrc"]
+
+[resource]
+script = ExtResource("1_pjgrc")
+power = 250
+card_name = "Sousou no Frieren"
+desc = "[FUSION] Nữ chiến binh được tạo ra từ hợp thể giữa Frieza & Jiren. 
+[SKILL] Frieren có khả năng thu phục toàn bộ những lá trên sân chưa có vợ dưới 10K sức mạnh, số lượng phụ thuộc slot trống trên sân mình."
+race = "Elf"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

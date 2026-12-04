@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://b284lplfk6anc"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_dcsmn"]
+
+[resource]
+script = ExtResource("1_dcsmn")
+power = 3200
+card_name = "Gamma 1"
+desc = "[SKILL] Chọn 1 lá kẻ xấu bên sân đối phương. Gamma 1 sẽ tăng sức mạnh bằng 20% sức mạnh lá đó vào lượt sau."
+race = "Android"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

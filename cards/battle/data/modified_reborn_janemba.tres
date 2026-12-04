@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://c1n2jrrrud00x"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_ok6t7"]
+
+[resource]
+script = ExtResource("1_ok6t7")
+power = 5200
+card_name = "Modified Reborn Janemba"
+desc = "[SKILL]  Dịch chuyển hiệu ứng mục tiêu hướng về đồng minh sang ngẫu nhiên lá khác trên sân."
+race = "God"
+ki = "Dark Ki"
+moral = "Evil"
+lore = null

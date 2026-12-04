@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="EnvData" format=3 uid="uid://cir7b1vr2s3tl"]
+
+[ext_resource type="Script" uid="uid://blypn4o0mhjhx" path="res://cards/script/env_data.gd" id="1_oelf0"]
+
+[resource]
+script = ExtResource("1_oelf0")
+card_name = "Zamasu Infinity"
+desc = "[FIELD] Tiêu diệt tất cả các lá đấu sĩ của đối phương có điểm sức mạnh dưới 5000. Trừ lá cấp God, Divine."
+race = "Divine"
+ki = "God Ki"
+moral = "Evil"
+lore = null

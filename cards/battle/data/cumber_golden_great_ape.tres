@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://yfi443vnxdiv"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_onmp5"]
+
+[resource]
+script = ExtResource("1_onmp5")
+power = 5900
+card_name = "Cumber (Golden Great Ape)"
+desc = "[PASSIVE] Sau mỗi lượt, trở thành sở hữu của phe ngẫu nhiên."
+race = "Saiyan"
+ki = "Dark Ki"
+moral = "Evil"
+lore = null

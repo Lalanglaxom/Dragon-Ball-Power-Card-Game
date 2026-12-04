@@ -40,17 +40,18 @@ movie_writer/movie_file="E:/Videos/Captures/godot/power card game.avi"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/Todo_Manager/plugin.cfg", "res://addons/anthonyec.camera_preview/plugin.cfg", "res://addons/godot_state_charts/plugin.cfg")
+enabled=PackedStringArray("res://addons/PowerCardGenerator/plugin.cfg", "res://addons/Todo_Manager/plugin.cfg", "res://addons/anthonyec.camera_preview/plugin.cfg", "res://addons/godot_state_charts/plugin.cfg")
 
 [file_customization]
 
 folder_colors={
-"res://card/": "yellow",
+"res://cards/": "yellow",
 "res://environment/": "green",
 "res://hud/": "pink",
 "res://players/": "red",
 "res://scenes/": "orange",
-"res://sound/": "purple"
+"res://sound/": "purple",
+"res://system/": "orange"
 }
 
 [global_group]

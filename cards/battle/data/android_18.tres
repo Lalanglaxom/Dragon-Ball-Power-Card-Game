@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://ncxbhw537aj5"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_ur25c"]
+
+[resource]
+script = ExtResource("1_ur25c")
+power = 1700
+card_name = "Android 18"
+desc = "[PASSIVE] Khi Mr Satan gặp phải số 18, người chơi sở hữu Mr. Satan buộc phải đưa cho người chơi sở hữu số 18 2 lá bài vippro (tùy cảm nhận). Nếu không, Mr Satan chết."
+race = "Andoird/Human"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

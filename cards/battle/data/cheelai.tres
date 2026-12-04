@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cch5gcsixg33r"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_kkuse"]
+
+[resource]
+script = ExtResource("1_kkuse")
+power = 2
+card_name = "Cheelai"
+desc = "[PASSIVE] Khắc chế Broly all form trừ Broly SSJ4. 
+[PASSIVE] Có thể hiến tế trên tay để nâng form 1 Broly trên sân hoặc tất cả Broly trên sân khi Cheelai ở dưới sân."
+race = "Alien"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

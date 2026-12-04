@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://yl806mopwehw"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_c4tvw"]
+
+[resource]
+script = ExtResource("1_c4tvw")
+card_name = "Zalama"
+desc = "[SUMMON] Điều kiện chiêu mộ là phải làm 1 điều gì đó có lợi cho các đối thủ.
+[EFFECT] Cho phép sắp đặt toàn bộ trận đấu diễn ra theo ý mình (về cả kỹ năng lẫn lượt chơi của đấu thủ)."
+race = "Divine"
+ki = "God Ki"
+moral = "Neutral"
+lore = null

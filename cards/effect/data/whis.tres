@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://jgynkrw55g37"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_d81ef"]
+
+[resource]
+script = ExtResource("1_d81ef")
+card_name = "Whis"
+desc = "[EFFECT] Khi có người chơi sử dụng năng lực, có thể đảo ngược thời gian trước khi làm hành động đó."
+race = "Divine"
+ki = "God Ki"
+moral = "Neutral"
+lore = null

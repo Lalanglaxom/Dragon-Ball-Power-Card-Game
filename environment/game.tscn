@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://dqaebtakgg5l3" path="res://environment/texture/space.jpg" id="1_6wjyk"]
 [ext_resource type="Texture2D" uid="uid://b6pfq67jv6c7p" path="res://environment/texture/glowing-sky-sphere-orbits-starry-galaxy-generated-by-ai_188544-15599.png" id="2_gmqp1"]
-[ext_resource type="PackedScene" uid="uid://bktr32a4r1ojo" path="res://card/tscn/card_3d.tscn" id="3_cke4s"]
+[ext_resource type="PackedScene" uid="uid://bktr32a4r1ojo" path="res://cards/tscn/card_3d.tscn" id="3_cke4s"]
 [ext_resource type="PackedScene" uid="uid://dkx6uk6xtw1yr" path="res://players/player.tscn" id="4_16ntc"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_6wjyk"]

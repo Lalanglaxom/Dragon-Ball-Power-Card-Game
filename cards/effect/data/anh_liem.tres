@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://dht2hjmvyp1j0"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_g6cxp"]
+
+[resource]
+script = ExtResource("1_g6cxp")
+card_name = "Anh Liêm"
+desc = "[SUMMON] Khi phát hiện 1 hành vi không liêm của người chơi khác
+[EFFECT] Người sở hữu lá bài này có thể lấy nguyên bộ bài của người chơi đó và chơi hộ 1 ván."
+race = "Saiyan"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

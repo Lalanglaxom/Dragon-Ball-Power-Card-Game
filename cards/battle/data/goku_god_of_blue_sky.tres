@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://idqst28lmg37"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_4a212"]
+
+[resource]
+script = ExtResource("1_4a212")
+power = 15000
+card_name = "Goku God Of Blue Sky"
+desc = "[SUMMON] Khi goku blue ở trên sân hoặc trên tay, mà đồng thời lá blue sky cũng đang cùng ở trên sân hoặc trên tay bị nổ, thì chiêu mộ được lá bài này.
+[PASSIVE] Tiêu diệt được toàn bộ cái ác hiện diện trên sân, trừ cấp Divine. 
+"
+race = "Divine"
+ki = "God Ki"
+moral = "Good"
+lore = null

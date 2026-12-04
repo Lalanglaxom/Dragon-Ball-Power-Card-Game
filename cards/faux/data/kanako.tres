@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://b1vki7pmfcyeb"]
+
+[ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="1_acsby"]
+
+[resource]
+script = ExtResource("1_acsby")
+card_name = "KanaK.O"
+desc = "A punchy, knockout-themed twist on the quiet, butterfly-clad Demon Slayer from Demon Slayer: Kimetsu no Yaiba. Trained in Flower Breathing and blessed with superhuman eyesight, she evolves from an indecisive, coin-flipping survivor into a fearless, decisive warrior capable of delivering devastating final blows."
+race = "Human"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://bwn4uqie2ncln"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_fh0r4"]
+
+[resource]
+script = ExtResource("1_fh0r4")
+card_name = "Lá bài từ chối"
+desc = "[SUMMON] Điều kiện sử dụng là phải chấp nhận 1 lời yếu cầu từ các người chơi còn lại
+[EFFECT] Khi sử dụng có thể từ chối bất kỳ điều gì mà mình không thích của trận đấu."
+race = "Human"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

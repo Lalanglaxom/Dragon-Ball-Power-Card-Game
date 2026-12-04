@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://n70vuoymlw2f"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_tq71o"]
+
+[resource]
+script = ExtResource("1_tq71o")
+power = 500
+card_name = "Chiaotzu"
+desc = "[SKILL] Khi đối phương không ra đủ 3 slot, chaotzu có thể kích hoạt chế độ tự hủy để chiếm lấy các slot đó trong 1 lượt sau. "
+race = "Human"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

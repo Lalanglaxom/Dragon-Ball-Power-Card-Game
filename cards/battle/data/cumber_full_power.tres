@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bj48hrixosadc"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_yb4df"]
+
+[resource]
+script = ExtResource("1_yb4df")
+power = 7100
+card_name = "Cumber Full Power"
+desc = "[PASSIVE] Khi mục tiêu vào cumber, đối thủ nếu dưới 6000 điểm sẽ bị nhiễm ki tà ác và trở thành nô lệ mất kiểm soát (giảm 50% sức mạnh)."
+race = "Saiyan"
+ki = "Normal Ki"
+moral = "Evil"
+lore = null

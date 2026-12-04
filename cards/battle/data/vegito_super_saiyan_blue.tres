@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bl02wm64h34u4"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_nfmem"]
+
+[resource]
+script = ExtResource("1_nfmem")
+power = 8500
+card_name = "Vegito Super Saiyan Blue"
+desc = "[SKILL] Trong lượt đầu, Buff sức mạnh Vegito lên 25%. Lượt sau Debuff sức mạnh 25%.
+[SKILL] [TARGET] Mục tiêu một lá trên sân đối phương. Lá đó không thể bị di chuyển vị trí lượt này."
+race = "Saiyan"
+ki = "God Ki"
+moral = "Good"
+lore = null

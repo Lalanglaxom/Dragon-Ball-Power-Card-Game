@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://ipmfyh1n5hye"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_qqdtx"]
+
+[resource]
+script = ExtResource("1_qqdtx")
+card_name = "Shenron"
+desc = "[EFFECT] Hồi sinh 1 lá chiến binh bất kỳ (chỉ những ai mới chết 1 lần); 
+[EFFECT] Dịch chuyển 1 lá bài trên sân của mình về lại trên tay trước khi gặp nguy hiểm
+"
+race = "Demon"
+ki = "Normal Ki"
+moral = "Neutral"
+lore = null

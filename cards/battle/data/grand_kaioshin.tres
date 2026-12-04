@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://b3ygopcwfh8l3"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_nrnwm"]
+
+[resource]
+script = ExtResource("1_nrnwm")
+power = 3900
+age = 5
+card_name = "Grand Kaioshin"
+desc = "[PASSIVE] Miễn nhiễm mọi hiệu ứng giảm điểm, giảm kỹ năng. 
+[SKILL] Hấp thụ 10% sức mạnh lá yếu hơn bản thân khi thắng."
+race = "God"
+ki = "God Ki"
+moral = "Good"
+lore = null

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://b8a8pi2hgkhtd"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_8mitu"]
+
+[resource]
+script = ExtResource("1_8mitu")
+power = 7200
+card_name = "Beast Gohan"
+desc = "[PASSIVE] Mỗi 2 sự kiện ức thì được tăng 500 sức mạnh. "
+race = "Saiyan"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

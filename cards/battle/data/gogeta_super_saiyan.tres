@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://du2poo3et6xy6"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_ujl55"]
+
+[resource]
+script = ExtResource("1_ujl55")
+power = 5700
+card_name = "Gogeta Super Saiyan"
+desc = "[SKILL] [TARGET] Tấn công một lá úp đối phương, nếu đó lá đó là kẻ xấu thì sẽ chết. Khi thất bại, Gogeta giảm 700 sức mạnh."
+race = "Saiyan"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

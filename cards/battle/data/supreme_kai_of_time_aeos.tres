@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dth427i5aslqt"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_bhagf"]
+
+[resource]
+script = ExtResource("1_bhagf")
+power = 5600
+card_name = "Supreme Kai of Time Aeos"
+desc = "[SKILL] [TARGET] Chọn 1 lá ngẫu nhiên trên tay đối phương - lá đó không thể dùng đến khi người chơi không còn lá nào hoặc Aeos chết. Không tác động tới lá hệ God, Divine."
+race = "God"
+ki = "God Ki"
+moral = "Good"
+lore = null

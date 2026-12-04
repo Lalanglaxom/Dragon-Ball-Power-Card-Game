@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://q1okbtu0wcxi"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_f8ifh"]
+
+[resource]
+script = ExtResource("1_f8ifh")
+card_name = "Marcarita"
+desc = "[EFFECT] Vô hiệu hóa 1 hiệu ứng sắp kích hoạt, không áp dụng cấp Divine."
+race = "Divine"
+ki = "God Ki"
+moral = "Neutral"
+lore = null

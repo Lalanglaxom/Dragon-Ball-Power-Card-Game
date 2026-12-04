@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bi4uoebsk7axd"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_vntew"]
+
+[resource]
+script = ExtResource("1_vntew")
+power = 8500
+card_name = "Gogeta SSJ4 Limit Breaker"
+desc = "[SKILL] [TARGET] Mục tiêu một lá úp trên sân. Nếu lá đó là kẻ xấu và yếu hơn Gogeta, lá đó trở về trên tay. Sau Gogeta giảm 1000 sức mạnh"
+race = "Saiyan"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

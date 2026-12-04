@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bkf4madhnpfvy"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_ixkam"]
+
+[resource]
+script = ExtResource("1_ixkam")
+power = 3100
+card_name = "Vidro of the Glass Tribe"
+desc = "[PASSIVE] Khi bị mục tiêu. Tạo ra lá chắn pha lê giảm 50% độ hiệu quả của năng lực đó."
+race = "Alien"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

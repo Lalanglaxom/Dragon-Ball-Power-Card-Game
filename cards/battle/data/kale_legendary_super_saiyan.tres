@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dcx6onrueqwqp"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_7wlpc"]
+
+[resource]
+script = ExtResource("1_7wlpc")
+power = 2000
+card_name = "Kale Legendary Super Saiyan"
+desc = "[SKILL] Có thể hóa điên, tăng 2500 điểm. Sức mạnh trở thành 0 vào lượt sau. Nếu có Cauflila trên sân thì không bị giảm điểm."
+race = "Saiyan"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

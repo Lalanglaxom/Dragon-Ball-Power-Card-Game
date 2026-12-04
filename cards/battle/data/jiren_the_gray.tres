@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://i1nonv800rkj"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_41m7f"]
+
+[resource]
+script = ExtResource("1_41m7f")
+power = 6300
+card_name = "Jiren The Gray"
+desc = "[PASSIVE] Trở thành trạng thái Awakened tăng 700 sức mạnh ở lượt sau.
+[SKILL] Có thể bỏ qua lượt khi tổng điểm không tính Jiren lớn hơn đối phương."
+race = "Alien"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

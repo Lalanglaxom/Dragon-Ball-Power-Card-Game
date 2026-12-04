@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://b3q67wfvbtxge"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_kp032"]
+
+[resource]
+script = ExtResource("1_kp032")
+power = 6600
+card_name = "Bounty Hunter Granolah"
+desc = "[SKILL] Tấn công một lá úp mỗi đối phương. Thứ tự theo lượt. "
+race = "Alien"
+ki = "God Ki"
+moral = "Good"
+lore = null

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bpvqm3xmmwh0v"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_o0ttp"]
+
+[resource]
+script = ExtResource("1_o0ttp")
+power = 6200
+age = 3
+card_name = "Cell Max"
+desc = "[PASSIVE] Không thể bị điều khiển hay đổi vị trí bởi phe nào sau khi lật."
+race = "Android"
+ki = "Normal Ki"
+moral = "Evil"
+lore = null

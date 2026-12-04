@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://v26f461op84"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_y0ucm"]
+
+[resource]
+script = ExtResource("1_y0ucm")
+power = 23000
+card_name = "Ultra Instict Yamcha"
+desc = "[PASSIVE] Yamcha chỉ có thể ra sân bởi hiệu ứng/kỹ năng có tính chất ngẫu nhiên hoặc phê đá. Khi dưới sân, lá này sẽ chiến đấu ở phe độc lập, không thuộc về người chơi nào."
+race = "Divine"
+ki = "God Ki"
+moral = "Good"
+lore = null

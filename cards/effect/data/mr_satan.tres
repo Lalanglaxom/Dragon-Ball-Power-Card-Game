@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://dapf5vjho8gd6"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_xg8ny"]
+
+[resource]
+script = ExtResource("1_xg8ny")
+card_name = "Mr Satan"
+desc = "[EFFECT] Kích hoạt trước bước lật bài, các lá bài úp có trên sân sẽ hoán đổi vị trí ngẫu nhiên. "
+race = "Human"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

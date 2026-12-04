@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://pxgo02w585vs"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_ex571"]
+
+[resource]
+script = ExtResource("1_ex571")
+power = 9000
+card_name = "Goku Super Saiyan 5"
+desc = "[PASSIVE] Khi tiến hóa từ SSJ4. Lá này miễn nhiễm với mọi hiệu ứng giảm điểm và ki tà ác."
+race = "Saiyan"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

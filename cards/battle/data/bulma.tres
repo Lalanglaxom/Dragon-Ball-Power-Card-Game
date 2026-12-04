@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dpv4lfqf6if25"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_jseh1"]
+
+[resource]
+script = ExtResource("1_jseh1")
+power = 2
+card_name = "Bulma"
+desc = "[PASSIVE] Khắc chế toàn bộ Vegeta hoặc năng form 1 Vegeta. Kháng Hakai từ Beerus."
+race = "Human"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

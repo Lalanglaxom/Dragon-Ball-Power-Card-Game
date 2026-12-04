@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://bi31ig4m3fyl8"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_fahyp"]
+
+[resource]
+script = ExtResource("1_fahyp")
+card_name = "Daishinkhan"
+desc = "[EFFECT] Dịch chuyển tối đa 2 lá trên sân về tay người chơi và thay thế bằng 2 lá khác."
+race = "Divine"
+ki = "God Ki"
+moral = "Neutral"
+lore = null

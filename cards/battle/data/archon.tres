@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dtf45fw1gqnum"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_jp31m"]
+
+[resource]
+script = ExtResource("1_jp31m")
+card_name = "Archon"
+desc = "[PASSIVE] Chiếm 2 slot dưới sân, không thể bị tác động bởi kỹ năng hay hiệu ứng nào. 
+[SKILL][FLIP] Hấp thụ toàn bộ Godki các lá trên trên sân. Có thể dùng mất sức mạnh để hồi sinh một lá nếu có slot trống.
+"
+race = "Divine"
+ki = "Dark Ki"
+moral = "Evil"
+lore = null

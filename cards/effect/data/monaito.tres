@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://hsbhf4dru2v"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_1m4jr"]
+
+[resource]
+script = ExtResource("1_1m4jr")
+card_name = "Monaito"
+desc = "[EFFECT] Hồi mana lại cho chiến binh trên sân, cho phép sử dụng kỹ năng lần thứ 2 trong 1 lượt."
+race = "Demon"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

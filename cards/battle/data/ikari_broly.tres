@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://c41cmbxsvra53"]
+
+[ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_kr5uj"]
+
+[resource]
+script = ExtResource("1_kr5uj")
+power = 2800
+card_name = "Ikari Broly"
+desc = "[PASSIVE] Sống 1 lượt sẽ được nâng form."
+race = "Saiyan"
+ki = "Normal Ki"
+moral = "Good"
+lore = null

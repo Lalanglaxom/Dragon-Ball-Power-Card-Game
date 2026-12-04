@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://0eux1oehdqw3"]
+
+[ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_hbb7c"]
+
+[resource]
+script = ExtResource("1_hbb7c")
+card_name = "Beerus"
+desc = "[EFFECT] Hakai: Hủy diệt 2 lá bất kỳ trên tay người chơi khác. Chết nếu gặp lá Divine. Thứ tự theo lượt."
+race = "Divine"
+ki = "God Ki"
+moral = "Neutral"
+lore = null
