@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://b3bt0f15ksdfd"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://do2d2xteq0xuk"]
 
+[ext_resource type="Texture2D" uid="uid://dvscj01wu7so7" path="res://cards/images/battle_Buff_Porunga.png" id="1_fjwrb"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_ha8x7"]
 
 [resource]
@@ -10,4 +11,4 @@ desc = "[SKILL][FLIP] nâng form 1 lá đồng minh và toàn bộ các lá trê
 race = "God"
 ki = "God Ki"
 moral = "Evil"
-lore = null
+preview_texture = ExtResource("1_fjwrb")

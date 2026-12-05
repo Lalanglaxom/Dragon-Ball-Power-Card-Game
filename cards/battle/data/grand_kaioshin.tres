@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://b3ygopcwfh8l3"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cwfphojdp5755"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_nrnwm"]
+[ext_resource type="Texture2D" uid="uid://dnuf70b2qhkdw" path="res://cards/images/battle_Grand_Kaioshin.png" id="1_xqbbg"]
 
 [resource]
 script = ExtResource("1_nrnwm")
@@ -12,4 +13,4 @@ desc = "[PASSIVE] Miễn nhiễm mọi hiệu ứng giảm điểm, giảm kỹ 
 race = "God"
 ki = "God Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_xqbbg")

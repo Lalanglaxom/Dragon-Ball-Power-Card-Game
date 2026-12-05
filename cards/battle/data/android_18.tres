@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://ncxbhw537aj5"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://404xeya0x7mn"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_ur25c"]
+[ext_resource type="Texture2D" uid="uid://cootcxr47jpby" path="res://cards/images/battle_Android_18.png" id="1_we0qc"]
 
 [resource]
 script = ExtResource("1_ur25c")
@@ -10,4 +11,4 @@ desc = "[PASSIVE] Khi Mr Satan gặp phải số 18, người chơi sở hữu M
 race = "Andoird/Human"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_we0qc")

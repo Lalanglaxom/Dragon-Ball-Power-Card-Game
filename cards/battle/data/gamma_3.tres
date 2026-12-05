@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cywyam4fw7u6p"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://x48mxnu70uc5"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_q5ivb"]
+[ext_resource type="Texture2D" uid="uid://c3u6rsox0ajxa" path="res://cards/images/battle_Gamma_3.png" id="1_v46nq"]
 
 [resource]
 script = ExtResource("1_q5ivb")
@@ -11,4 +12,4 @@ desc = "Hợp nhất bình thường giữa Gamma 1 & 2.
 race = "Android"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_v46nq")

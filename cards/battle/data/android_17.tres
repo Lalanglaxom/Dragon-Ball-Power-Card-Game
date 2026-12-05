@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://vbyxjy1m1rld"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dduoipjok7q44"]
 
+[ext_resource type="Texture2D" uid="uid://4lm3buhv2gpu" path="res://cards/images/battle_Android_17.png" id="1_5svaf"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_mmi6h"]
 
 [resource]
@@ -11,4 +12,4 @@ desc = "[SKILL] Có thể úp lại trên sân ở cuối lượt."
 race = "Android/Human"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_5svaf")

@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dbme7nluxo2gp"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://nr63kb6umkdp"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_varry"]
+[ext_resource type="Texture2D" uid="uid://bs14wpl6dfwn5" path="res://cards/images/battle_Time_Breaker_Mask.png" id="1_wg36g"]
 
 [resource]
 script = ExtResource("1_varry")
@@ -9,4 +10,4 @@ desc = "[SKILL] Nếu đối phương tấn công vào, thì sẽ trở thành p
 race = "Object"
 ki = "Dark Ki"
 moral = "Neutral"
-lore = null
+preview_texture = ExtResource("1_wg36g")

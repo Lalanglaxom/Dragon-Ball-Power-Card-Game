@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://yl806mopwehw"]
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://sgxdr1n42sif"]
 
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_c4tvw"]
+[ext_resource type="Texture2D" uid="uid://cr8w17j3ea6rp" path="res://cards/images/effect_Zalama.png" id="1_jmuti"]
 
 [resource]
 script = ExtResource("1_c4tvw")
@@ -10,4 +11,5 @@ desc = "[SUMMON] Điều kiện chiêu mộ là phải làm 1 điều gì đó c
 race = "Divine"
 ki = "God Ki"
 moral = "Neutral"
-lore = null
+preview_texture = ExtResource("1_jmuti")
+is_special = true

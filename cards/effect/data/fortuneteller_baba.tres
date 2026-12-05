@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://dvxpws4q5ove8"]
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://cgjxpjuvv6dw3"]
 
+[ext_resource type="Texture2D" uid="uid://do2dwgw0jqncp" path="res://cards/images/effect_Fortuneteller_Baba.png" id="1_0ktlm"]
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_hhk3s"]
 
 [resource]
@@ -9,4 +10,4 @@ desc = "[EFFECT] Hồi sinh 1 lá vào slot trống của mình, lá này chết
 race = "Human"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_0ktlm")

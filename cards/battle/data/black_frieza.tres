@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cogkafdcewo2j"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cex8j6ot0gi1l"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_2m6on"]
+[ext_resource type="Texture2D" uid="uid://dg7eidg08ifne" path="res://cards/images/battle_Black_Frieza.png" id="1_falr2"]
 
 [resource]
 script = ExtResource("1_2m6on")
@@ -10,4 +11,4 @@ desc = "[SKILL] Khi tiến hóa từ Golden Frieza, lá này có thể nốc ao 
 race = "Alien"
 ki = "Normal Ki"
 moral = "Evil"
-lore = null
+preview_texture = ExtResource("1_falr2")

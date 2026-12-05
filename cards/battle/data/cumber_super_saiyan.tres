@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://c0gs07bxuf8p0"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bl4rff2q32j0p"]
 
+[ext_resource type="Texture2D" uid="uid://capqene3aiujj" path="res://cards/images/battle_Cumber_Super_Saiyan.png" id="1_0dis2"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_8y7sj"]
 
 [resource]
@@ -10,4 +11,4 @@ desc = "[SKILL] Mục tiêu một lá mở trên sân yếu hơn Cumber, lá đ�
 race = "Saiyan"
 ki = "Normal Ki"
 moral = "Evil"
-lore = null
+preview_texture = ExtResource("1_0dis2")

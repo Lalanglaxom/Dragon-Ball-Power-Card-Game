@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://ct3enrmmi22pf"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cddtiy0jyja04"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_cl8ma"]
+[ext_resource type="Texture2D" uid="uid://b4ein1xmiswxm" path="res://cards/images/battle_Hit_the_Infallible.png" id="1_jpv1v"]
 
 [resource]
 script = ExtResource("1_cl8ma")
@@ -10,4 +11,4 @@ desc = "[SKILL] Bỏ qua 1 lượt tham gia trận đấu. Nếu làm vậy lư�
 race = "Alien"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_jpv1v")

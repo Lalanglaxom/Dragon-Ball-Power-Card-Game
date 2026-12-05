@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cperulpw5x4ur"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://byy4qivdt18v7"]
 
+[ext_resource type="Texture2D" uid="uid://px6jpit1dh43" path="res://cards/images/battle_Caulifla_Super_Saiyan_2.png" id="1_copxw"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_tdxqj"]
 
 [resource]
@@ -11,4 +12,4 @@ desc = "[SKILL] Khi sống qua 1 lượt, Caulifla sẽ có thể cướp Potara
 race = "Saiyan"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_copxw")

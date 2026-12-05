@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://c7ym1v7i2r8of"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bgpyuf8daum1j"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_466kb"]
+[ext_resource type="Texture2D" uid="uid://bvvesmduilo2q" path="res://cards/images/battle_Goku_Ginyu.png" id="1_gs03y"]
 
 [resource]
 script = ExtResource("1_466kb")
@@ -10,4 +11,4 @@ desc = "[SKILL] Có thể ném một con ếch 0 điểm khi một lá đồng m
 race = "Alien"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_gs03y")

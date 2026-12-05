@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://bgd5t3n8ylqv4"]
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://c7af0mjlgdhwo"]
 
+[ext_resource type="Texture2D" uid="uid://ck4dhesod7oxv" path="res://cards/images/effect_God_Satan.png" id="1_3wdcf"]
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_mgm16"]
 
 [resource]
@@ -9,4 +10,4 @@ desc = "[EFFECT] Hoán đổi tối đa 3 lá ngẫu nhiên trên tay của tấ
 race = "Human"
 ki = "God Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_3wdcf")

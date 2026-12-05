@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://c04hjgi7ikh0w"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://x5q40prcjfj6"]
 
+[ext_resource type="Texture2D" uid="uid://bx3c4r26r1f60" path="res://cards/images/battle_Orange_Picolo.png" id="1_clw4b"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_pt1se"]
 
 [resource]
@@ -7,7 +8,7 @@ script = ExtResource("1_pt1se")
 power = 4500
 card_name = "Orange Picolo"
 desc = "[SKILL] Mục tiêu một lá từ 6200 trở xuống, Piccolo và lá đó không tính vào tổng điểm. Sau đó Piccolo chết."
-race = "Alien"
+race = "Demon"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_clw4b")

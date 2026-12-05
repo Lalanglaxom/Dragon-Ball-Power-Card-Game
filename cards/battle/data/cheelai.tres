@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cch5gcsixg33r"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://deax45xsge7yj"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_kkuse"]
+[ext_resource type="Texture2D" uid="uid://cyiof2n7so776" path="res://cards/images/battle_Cheelai.png" id="1_ov815"]
 
 [resource]
 script = ExtResource("1_kkuse")
@@ -11,4 +12,4 @@ desc = "[PASSIVE] Khắc chế Broly all form trừ Broly SSJ4.
 race = "Alien"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_ov815")

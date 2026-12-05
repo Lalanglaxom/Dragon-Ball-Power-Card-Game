@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://cohtm3l7v84gg"]
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://7jjmgdpq1xbd"]
 
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_5dcrn"]
+[ext_resource type="Texture2D" uid="uid://h6x0dgwr6kl8" path="res://cards/images/effect_Senzu_Bean.png" id="1_hfq8x"]
 
 [resource]
 script = ExtResource("1_5dcrn")
@@ -10,4 +11,4 @@ desc = "[EFFECT] Hồi phục điểm sức mạnh của 1 lá bài về trạng
 race = "Object"
 ki = "No Ki"
 moral = "Neutral"
-lore = null
+preview_texture = ExtResource("1_hfq8x")

@@ -30,6 +30,10 @@ boot_splash/stretch_mode=0
 boot_splash/image="res://hud/texture/dragonball.png"
 config/icon="res://icon.png"
 
+[autoload]
+
+HoeUtils="*uid://8l0ftg37skv"
+
 [display]
 
 window/stretch/mode="canvas_items"

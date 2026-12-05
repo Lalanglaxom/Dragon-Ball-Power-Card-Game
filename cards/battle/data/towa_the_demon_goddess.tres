@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cj0cp2hi0nd35"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://tlldb8vilahj"]
 
+[ext_resource type="Texture2D" uid="uid://bc53i2yxlgb4l" path="res://cards/images/battle_Towa_the_Demon_Goddess.png" id="1_8nrmw"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_uwc51"]
 
 [resource]
@@ -11,4 +12,4 @@ desc = "[PASSIVE] Truyền hắc ki tăng 600 sức mạnh cho mỗi lá trên s
 race = "Demon"
 ki = "Dark Ki"
 moral = "Evil"
-lore = null
+preview_texture = ExtResource("1_8nrmw")

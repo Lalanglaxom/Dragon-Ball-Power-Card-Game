@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://ipmfyh1n5hye"]
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://ytmoivqdn4xf"]
 
+[ext_resource type="Texture2D" uid="uid://cppvs2q5kbr08" path="res://cards/images/effect_Shenron.png" id="1_gha2d"]
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_qqdtx"]
 
 [resource]
@@ -11,4 +12,4 @@ desc = "[EFFECT] Hồi sinh 1 lá chiến binh bất kỳ (chỉ những ai mớ
 race = "Demon"
 ki = "Normal Ki"
 moral = "Neutral"
-lore = null
+preview_texture = ExtResource("1_gha2d")

@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://tib7xxq6y4dm"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://e8tldsd6sank"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_hjuqa"]
+[ext_resource type="Texture2D" uid="uid://c83yenpoqu85x" path="res://cards/images/battle_Vegeto_Super_Saiyan.png" id="1_oatwp"]
 
 [resource]
 script = ExtResource("1_hjuqa")
@@ -10,4 +11,4 @@ desc = "[SKILL] [TARGET] Mục tiêu một lá trên sân đối phương. Lá �
 race = "Saiyan"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_oatwp")

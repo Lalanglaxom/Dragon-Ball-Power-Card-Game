@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dj24pcensneoe"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://balp6exmkqtxy"]
 
+[ext_resource type="Texture2D" uid="uid://dxnrmjrpnbngm" path="res://cards/images/battle_Cellzer_21.png" id="1_8lvku"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_62g3h"]
 
 [resource]
@@ -11,4 +12,5 @@ desc = "[SUMMON] Khi Android 21 hấp thụ Black Frieza & Perfect Cell Max."
 race = "Divine"
 ki = "Normal Ki"
 moral = "Evil"
-lore = null
+preview_texture = ExtResource("1_8lvku")
+is_special = true

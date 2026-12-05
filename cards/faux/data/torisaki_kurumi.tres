@@ -1,12 +1,13 @@
-[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://b8te8vnrl67ax"]
+[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://b4a20w42lryds"]
 
+[ext_resource type="Texture2D" uid="uid://c3ymgk0i31mtk" path="res://cards/images/faux_Torisaki_Kurumi.png" id="1_coe8x"]
 [ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="1_shg3v"]
 
 [resource]
 script = ExtResource("1_shg3v")
 card_name = "Torisaki Kurumi"
-desc = "Kurumi Tokisaki is a charismatic, enigmatic Spirit from Date A Live known as Nightmare. Sporting twin-tails, gothic Lolita attire, and a clock-face eye, she wields the time-manipulating Angel Zafkiel. Ruthless yet tragic, she absorbs others' lifespans to fuel her quest to travel back in time and erase the first Spirit."
+desc = "Tinh linh bí ẩn và quyến rũ mang danh Ác Mộng trong Date A Live. Diện váy gothic Lolita cùng đôi mắt mặt đồng hồ, cô điều khiển Thiên Sứ Zafkiel thao túng thời gian, tàn nhẫn hấp thụ sinh mệnh người khác nhằm quay về quá khứ xóa sổ Tinh linh đầu tiên."
 race = "Human"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_coe8x")

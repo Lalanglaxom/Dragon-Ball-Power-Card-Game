@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://cm5bxnwc85d4d"]
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://dxsnrd5vqmuw1"]
 
+[ext_resource type="Texture2D" uid="uid://csvfxj8ovleku" path="res://cards/images/effect_Goku_SSJ_Infinity.png" id="1_cjfrl"]
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_jewih"]
 
 [resource]
@@ -9,4 +10,4 @@ desc = "[EFFECT] THỰC TẠI VẠN NĂNG: Có thể trở thành bất kỳ lá
 race = "Divine"
 ki = "God Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_cjfrl")

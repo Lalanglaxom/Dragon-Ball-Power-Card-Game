@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bh504r3s2s7j0"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dj6ucklrbcbqe"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_b8evx"]
+[ext_resource type="Texture2D" uid="uid://cr63rhkyu1cgr" path="res://cards/images/battle_Putine.png" id="1_oo68s"]
 
 [resource]
 script = ExtResource("1_b8evx")
@@ -10,4 +11,4 @@ desc = "[SKILL] Tạo ra 1 vùng không gian riêng biệt. Có thể để 1 l�
 race = "Demon"
 ki = "Dark Ki"
 moral = "Evil"
-lore = null
+preview_texture = ExtResource("1_oo68s")

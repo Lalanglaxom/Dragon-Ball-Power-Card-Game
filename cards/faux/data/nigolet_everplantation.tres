@@ -1,12 +1,13 @@
-[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://dj4m3hfxa6uh5"]
+[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://cmah5c8omfyrb"]
 
 [ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="1_7caow"]
+[ext_resource type="Texture2D" uid="uid://csa1ea41ylmk" path="res://cards/images/faux_Nigolet_Everplantation.png" id="1_kns5j"]
 
 [resource]
 script = ExtResource("1_7caow")
 card_name = "Nigolet Everplantation"
-desc = "A playful fandom wordplay on Violet Evergarden's stoic protagonist, the former child soldier turned Auto Memory Doll. Emotionally scarred by war, she travels across post-war lands writing heartfelt letters for clients, gradually learning empathy, human connection, and the true meaning behind the words \"I love you.\""
+desc = "Cựu thiếu niên binh trở thành Búp bê Ký ức Tự động trong Violet Evergarden. Mang vết sẹo chiến tranh, cô chu du khắp nơi viết thư thuê cho khách hàng, dần học cách thấu cảm và hiểu ý nghĩa của lời yêu thương. Vì đi nhiều nên da cô bị đen."
 race = "Spirit"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_kns5j")

@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://db03jq78htspp"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://t3uollwkrsy2"]
 
+[ext_resource type="Texture2D" uid="uid://fkrxxvsagxu0" path="res://cards/images/battle_Supreme_Kai_of_Time_Chronoa.png" id="1_5an2x"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_jymxh"]
 
 [resource]
@@ -10,4 +11,4 @@ desc = "[PASSIVE] Tăng thêm 1 tuổi cho toàn bộ đồng minh. Nếu hiến
 race = "God"
 ki = "God Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_5an2x")

@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://ct2hrqx3vmkn8"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://jh7ki2gb0k0y"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_68gke"]
+[ext_resource type="Texture2D" uid="uid://cmgccdbwxqkw8" path="res://cards/images/battle_Hitler_-_Duc_Quoc_Xa.png" id="1_lsfgx"]
 
 [resource]
 script = ExtResource("1_68gke")
@@ -12,4 +13,5 @@ desc = "[FUSION] Chiến binh hợp thể bởi Hit & Cooler.
 race = "Human"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_lsfgx")
+is_special = true

@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://bko5g86otcwmf"]
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://b4qs83bulvmvp"]
 
+[ext_resource type="Texture2D" uid="uid://u67vvbwtlid1" path="res://cards/images/effect_Zeno_Sama.png" id="1_174yb"]
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_r5t4r"]
 
 [resource]
@@ -10,4 +11,5 @@ desc = "[SUMMON] Khi mày đã tích đủ 5 sự kiện ức chế thì đượ
 race = "Divine"
 ki = "God Ki"
 moral = "Neutral"
-lore = null
+preview_texture = ExtResource("1_174yb")
+is_special = true

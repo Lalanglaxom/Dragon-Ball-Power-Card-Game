@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://bwn4uqie2ncln"]
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://bbyj8dmk32sn6"]
 
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_fh0r4"]
+[ext_resource type="Texture2D" uid="uid://dk2vyy3oy4kxd" path="res://cards/images/effect_La_bai_tu_choi.png" id="1_x1t76"]
 
 [resource]
 script = ExtResource("1_fh0r4")
@@ -10,4 +11,5 @@ desc = "[SUMMON] Điều kiện sử dụng là phải chấp nhận 1 lời y�
 race = "Human"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_x1t76")
+is_special = true

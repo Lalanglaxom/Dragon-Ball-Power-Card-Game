@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bllxecle5c10m"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bdcaou1ty3xxp"]
 
+[ext_resource type="Texture2D" uid="uid://bp4vb3fydyciu" path="res://cards/images/battle_Anilaza_The_Four-Fold_Union.png" id="1_jkwcu"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_o12u3"]
 
 [resource]
@@ -10,4 +11,4 @@ desc = "[PASSIVE] Lá này chỉ chết trong chiến đấu khi có một lá �
 race = "Alien"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_jkwcu")

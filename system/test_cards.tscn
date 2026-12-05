@@ -1,0 +1,295 @@
+[gd_scene format=3 uid="uid://dwk6a30r7qd3n"]
+
+[ext_resource type="Texture2D" uid="uid://c2myf712gxlxn" path="res://cards/images/battle_Brober.png" id="1_cp45w"]
+[ext_resource type="Script" uid="uid://2p6u352uncrl" path="res://system/test_cards.gd" id="1_kdyy3"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cp45w"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+bg_color = Color(0.1, 0.1, 0.1, 0.90588236)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="SystemFont" id="SystemFont_kdyy3"]
+font_names = PackedStringArray("Leelawadee")
+subpixel_positioning = 0
+
+[node name="TestCard" type="Control" unique_id=624715015]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 30.0
+offset_top = 89.0
+offset_right = 1168.0
+offset_bottom = 619.0
+script = ExtResource("1_kdyy3")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1330522025]
+layout_mode = 0
+offset_left = 5.0
+offset_right = 1093.0
+offset_bottom = 530.0
+theme_override_constants/separation = 22
+
+[node name="CardPreview" type="VBoxContainer" parent="HBoxContainer" unique_id=15891819]
+custom_minimum_size = Vector2(200, 280)
+layout_mode = 2
+
+[node name="PreviewImage" type="TextureRect" parent="HBoxContainer/CardPreview" unique_id=1629762103]
+custom_minimum_size = Vector2(200, 280)
+layout_mode = 2
+texture = ExtResource("1_cp45w")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Panel" type="Panel" parent="HBoxContainer/CardPreview" unique_id=1625062160]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_cp45w")
+
+[node name="DescText" type="RichTextLabel" parent="HBoxContainer/CardPreview/Panel" unique_id=1992921592]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/normal_font = SubResource("SystemFont_kdyy3")
+theme_override_font_sizes/normal_font_size = 14
+text = "Giọng ca chính kiêm guitar nhịp điệu hướng ngoại của Kessoku Band, luôn tỏa ra năng lượng tích cực rực rỡ giúp vực dậy cả nhóm nhạc."
+fit_content = true
+
+[node name="Panel2" type="Panel" parent="HBoxContainer/CardPreview" unique_id=23759676]
+custom_minimum_size = Vector2(0, 41.215)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_cp45w")
+
+[node name="RaceText" type="RichTextLabel" parent="HBoxContainer/CardPreview/Panel2" unique_id=396635754]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/normal_font = SubResource("SystemFont_kdyy3")
+theme_override_font_sizes/normal_font_size = 14
+text = "Human - Normal Ki - Evil"
+fit_content = true
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CardPreview2" type="VBoxContainer" parent="HBoxContainer" unique_id=683319638]
+custom_minimum_size = Vector2(200, 280)
+layout_mode = 2
+
+[node name="PreviewImage" type="TextureRect" parent="HBoxContainer/CardPreview2" unique_id=742877899]
+custom_minimum_size = Vector2(200, 280)
+layout_mode = 2
+texture = ExtResource("1_cp45w")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Panel" type="Panel" parent="HBoxContainer/CardPreview2" unique_id=1887315805]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_cp45w")
+
+[node name="DescText" type="RichTextLabel" parent="HBoxContainer/CardPreview2/Panel" unique_id=1798700978]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/normal_font = SubResource("SystemFont_kdyy3")
+theme_override_font_sizes/normal_font_size = 14
+text = "[SUMMON] Khi Universe Tree hấp thụ 30000 sức mạnh từ mộ của bất kì người chơi nào thì có thể tạo ra.
+[FIELD] Mỗi lượt, hoặc khi lá này kích hoạt, một lá ngẫu nhiên úp hay mở mỗi người đều sẽ bị đảo nghịch kỹ năng và sử dụng nó.
+"
+fit_content = true
+
+[node name="Panel2" type="Panel" parent="HBoxContainer/CardPreview2" unique_id=2050792895]
+custom_minimum_size = Vector2(0, 41.215)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_cp45w")
+
+[node name="RaceText" type="RichTextLabel" parent="HBoxContainer/CardPreview2/Panel2" unique_id=1739079092]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/normal_font = SubResource("SystemFont_kdyy3")
+theme_override_font_sizes/normal_font_size = 14
+text = "Human - Normal Ki - Evil"
+fit_content = true
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CardPreview3" type="VBoxContainer" parent="HBoxContainer" unique_id=1072127548]
+custom_minimum_size = Vector2(200, 280)
+layout_mode = 2
+
+[node name="PreviewImage" type="TextureRect" parent="HBoxContainer/CardPreview3" unique_id=1823549033]
+custom_minimum_size = Vector2(200, 280)
+layout_mode = 2
+texture = ExtResource("1_cp45w")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Panel" type="Panel" parent="HBoxContainer/CardPreview3" unique_id=891654111]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_cp45w")
+
+[node name="DescText" type="RichTextLabel" parent="HBoxContainer/CardPreview3/Panel" unique_id=63482109]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/normal_font = SubResource("SystemFont_kdyy3")
+theme_override_font_sizes/normal_font_size = 14
+text = "[SUMMON] Khi Universe Tree hấp thụ 30000 sức mạnh từ mộ của bất kì người chơi nào thì có thể tạo ra.
+[FIELD] Mỗi lượt, hoặc khi lá này kích hoạt, một lá ngẫu nhiên úp hay mở mỗi người đều sẽ bị đảo nghịch kỹ năng và sử dụng nó.
+"
+fit_content = true
+
+[node name="Panel2" type="Panel" parent="HBoxContainer/CardPreview3" unique_id=1271213630]
+custom_minimum_size = Vector2(0, 41.215)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_cp45w")
+
+[node name="RaceText" type="RichTextLabel" parent="HBoxContainer/CardPreview3/Panel2" unique_id=384068136]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/normal_font = SubResource("SystemFont_kdyy3")
+theme_override_font_sizes/normal_font_size = 14
+text = "Human - Normal Ki - Evil"
+fit_content = true
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CardPreview4" type="VBoxContainer" parent="HBoxContainer" unique_id=1894013804]
+custom_minimum_size = Vector2(200, 280)
+layout_mode = 2
+
+[node name="PreviewImage" type="TextureRect" parent="HBoxContainer/CardPreview4" unique_id=1340218304]
+custom_minimum_size = Vector2(200, 280)
+layout_mode = 2
+texture = ExtResource("1_cp45w")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Panel" type="Panel" parent="HBoxContainer/CardPreview4" unique_id=190239273]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_cp45w")
+
+[node name="DescText" type="RichTextLabel" parent="HBoxContainer/CardPreview4/Panel" unique_id=374779845]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/normal_font = SubResource("SystemFont_kdyy3")
+theme_override_font_sizes/normal_font_size = 14
+text = "[SUMMON] Khi Universe Tree hấp thụ 30000 sức mạnh từ mộ của bất kì người chơi nào thì có thể tạo ra.
+[FIELD] Mỗi lượt, hoặc khi lá này kích hoạt, một lá ngẫu nhiên úp hay mở mỗi người đều sẽ bị đảo nghịch kỹ năng và sử dụng nó.
+"
+fit_content = true
+
+[node name="Panel2" type="Panel" parent="HBoxContainer/CardPreview4" unique_id=905218079]
+custom_minimum_size = Vector2(0, 41.215)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_cp45w")
+
+[node name="RaceText" type="RichTextLabel" parent="HBoxContainer/CardPreview4/Panel2" unique_id=1294608508]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/normal_font = SubResource("SystemFont_kdyy3")
+theme_override_font_sizes/normal_font_size = 14
+text = "Human - Normal Ki - Evil"
+fit_content = true
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CardPreview5" type="VBoxContainer" parent="HBoxContainer" unique_id=1468137805]
+custom_minimum_size = Vector2(200, 280)
+layout_mode = 2
+
+[node name="PreviewImage" type="TextureRect" parent="HBoxContainer/CardPreview5" unique_id=1266720347]
+custom_minimum_size = Vector2(200, 280)
+layout_mode = 2
+texture = ExtResource("1_cp45w")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Panel" type="Panel" parent="HBoxContainer/CardPreview5" unique_id=1432181283]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_cp45w")
+
+[node name="DescText" type="RichTextLabel" parent="HBoxContainer/CardPreview5/Panel" unique_id=576067406]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/normal_font = SubResource("SystemFont_kdyy3")
+theme_override_font_sizes/normal_font_size = 14
+text = "[SUMMON] Khi Universe Tree hấp thụ 30000 sức mạnh từ mộ của bất kì người chơi nào thì có thể tạo ra.
+[FIELD] Mỗi lượt, hoặc khi lá này kích hoạt, một lá ngẫu nhiên úp hay mở mỗi người đều sẽ bị đảo nghịch kỹ năng và sử dụng nó.
+"
+fit_content = true
+
+[node name="Panel2" type="Panel" parent="HBoxContainer/CardPreview5" unique_id=1428360595]
+custom_minimum_size = Vector2(0, 41.215)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_cp45w")
+
+[node name="RaceText" type="RichTextLabel" parent="HBoxContainer/CardPreview5/Panel2" unique_id=2123874011]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/normal_font = SubResource("SystemFont_kdyy3")
+theme_override_font_sizes/normal_font_size = 14
+text = "Human - Normal Ki - Evil"
+fit_content = true
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NextButton" type="Button" parent="." unique_id=706413632]
+layout_mode = 0
+offset_left = 592.0
+offset_top = -56.0
+offset_right = 682.0
+offset_bottom = -25.0
+text = "Next Set"
+
+[node name="PreviousButton" type="Button" parent="." unique_id=1756411039]
+layout_mode = 0
+offset_left = 378.0
+offset_top = -56.0
+offset_right = 482.0
+offset_bottom = -25.0
+text = "Previous Set"

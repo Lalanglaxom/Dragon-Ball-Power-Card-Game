@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dtf45fw1gqnum"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://b76yh43r17egb"]
 
+[ext_resource type="Texture2D" uid="uid://cf1bmxrono5cj" path="res://cards/images/battle_Archon.png" id="1_cyfg5"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_jp31m"]
 
 [resource]
@@ -11,4 +12,4 @@ desc = "[PASSIVE] Chiếm 2 slot dưới sân, không thể bị tác động b�
 race = "Divine"
 ki = "Dark Ki"
 moral = "Evil"
-lore = null
+preview_texture = ExtResource("1_cyfg5")

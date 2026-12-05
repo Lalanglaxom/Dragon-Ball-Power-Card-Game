@@ -1,12 +1,13 @@
-[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://cb5718a0x4mbd"]
+[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://cqdi3e0oem8wu"]
 
+[ext_resource type="Texture2D" uid="uid://d3wft14g4343f" path="res://cards/images/faux_Kobeni_Higashiyama.png" id="1_dnrlr"]
 [ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="1_i1oj6"]
 
 [resource]
 script = ExtResource("1_i1oj6")
 card_name = "Kobeni Higashiyama"
-desc = "The perpetually terrified, anxious Devil Hunter from Chainsaw Man who only joined Public Safety to financially support her demanding family. Despite constant panic attacks and tears, her survival instincts unlock astonishing acrobatic speed and knife-wielding precision whenever lethal devils corner her in desperate combat."
+desc = "Nữ thợ săn Quỷ luôn trong trạng thái hoảng loạn của Chainsaw Man, gia nhập Cục Công An chỉ để kiếm tiền nuôi gia đình. Dù thường xuyên khóc lóc sợ hãi, bản năng sinh tồn lại giúp cô bộc phát tốc độ nhào lộn và kỹ năng dùng dao phi thường."
 race = "Human"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_dnrlr")

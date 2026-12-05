@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://ce6pjk5pg38cu"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://b3gdlc0a4fdhn"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_c7bk2"]
+[ext_resource type="Texture2D" uid="uid://d0rplshqknrtx" path="res://cards/images/battle_Gokhan.png" id="1_rwwna"]
 
 [resource]
 script = ExtResource("1_c7bk2")
@@ -11,4 +12,5 @@ desc = "[FUSION] Hợp thể giữa Goku MUI và Gohan Beast.
 race = "Divine"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_rwwna")
+is_special = true

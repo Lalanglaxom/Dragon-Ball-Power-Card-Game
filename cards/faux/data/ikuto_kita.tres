@@ -1,12 +1,14 @@
-[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://c1fmr2c6q3wcc"]
+[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://dbmgqbeqoki6o"]
 
+[ext_resource type="Texture2D" uid="uid://cx80uu33olmcs" path="res://cards/images/faux_Ikuto_Kita.png" id="1_uvaao"]
 [ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="1_yl3vj"]
 
 [resource]
 script = ExtResource("1_yl3vj")
 card_name = "Ikuto Kita"
-desc = "The bright, extroverted vocalist and rhythm guitarist of Kessoku Band in Bocchi the Rock!. Fueled by boundless social energy and genuine admiration for Ryo Yamada, she overcomes her initial lack of musical experience through relentless practice, radiating contagious optimism that uplifts her introverted bandmates."
+desc = "Giọng ca chính kiêm tay guitar nhịp điệu hướng ngoại rạng rỡ của Kessoku Band trong Bocchi the Rock!. Nhờ nguồn năng lượng xã hội dồi dào và nỗ lực tập luyện không ngừng, cô luôn tỏa ra sự lạc quan truyền cảm hứng, giúp nâng đỡ tinh thần cả nhóm."
 race = "Human"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_uvaao")
+is_special = null

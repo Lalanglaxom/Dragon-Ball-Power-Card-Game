@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://d01vmy74bmhq8"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bwygk13nxbn1l"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_ber8b"]
+[ext_resource type="Texture2D" uid="uid://y0rtcav047vk" path="res://cards/images/battle_Buff_Shenron.png" id="1_bsnul"]
 
 [resource]
 script = ExtResource("1_ber8b")
@@ -10,4 +11,4 @@ desc = "[SKILL][FLIP] Hạ 1 form tất cả lá trên sân."
 race = "God"
 ki = "God Ki"
 moral = "Evil"
-lore = null
+preview_texture = ExtResource("1_bsnul")

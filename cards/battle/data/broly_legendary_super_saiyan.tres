@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cd0skl1iwtuld"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cojw68u8w22nq"]
 
+[ext_resource type="Texture2D" uid="uid://cqvw7sl3bg6st" path="res://cards/images/battle_Broly_Legendary_Super_Saiyan.png" id="1_5we40"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_r1aa3"]
 
 [resource]
@@ -10,4 +11,4 @@ desc = "[PASSIVE] Tăng 500 sức mạnh mỗi lượt còn sống. Chỉ áp d�
 race = "Saiyan"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_5we40")

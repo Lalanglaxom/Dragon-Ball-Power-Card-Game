@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://ctcr2qdecw8uq"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://d1ewntmnsn7r1"]
 
+[ext_resource type="Texture2D" uid="uid://6pka3qqqkvrn" path="res://cards/images/battle_Chichi.png" id="1_drmr2"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_gja1p"]
 
 [resource]
@@ -11,4 +12,4 @@ desc = "[PASSIVE] Khắc chế toàn bộ Goku hoặc năng form 1 Goku trên s�
 race = "Human"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_drmr2")

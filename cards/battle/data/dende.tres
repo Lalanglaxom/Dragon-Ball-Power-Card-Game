@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://d0xm1k3hviplf"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bg8hq0p53n58q"]
 
+[ext_resource type="Texture2D" uid="uid://6vyumxjl5qeq" path="res://cards/images/battle_Dende.png" id="1_ff6at"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_uk5oq"]
 
 [resource]
@@ -11,4 +12,4 @@ desc = "[PASSIVE] Sử dụng như lá bài chiến đấu thứ 4, nhưng tách
 race = "Alien"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_ff6at")

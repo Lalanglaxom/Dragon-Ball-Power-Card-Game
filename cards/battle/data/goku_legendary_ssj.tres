@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bvjgrdgmmxs02"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dnka2f53v2ksx"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_6fx45"]
+[ext_resource type="Texture2D" uid="uid://bwwxo7axpwws5" path="res://cards/images/battle_Goku_Legendary_SSJ.png" id="1_rp3vh"]
 
 [resource]
 script = ExtResource("1_6fx45")
@@ -10,4 +11,4 @@ desc = "[SKILL] Goku được tăng 200 sức mạnh cho mỗi chiến binh đ�
 race = "Saiyan"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_rp3vh")

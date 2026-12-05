@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://de20qg4vlndk2"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://b4fxsol7m61x2"]
 
+[ext_resource type="Texture2D" uid="uid://u22bltxbemp8" path="res://cards/images/battle_Kakunsa.png" id="1_c5btl"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_fht85"]
 
 [resource]
@@ -10,4 +11,4 @@ desc = "[SKILL] Mục tiêu 1 lá úp trên sân. Lá đó bị trừ 200 sức 
 race = "Alien"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_c5btl")

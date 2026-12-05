@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://o6v1j1mj2t7q"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://b4858bt7xo8w2"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_ac7b7"]
+[ext_resource type="Texture2D" uid="uid://c5j5olhyhwvsu" path="res://cards/images/battle_Xeno_Trunks_SSJ_God.png" id="1_cdv83"]
 
 [resource]
 script = ExtResource("1_ac7b7")
@@ -10,4 +11,4 @@ desc = "[SKILL]  Khi đi cùng 1 đấu sĩ Saiyan tốt hoặc Xeno tốt trên
 race = "Saiyan"
 ki = "God Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_cdv83")

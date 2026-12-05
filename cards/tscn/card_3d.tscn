@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bktr32a4r1ojo"]
 
 [ext_resource type="Script" uid="uid://cmfgl1h8jab5s" path="res://cards/script/card_3d.gd" id="1_ixhj2"]
-[ext_resource type="Texture2D" uid="uid://c8lbrrxsldpj2" path="res://cards/battle/image/battle_Base_Cabba.png" id="2_7ro08"]
+[ext_resource type="Texture2D" uid="uid://ogmpr7exxyry" path="res://cards/images/effect_Toronbo.png" id="2_7ro08"]
 [ext_resource type="Texture2D" uid="uid://bpmpexkxhvyap" path="res://cards/back.png" id="3_ixhj2"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_5tc7q"]
@@ -47,10 +47,12 @@ _data = {
 [sub_resource type="SystemFont" id="SystemFont_ixhj2"]
 font_names = PackedStringArray("Agency FB")
 generate_mipmaps = true
+subpixel_positioning = 0
 
 [sub_resource type="SystemFont" id="SystemFont_fsas2"]
 font_names = PackedStringArray("Footlight MT")
 generate_mipmaps = true
+subpixel_positioning = 0
 
 [node name="Card3D" type="Area3D" unique_id=416573849]
 script = ExtResource("1_ixhj2")
@@ -85,7 +87,7 @@ libraries/ = SubResource("AnimationLibrary_fsas2")
 [node name="PowerLabel" type="Label3D" parent="." unique_id=1932761383]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, -0.9)
 billboard = 1
-text = "9600"
+text = "6300"
 font = SubResource("SystemFont_ixhj2")
 font_size = 64
 

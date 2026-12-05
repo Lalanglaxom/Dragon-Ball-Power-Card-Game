@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://du2poo3et6xy6"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cdqh381cgdysd"]
 
+[ext_resource type="Texture2D" uid="uid://b6usbhv7hah5g" path="res://cards/images/battle_Gogeta_Super_Saiyan.png" id="1_sbqhq"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_ujl55"]
 
 [resource]
@@ -10,4 +11,4 @@ desc = "[SKILL] [TARGET] Tấn công một lá úp đối phương, nếu đó l
 race = "Saiyan"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_sbqhq")

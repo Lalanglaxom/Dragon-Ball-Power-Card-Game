@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dw66ni8fuuqir"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://7w5r55rvmw10"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_i3bbo"]
+[ext_resource type="Texture2D" uid="uid://wyj2lqn3r3t5" path="res://cards/images/battle_Commeson.png" id="1_rpv02"]
 
 [resource]
 script = ExtResource("1_i3bbo")
@@ -11,4 +12,4 @@ desc = "[PASSIVE] Trở thành một lá ngẫu nhiên bên phe đối phương.
 race = "Human"
 ki = "Variety Ki"
 moral = "Evil"
-lore = null
+preview_texture = ExtResource("1_rpv02")

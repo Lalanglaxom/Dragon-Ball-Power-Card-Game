@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bn85fx15ujs4m"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bo6iqhlseyiqd"]
 
+[ext_resource type="Texture2D" uid="uid://ybaht6syhg5" path="res://cards/images/battle_Ozotto.png" id="1_3k5km"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_cfps1"]
 
 [resource]
@@ -10,4 +11,4 @@ desc = "[SKILL] Nếu sân có slot trống, hấp thụ được 1 đấu sĩ b
 race = "Alien"
 ki = "Normal Ki"
 moral = "Evil"
-lore = null
+preview_texture = ExtResource("1_3k5km")

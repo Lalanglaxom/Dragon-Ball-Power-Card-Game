@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://c5q6uepymhmac"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://vq66juhk72ts"]
 
+[ext_resource type="Texture2D" uid="uid://dmo7t6vs1xjmw" path="res://cards/images/battle_Toppo_the_Destroyer.png" id="1_0fe5r"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_mvn4g"]
 
 [resource]
@@ -10,4 +11,4 @@ desc = "[SKILL] Tấn công Hakai một lá úp đối phương."
 race = "Alien"
 ki = "God Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_0fe5r")

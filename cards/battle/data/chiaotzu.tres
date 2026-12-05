@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://n70vuoymlw2f"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://c7je0h6qvomi6"]
 
+[ext_resource type="Texture2D" uid="uid://ct4tu26d1inkg" path="res://cards/images/battle_Chiaotzu.png" id="1_7iqed"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_tq71o"]
 
 [resource]
@@ -10,4 +11,4 @@ desc = "[SKILL] Khi đối phương không ra đủ 3 slot, chaotzu có thể k�
 race = "Human"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_7iqed")

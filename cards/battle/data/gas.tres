@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://c8apv07vck356"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cbo2m03ayu08"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_cbsyd"]
+[ext_resource type="Texture2D" uid="uid://bbpi2wekm5g70" path="res://cards/images/battle_Gas.png" id="1_twywu"]
 
 [resource]
 script = ExtResource("1_cbsyd")
@@ -10,4 +11,4 @@ desc = "[SKILL] Cưỡng chế dịch chuyển một lá yếu hơn Gas lên tay
 race = "Alien"
 ki = "God Ki"
 moral = "Evil"
-lore = null
+preview_texture = ExtResource("1_twywu")

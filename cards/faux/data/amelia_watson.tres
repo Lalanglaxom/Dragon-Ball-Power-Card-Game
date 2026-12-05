@@ -1,12 +1,14 @@
-[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://bsml642vbiw0"]
+[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://2n1ngrjxc7q2"]
 
 [ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="1_46nuh"]
+[ext_resource type="Texture2D" uid="uid://chr7cg7df8j58" path="res://cards/images/faux_Amelia_Watson.png" id="1_cbsao"]
 
 [resource]
 script = ExtResource("1_46nuh")
 card_name = "Amelia Watson"
-desc = "The time-traveling, eccentric British detective from Hololive English Myth. Known for her chaotic gamer energy, clever banter, and iconic ground-pound memes, she investigates supernatural mysteries alongside her mascot Bubba while entertaining fans with creative streams, technical ingenuity, and unpredictable, heartwarming moments of genuine care."
+desc = "Nữ thám tử du hành thời gian lập dị đến từ Hololive EN Myth, nổi tiếng với năng lượng chơi game hỗn loạn và khiếu hài hước lầy lội. Cùng chú chó Bubba, cô phá giải các bí ẩn siêu nhiên và mang đến những buổi livestream đầy sáng tạo, ấm áp."
 race = "Human"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_cbsao")
+is_special = null

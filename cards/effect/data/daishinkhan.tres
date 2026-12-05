@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://bi31ig4m3fyl8"]
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://crhaxmp1phpau"]
 
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_fahyp"]
+[ext_resource type="Texture2D" uid="uid://d2nfb0uhs2lby" path="res://cards/images/effect_Daishinkhan.png" id="1_h7aes"]
 
 [resource]
 script = ExtResource("1_fahyp")
@@ -9,4 +10,4 @@ desc = "[EFFECT] Dịch chuyển tối đa 2 lá trên sân về tay người ch
 race = "Divine"
 ki = "God Ki"
 moral = "Neutral"
-lore = null
+preview_texture = ExtResource("1_h7aes")

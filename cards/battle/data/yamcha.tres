@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://b3v7pli1i735l"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://qu5o2xpoo13x"]
 
+[ext_resource type="Texture2D" uid="uid://5i666cmlkk52" path="res://cards/images/battle_Yamcha.png" id="1_0ww2c"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_ywwk6"]
 
 [resource]
@@ -10,4 +11,4 @@ desc = "[PASSIVE] Bắt buộc xuống sân ở lượt đầu tiên sỡ hữu 
 race = "Human"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_0ww2c")

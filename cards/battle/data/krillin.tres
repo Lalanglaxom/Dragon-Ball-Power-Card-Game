@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bnh16qklbwf0c"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bsu457qc3vhcw"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_0airk"]
+[ext_resource type="Texture2D" uid="uid://c8x03ha5jvnnr" path="res://cards/images/battle_Krillin.png" id="1_86ioa"]
 
 [resource]
 script = ExtResource("1_0airk")
@@ -12,4 +13,4 @@ desc = "[PASSIVE] Khi Krillin chết đi, thì ngay lập tức 1 thằng Goku t
 race = "Human"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_86ioa")

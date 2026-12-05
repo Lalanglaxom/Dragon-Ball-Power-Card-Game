@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://28q0clsg0jeb"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dvmne4inhydqs"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_fwdw4"]
+[ext_resource type="Texture2D" uid="uid://cf26ym3aalok3" path="res://cards/images/battle_Goku_Super_Saiyan_God.png" id="1_rnaf8"]
 
 [resource]
 script = ExtResource("1_fwdw4")
@@ -10,4 +11,4 @@ desc = "[SKILL] Có thể khóa kỹ năng một lá mở có sức mạnh từ 
 race = "Saiyan"
 ki = "God Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_rnaf8")

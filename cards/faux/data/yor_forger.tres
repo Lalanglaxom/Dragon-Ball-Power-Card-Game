@@ -1,12 +1,13 @@
-[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://dme5qqf3scxu0"]
+[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://bp8vjymnvq8li"]
 
+[ext_resource type="Texture2D" uid="uid://cf2w56x6vjyb5" path="res://cards/images/faux_Yor_Forger.png" id="1_ltsim"]
 [ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="1_nbdab"]
 
 [resource]
 script = ExtResource("1_nbdab")
 card_name = "Yor Forger"
-desc = "The gentle, soft-spoken city hall clerk who secretly operates as the lethal assassin \"Thorn Princess\" in Spy × Family. Blessed with superhuman strength and unmatched combat agility, she fiercely protects her makeshift family, Anya and Loid, while comically struggling with everyday cooking and household chores."
+desc = "Nữ nhân viên tòa thị chính hiền lành, nhỏ nhẹ nhưng bí mật hoạt động dưới danh nghĩa sát thủ khét tiếng \"Công chúa Gai\" trong Spy × Family. Sở hữu sức mạnh siêu phàm, cô hết lòng bảo vệ gia đình giả của mình dù cực kỳ hậu đậu chuyện bếp núc."
 race = "Human"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_ltsim")

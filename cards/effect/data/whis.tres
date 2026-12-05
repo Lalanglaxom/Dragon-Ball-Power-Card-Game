@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://jgynkrw55g37"]
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://hwcv1ruwuye1"]
 
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_d81ef"]
+[ext_resource type="Texture2D" uid="uid://55nq4eabbg45" path="res://cards/images/effect_Whis.png" id="1_pldfu"]
 
 [resource]
 script = ExtResource("1_d81ef")
@@ -9,4 +10,4 @@ desc = "[EFFECT] Khi có người chơi sử dụng năng lực, có thể đả
 race = "Divine"
 ki = "God Ki"
 moral = "Neutral"
-lore = null
+preview_texture = ExtResource("1_pldfu")

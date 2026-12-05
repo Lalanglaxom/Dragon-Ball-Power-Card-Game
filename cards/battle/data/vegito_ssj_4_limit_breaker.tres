@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://mxq3m0f5at61"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://7lvefoje3xxj"]
 
+[ext_resource type="Texture2D" uid="uid://dbwpfeydmp35i" path="res://cards/images/battle_Vegito_SSJ_4_Limit_Breaker.png" id="1_7my08"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_icqk6"]
 
 [resource]
@@ -10,4 +11,4 @@ desc = "[SKILL] [TARGET] Khi sắp dính kỹ năng mục tiêu, chọn một l�
 race = "Saiyan"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_7my08")

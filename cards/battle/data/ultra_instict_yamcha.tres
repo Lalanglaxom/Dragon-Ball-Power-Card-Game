@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://v26f461op84"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://blfe4byp7bmp4"]
 
+[ext_resource type="Texture2D" uid="uid://bhk2wmnra2a5w" path="res://cards/images/battle_Ultra_Instict_Yamcha.png" id="1_gpy5w"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_y0ucm"]
 
 [resource]
@@ -10,4 +11,4 @@ desc = "[PASSIVE] Yamcha chỉ có thể ra sân bởi hiệu ứng/kỹ năng c
 race = "Divine"
 ki = "God Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_gpy5w")

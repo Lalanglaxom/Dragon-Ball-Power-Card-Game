@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://c8g01drekulxk"]
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://b44qo56m64by3"]
 
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_6bpw3"]
+[ext_resource type="Texture2D" uid="uid://57c1pj87gajm" path="res://cards/images/effect_Trai_Dat_No_Tung.png" id="1_idwsv"]
 
 [resource]
 script = ExtResource("1_6bpw3")
@@ -11,4 +12,5 @@ desc = "[SUMMON] Điều kiện chiêu mộ là phải tích đủ 3 sự kiện
 race = "Object"
 ki = "No Ki"
 moral = "Neutral"
-lore = null
+preview_texture = ExtResource("1_idwsv")
+is_special = true

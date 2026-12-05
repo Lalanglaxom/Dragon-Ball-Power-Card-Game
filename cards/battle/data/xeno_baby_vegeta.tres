@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://jgq21qbexfyl"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bo7txav13xhvi"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_63504"]
+[ext_resource type="Texture2D" uid="uid://bt18ne4u7bdg5" path="res://cards/images/battle_Xeno_Baby_Vegeta.png" id="1_m07sa"]
 
 [resource]
 script = ExtResource("1_63504")
@@ -10,4 +11,4 @@ desc = "[SKILL] Hoán đổi sức mạnh với 1 lá úp trên sân."
 race = "Saiyan"
 ki = "Normal Ki"
 moral = "Evil"
-lore = null
+preview_texture = ExtResource("1_m07sa")

@@ -1,12 +1,14 @@
-[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://dn00vg24kbeih"]
+[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://b22dlbqt2bjbu"]
 
+[ext_resource type="Texture2D" uid="uid://bujh46l1er4qi" path="res://cards/images/faux_Hutao.png" id="1_jin8s"]
 [ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="1_n8uig"]
 
 [resource]
 script = ExtResource("1_n8uig")
 card_name = "Hutao"
-desc = "Đường chủ đời thứ 77 tinh nghịch và kỳ quái của Vãng Sinh Đường trong Genshin Impact. Sử dụng thương hệ Hỏa cùng những cánh bướm linh hồn, cô khéo léo cân bằng giữa những trò đùa quái chiêu và sự thấu hiểu sâu sắc ranh giới sinh tử, giúp tiễn đưa các linh hồn sang thế giới bên kia thanh thản."
+desc = "Đường chủ đời thứ 77 tinh nghịch và kỳ quái của Vãng Sinh Đường trong Genshin Impact. Sử dụng thương hệ Hỏa cùng bướm linh hồn, cô cân bằng giữa những trò đùa quái chiêu và sự thấu hiểu ranh giới sinh tử để tiễn đưa linh hồn thanh thản."
 race = "Human"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_jin8s")
+is_special = null

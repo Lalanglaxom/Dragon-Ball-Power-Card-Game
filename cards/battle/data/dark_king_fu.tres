@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://c518a8loiq15v"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cpcw28n0gv8ng"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_2ontq"]
+[ext_resource type="Texture2D" uid="uid://cga8x7lyoegiq" path="res://cards/images/battle_Dark_King_Fu.png" id="1_c856y"]
 
 [resource]
 script = ExtResource("1_2ontq")
@@ -10,4 +11,4 @@ desc = "[SKILL] Hoán đổi các lá đang mở có điểm sức mạnh thấp
 race = "Demon"
 ki = "Dark Ki"
 moral = "Evil"
-lore = null
+preview_texture = ExtResource("1_c856y")

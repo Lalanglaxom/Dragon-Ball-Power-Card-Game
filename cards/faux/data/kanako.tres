@@ -1,12 +1,14 @@
-[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://b1vki7pmfcyeb"]
+[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://dosa1ilns6hmw"]
 
 [ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="1_acsby"]
+[ext_resource type="Texture2D" uid="uid://cgkb5bd6albal" path="res://cards/images/faux_KanaK_O.png" id="1_ifoww"]
 
 [resource]
 script = ExtResource("1_acsby")
 card_name = "KanaK.O"
-desc = "A punchy, knockout-themed twist on the quiet, butterfly-clad Demon Slayer from Demon Slayer: Kimetsu no Yaiba. Trained in Flower Breathing and blessed with superhuman eyesight, she evolves from an indecisive, coin-flipping survivor into a fearless, decisive warrior capable of delivering devastating final blows."
+desc = "Nữ kiếm sĩ trầm lặng trong Thanh Gươm Diệt Quỷ. Tinh thông Hơi thở của Nấm đấm cùng thị lực siêu phàm, cô lột xác từ cô gái thiếu quyết đoán thành chiến binh dũng mãnh, sẵn sàng tung ra những đòn kết liễu uy lực."
 race = "Human"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_ifoww")
+is_special = null

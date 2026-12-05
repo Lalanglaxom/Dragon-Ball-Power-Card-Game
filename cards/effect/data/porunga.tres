@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://uiphy1o53u4n"]
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://da31nm3jp5ois"]
 
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_4dbly"]
+[ext_resource type="Texture2D" uid="uid://bs5g5kua5l6t3" path="res://cards/images/effect_Porunga.png" id="1_mipkv"]
 
 [resource]
 script = ExtResource("1_4dbly")
@@ -10,4 +11,4 @@ desc = "[EFFECT] Có thể hồi sinh ngẫu nhiên 1 lá bài chiến binh.
 race = "Demon"
 ki = "Normal Ki"
 moral = "Neutral"
-lore = null
+preview_texture = ExtResource("1_mipkv")

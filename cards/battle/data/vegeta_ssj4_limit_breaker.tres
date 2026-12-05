@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dsxf3ibdl8mrs"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://chym87gq1r8mg"]
 
+[ext_resource type="Texture2D" uid="uid://ddip3qkwdv321" path="res://cards/images/battle_Vegeta_SSJ4_Limit_Breaker.png" id="1_dw3mn"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_hveql"]
 
 [resource]
@@ -11,4 +12,4 @@ desc = "[SKILL] Có thể nhận dính chiêu 1 lần thay một lá Goku bất 
 race = "Saiyan"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_dw3mn")

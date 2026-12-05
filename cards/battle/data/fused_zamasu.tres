@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bj7pqhg3dbq1n"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dl84mfhr8hqxg"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_6s2hm"]
+[ext_resource type="Texture2D" uid="uid://w1u2uicmu4lj" path="res://cards/images/battle_Fused_Zamasu.png" id="1_eooue"]
 
 [resource]
 script = ExtResource("1_6s2hm")
@@ -11,4 +12,4 @@ desc = "[PASSIVE] Trở thành Infinite Zamasu 2 lượt nếu bị tấn công 
 race = "Saiyan/God"
 ki = "God Ki"
 moral = "Evil"
-lore = null
+preview_texture = ExtResource("1_eooue")

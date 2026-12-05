@@ -2,10 +2,10 @@
 
 [ext_resource type="Script" uid="uid://dkcaoaa0pjqav" path="res://players/player.gd" id="1_jnab5"]
 [ext_resource type="Script" uid="uid://by3fc084wfy47" path="res://players/hud.gd" id="2_i6aj8"]
-[ext_resource type="Texture2D" uid="uid://c8lbrrxsldpj2" path="res://cards/battle/image/battle_Base_Cabba.png" id="3_wu7mp"]
 
 [sub_resource type="SystemFont" id="SystemFont_l271l"]
 font_names = PackedStringArray("Century Gothic")
+subpixel_positioning = 0
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l271l"]
 content_margin_left = 4.0
@@ -43,6 +43,9 @@ corner_radius_bottom_right = 3
 corner_radius_bottom_left = 3
 corner_detail = 5
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_i6aj8"]
+load_path = "res://.godot/imported/battle_Base_Cabba.png-99fb0b6e45184c7e70c161965323f68f.bptc.ctex"
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_60y4r"]
 content_margin_left = 0.0
 content_margin_top = 0.0
@@ -57,6 +60,7 @@ corner_detail = 5
 
 [sub_resource type="SystemFont" id="SystemFont_wu7mp"]
 font_names = PackedStringArray("Leelawadee")
+subpixel_positioning = 0
 
 [node name="Player" type="Node" unique_id=1164593419 groups=["Player"]]
 script = ExtResource("1_jnab5")
@@ -141,7 +145,7 @@ grow_vertical = 2
 [node name="PreviewImage" type="TextureRect" parent="CanvasLayer/CardPreview" unique_id=1603605552]
 custom_minimum_size = Vector2(200, 280)
 layout_mode = 2
-texture = ExtResource("3_wu7mp")
+texture = SubResource("CompressedTexture2D_i6aj8")
 expand_mode = 1
 stretch_mode = 4
 
@@ -150,7 +154,7 @@ custom_minimum_size = Vector2(0, 200)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_60y4r")
 
-[node name="PreviewText" type="RichTextLabel" parent="CanvasLayer/CardPreview/Panel" unique_id=1610588302]
+[node name="DescText" type="RichTextLabel" parent="CanvasLayer/CardPreview/Panel" unique_id=1610588302]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -163,6 +167,25 @@ text = "[SUMMON] Khi Universe Tree hấp thụ 30000 sức mạnh từ mộ củ
 [FIELD] Mỗi lượt, hoặc khi lá này kích hoạt, một lá ngẫu nhiên úp hay mở mỗi người đều sẽ bị đảo nghịch kỹ năng và sử dụng nó.
 "
 fit_content = true
+
+[node name="Panel2" type="Panel" parent="CanvasLayer/CardPreview" unique_id=384345275]
+custom_minimum_size = Vector2(0, 41.215)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_60y4r")
+
+[node name="RaceText" type="RichTextLabel" parent="CanvasLayer/CardPreview/Panel2" unique_id=263746282]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/normal_font = SubResource("SystemFont_wu7mp")
+theme_override_font_sizes/normal_font_size = 14
+text = "Human - Normal Ki - Evil"
+fit_content = true
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [connection signal="pressed" from="CanvasLayer/CardFieldOption/HBoxContainer/FlipButton" to="." method="_on_flip_button_pressed"]
 [connection signal="pressed" from="CanvasLayer/CardFieldOption/HBoxContainer/SwitchButton" to="." method="_on_switch_button_pressed"]

@@ -1,12 +1,14 @@
-[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://dcwvfjomk8jov"]
+[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://b17khu23et8m1"]
 
 [ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="1_6638f"]
+[ext_resource type="Texture2D" uid="uid://bxlws2g45gmhr" path="res://cards/images/faux_MacKima.png" id="1_rjpel"]
 
 [resource]
 script = ExtResource("1_6638f")
 card_name = "MacKima"
-desc = "A cheeky, fast-food-themed nickname for Chainsaw Man's enigmatic, manipulative Control Devil. Leading Public Safety's Special Division 4 with a calm smile and piercing ringed eyes, she orchestrates tragic events behind the scenes, using absolute domination and cold psychological control to reshape humanity's destiny."
+desc = "Dẫn dắt Đội Đặc Biệt 4 với nụ cười điềm tĩnh và đôi mắt vòng xoáy sắc lạnh, Makima sau đó đã bị cấp dưới đá đít và phải đi bán Hamburger kiếm sống qua ngày."
 race = "Demon"
 ki = "Normal Ki"
 moral = "Evil"
-lore = null
+preview_texture = ExtResource("1_rjpel")
+is_special = null

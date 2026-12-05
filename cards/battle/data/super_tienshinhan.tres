@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cq43wwdxh03u4"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://be3u5ds2i6nvt"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_bf5we"]
+[ext_resource type="Texture2D" uid="uid://dn1p6d4gaacjy" path="res://cards/images/battle_Super_Tienshinhan.png" id="1_bnli0"]
 
 [resource]
 script = ExtResource("1_bf5we")
@@ -11,4 +12,5 @@ desc = "[SUMMON] Tienshinhan khi hiệu ứng của Toronbo.
 race = "Human"
 ki = "God Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_bnli0")
+is_special = true

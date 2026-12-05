@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://3r6p2yreshwn"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cd3oijy8i8gh"]
 
+[ext_resource type="Texture2D" uid="uid://gwy6acdmw8dw" path="res://cards/images/battle_Goku_Black_SSJ_Rose.png" id="1_3ync6"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_gj7fe"]
 
 [resource]
@@ -10,4 +11,4 @@ desc = "[SKILL] Triệu hồi một phân thân vào ô trống trên sân của
 race = "Saiyan/God"
 ki = "God Ki"
 moral = "Evil"
-lore = null
+preview_texture = ExtResource("1_3ync6")

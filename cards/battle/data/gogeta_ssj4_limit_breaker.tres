@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bi4uoebsk7axd"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cycr1sgu51dbh"]
 
+[ext_resource type="Texture2D" uid="uid://bmew2q7f3ccpm" path="res://cards/images/battle_Gogeta_SSJ4_Limit_Breaker.png" id="1_3df4w"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_vntew"]
 
 [resource]
@@ -10,4 +11,4 @@ desc = "[SKILL] [TARGET] Mục tiêu một lá úp trên sân. Nếu lá đó l�
 race = "Saiyan"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_3df4w")

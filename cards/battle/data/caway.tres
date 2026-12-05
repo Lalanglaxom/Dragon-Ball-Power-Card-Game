@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dy6unsfvsvist"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://djqhbxu2a8xrb"]
 
+[ext_resource type="Texture2D" uid="uid://bhk6rbkfbki78" path="res://cards/images/battle_Caway.png" id="1_p4e5m"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_srhq5"]
 
 [resource]
@@ -10,4 +11,4 @@ desc = "[SKILL] Mục tiêu 1 lá úp trên sân. Nếu lá đó là nam, kỹ n
 race = "Alien"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_p4e5m")

@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://ccbnvi6j5il7y"]
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://ciyi8khblup2s"]
 
+[ext_resource type="Texture2D" uid="uid://p0d5hqqgdfjh" path="res://cards/images/effect_Potara.png" id="1_dpprb"]
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_pdcyh"]
 
 [resource]
@@ -9,4 +10,4 @@ desc = "[EFFECT] Cho phép hợp thể 2 chiến binh với nhau tạo ra 1 siê
 race = "Object"
 ki = "No Ki"
 moral = "Neutral"
-lore = null
+preview_texture = ExtResource("1_dpprb")

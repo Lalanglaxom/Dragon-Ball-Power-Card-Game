@@ -55,8 +55,15 @@ func _process(delta: float) -> void:
 			texture_holder.rotation_degrees.z, 180.0, 8 * delta)
 
 
+func init(data: CardData):
+	self.data = data
+	front.texture = data.preview_texture
+	if data.power == 9999999:
+		power_label.text = "∞"
+
+
 func add_age(val: int):
-	data.age
+	data.age += val
 
 
 func flip():
@@ -101,7 +108,7 @@ func update_follow_side():
 
 func _on_mouse_entered() -> void:
 	player.card_is_hover = self
-
+	player.hud.set_preview_info(data)
 
 func _on_mouse_exited() -> void:
 	player.card_is_hover = null

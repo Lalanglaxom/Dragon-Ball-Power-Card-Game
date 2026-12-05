@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dnq2m5sae1x3i"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://ccroer8jlcqma"]
 
+[ext_resource type="Texture2D" uid="uid://cgat4t8ywtxop" path="res://cards/images/battle_Lagss_of_the_Glass_Tribe.png" id="1_ex8qh"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_jxhvu"]
 
 [resource]
@@ -10,4 +11,4 @@ desc = "[SKILL] Đóng băng 1 lá mở có sức mạnh từ 150% của Lagss t
 race = "Alien"
 ki = "Normal Ki"
 moral = "Evil"
-lore = null
+preview_texture = ExtResource("1_ex8qh")

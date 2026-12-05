@@ -1,12 +1,14 @@
-[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://dulw6ufxxhyfb"]
+[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://cwvaxyacfqy8n"]
 
 [ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="1_h4x2a"]
+[ext_resource type="Texture2D" uid="uid://b7yrsd0d1t3gh" path="res://cards/images/faux_Marin_Kitagawa.png" id="1_q366d"]
 
 [resource]
 script = ExtResource("1_h4x2a")
 card_name = "Marin Kitagawa"
-desc = "The outgoing, passionate gyaru high schooler in My Dress-Up Darling who lives unapologetically for anime, gaming, and cosplay. Teaming up with shy dollmaker Wakana Gojo, she brings beloved fictional characters to life with infectious enthusiasm, boundless kindness, and zero shame about embracing her nerdy hobbies."
+desc = "Nữ sinh gyaru cởi mở, cuồng nhiệt với anime, game và cosplay trong My Dress-Up Darling. Đồng hành cùng thợ làm búp bê nhút nhát Wakana Gojo, cô tự tin hóa thân thành các nhân vật yêu thích bằng sự nhiệt huyết, tử tế và niềm đam mê thuần khiết."
 race = "Human"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_q366d")
+is_special = null

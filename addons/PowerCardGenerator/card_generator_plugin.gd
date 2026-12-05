@@ -16,6 +16,19 @@ const EFFECT_OUTPUT_DIR := "res://cards/effect/data/"
 const ENV_OUTPUT_DIR := "res://cards/env/data/"
 const FAUX_OUTPUT_DIR := "res://cards/faux/data/"
 
+const CARDS_DATABASE := "res://cards/cards_database.json"
+
+func _parse_power(raw: String) -> int:
+	var s := raw.strip_edges().to_lower()
+	if s == "∞":
+		return 9999999
+	return int(s)
+	
+func _parse_bool(raw: String) -> bool:
+	var s := raw.strip_edges().to_lower()
+	return s == "true" or s == "1" or s == "yes"
+
+
 func _enter_tree() -> void:
 	add_tool_menu_item(MENU_ITEM_NAME, _on_generate_cards_pressed)
 	add_tool_menu_item(MENU_DEL_BATTLER, _delete_folder_tres.bind(BATTLE_OUTPUT_DIR, "Battler"))
@@ -46,7 +59,9 @@ func _delete_folder_tres(dir_path: String, label: String, rescan: bool = true) -
 	if not DirAccess.dir_exists_absolute(dir_path):
 		print("[%s] Folder does not exist: %s" % [label, dir_path])
 		return
-
+		
+	_rewrite_csv_image_column()
+	
 	var dir := DirAccess.open(dir_path)
 	if dir == null:
 		push_error("Cannot open directory: " + dir_path)
@@ -76,11 +91,14 @@ func _on_generate_cards_pressed() -> void:
 		push_error("CSV file not found: " + CARD_CSV_PATH)
 		return
 
+	_rewrite_csv_image_column()
+	
 	var file := FileAccess.open(CARD_CSV_PATH, FileAccess.READ)
 	if file == null:
 		push_error("Cannot open CSV (close Excel if open): %s" % error_string(FileAccess.get_open_error()))
 		return
-
+	
+	
 	# Auto-detect comma vs semicolon delimiter from header row
 	var first_line := file.get_line()
 	var delimiter := ";" if first_line.count(";") > first_line.count(",") else ","
@@ -88,7 +106,8 @@ func _on_generate_cards_pressed() -> void:
 	var count := 0
 	var line_num := 1
 	var used_paths: Dictionary = {}
-
+	var database_entries: Array[Dictionary] = []
+	
 	while not file.eof_reached():
 		line_num += 1
 		var row := file.get_csv_line(delimiter)
@@ -97,7 +116,7 @@ func _on_generate_cards_pressed() -> void:
 			continue
 
 		# Pad trailing blank cells up to 10 columns so rows without ImagePath/Lore aren't skipped
-		while row.size() < 10:
+		while row.size() < 12:
 			row.append("")
 
 		if row[0].strip_edges() == "" or row[1].strip_edges() == "":
@@ -120,8 +139,10 @@ func _on_generate_cards_pressed() -> void:
 		used_paths[save_path] = card_name
 
 		var card: Resource = null
+		var normalized_type := card_type
 		match card_type:
 			"battle", "battler":
+				normalized_type = "battler"
 				card = _parse_battler(row, save_path)
 			"effect":
 				card = _parse_effect(row, save_path)
@@ -136,9 +157,54 @@ func _on_generate_cards_pressed() -> void:
 		var err := ResourceSaver.save(card, save_path)
 		if err == OK:
 			count += 1
+			database_entries.append({
+				"type": normalized_type,
+				"card_name": card_name,
+				"power": _parse_power(row[2]),
+				"race": row[5].strip_edges(),
+				"ki": str(row[6]).strip_edges(),
+				"moral": row[7].strip_edges(),
+				"is_special": _parse_bool(row[11]),
+				"path": save_path
+			})
 		else:
 			print("FAILED to save '%s' | Error: %s" % [save_path, error_string(err)])
+	
+	const TYPE_ORDER := {
+		"battler": 0,
+		"effect": 1,
+		"env": 2,
+		"faux": 3
+	}
 
+	# Sort order: battler -> effect -> env -> faux
+	# Battlers sort by power (then name A-Z); effect/env/faux sort by name A-Z
+	database_entries.sort_custom(func(a, b):
+		var rank_a: int = TYPE_ORDER.get(a["type"], 99)
+		var rank_b: int = TYPE_ORDER.get(b["type"], 99)
+
+		if rank_a != rank_b:
+			return rank_a < rank_b
+
+		if a["type"] == "battler":
+			var p_a := int(a["power"])
+			var p_b := int(b["power"])
+			if p_a != p_b:
+				return p_a < p_b
+
+		return str(a["card_name"]).naturalnocasecmp_to(str(b["card_name"])) < 0
+	)
+
+	# Save cards_database.json
+	DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(CARDS_DATABASE.get_base_dir()))
+	var db_file := FileAccess.open(CARDS_DATABASE, FileAccess.WRITE)
+	if db_file != null:
+		db_file.store_string(JSON.stringify(database_entries, "\t"))
+		db_file.close()
+		print("Saved %d entries to %s" % [database_entries.size(), CARDS_DATABASE])
+	else:
+		push_error("Failed to write JSON database: " + error_string(FileAccess.get_open_error()))
+	
 	EditorInterface.get_resource_filesystem().scan()
 	print("Generated/updated %d card resources from %s" % [count, CARD_CSV_PATH])
 
@@ -182,21 +248,52 @@ func _englishify_vietnamese(text: String) -> String:
 	out = out.trim_prefix("_").trim_suffix("_")
 	return out if out != "" else "unnamed_card"
 
+func _rewrite_csv_image_column() -> void:
+	var read_file := FileAccess.open(CARD_CSV_PATH, FileAccess.READ)
+	if read_file == null:
+		push_error("Cannot open CSV: " + error_string(FileAccess.get_open_error()))
+		return
+		
+	var first_line := read_file.get_line()
+	var delimiter := ";" if first_line.count(";") > first_line.count(",") else ","
+	read_file.seek(0) # Rewind back to header row
+
+	var rows: Array[PackedStringArray] = []
+	while not read_file.eof_reached():
+		var row := read_file.get_csv_line(delimiter)
+		if row.is_empty() or (row.size() == 1 and row[0] == ""):
+			continue
+		if row.size() >= 10:
+			row[10] = row[10].replace("\\", "/").replace("D:/baiGoku/cards", "res://cards/images")
+		rows.append(row)
+	read_file.close()
+
+	var write_file := FileAccess.open(CARD_CSV_PATH, FileAccess.WRITE)
+	if write_file == null:
+		push_error("Cannot write CSV: " + error_string(FileAccess.get_open_error()))
+		return
+	for row in rows:
+		write_file.store_csv_line(row, delimiter)
+	write_file.close()
+
+	print("Rewrote column 10 image paths cleanly in: " + CARD_CSV_PATH)
+
 # --- 4 Card Type Parsers ---
 # Columns: [0]Type, [1]Name, [2]Power, [3]Desc, [4]Age, [5]Race, [6]Ki, [7]Moral, [8]Lore, [9]ImagePath
 
 func _parse_battler(row: PackedStringArray, save_path: String) -> BattlerData:
 	var card: BattlerData = load(save_path) if ResourceLoader.exists(save_path) else BattlerData.new()
 	var card_name := row[1].strip_edges()
-	var power := int(row[2])
+	var power := _parse_power(row[2])
 	var desc := row[3]
 	var age := int(row[4])
 	var race := row[5].strip_edges()
 	var ki := str(row[6])
 	var moral := row[7].strip_edges()
 	var lore := row[8]
-	var image_path := row[9].strip_edges()
-
+	var image_path := row[10].strip_edges()
+	var is_special := _parse_bool(row[11])
+	
 	# Assign whichever BattlerData properties you want here:
 	card.card_name = card_name
 	card.power = power
@@ -205,6 +302,8 @@ func _parse_battler(row: PackedStringArray, save_path: String) -> BattlerData:
 	card.race = race
 	card.ki = ki
 	card.moral = moral
+	card.is_special = is_special
+	
 	if image_path != "" and ResourceLoader.exists(image_path):
 		card.preview_texture = load(image_path)
 	
@@ -220,14 +319,17 @@ func _parse_effect(row: PackedStringArray, save_path: String) -> EffectData:
 	var ki := str(row[6])
 	var moral := row[7].strip_edges()
 	var lore := row[8]
-	var image_path := row[9].strip_edges()
-
+	var image_path := row[10].strip_edges()
+	var is_special := _parse_bool(row[11])
+	
 	# Assign whichever EffectData properties you want here:
 	card.card_name = card_name
 	card.desc = desc
 	card.race = race
 	card.ki = ki
 	card.moral = moral
+	card.is_special = is_special
+	
 	if image_path != "" and ResourceLoader.exists(image_path):
 		card.preview_texture = load(image_path)
 
@@ -243,7 +345,7 @@ func _parse_env(row: PackedStringArray, save_path: String) -> EnvData:
 	var ki := str(row[6])
 	var moral := row[7].strip_edges()
 	var lore := row[8]
-	var image_path := row[9].strip_edges()
+	var image_path := row[10].strip_edges()
 
 	# Assign whichever EnvData properties you want here:
 	card.card_name = card_name
@@ -252,6 +354,7 @@ func _parse_env(row: PackedStringArray, save_path: String) -> EnvData:
 	card.race = race
 	card.ki = ki
 	card.moral = moral
+	card.is_special = true
 	if image_path != "" and ResourceLoader.exists(image_path):
 		card.preview_texture = load(image_path)
 
@@ -259,7 +362,6 @@ func _parse_env(row: PackedStringArray, save_path: String) -> EnvData:
 
 func _parse_faux(row: PackedStringArray, save_path: String) -> FauxData:
 	var card: FauxData = load(save_path) if ResourceLoader.exists(save_path) else FauxData.new()
-	print(card)
 	var card_name := row[1].strip_edges()
 	var power := int(row[2])
 	var desc := row[3]
@@ -268,7 +370,7 @@ func _parse_faux(row: PackedStringArray, save_path: String) -> FauxData:
 	var ki := row[6]
 	var moral := row[7].strip_edges()
 	var lore := row[8]
-	var image_path := row[9].strip_edges()
+	var image_path := row[10].strip_edges()
 
 	# Assign whichever FauxData properties you want here:
 	card.card_name = card_name
@@ -279,5 +381,4 @@ func _parse_faux(row: PackedStringArray, save_path: String) -> FauxData:
 	if image_path != "" and ResourceLoader.exists(image_path):
 		card.preview_texture = load(image_path)
 
-	print(card)
 	return card

@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://c55utcxjh6n76"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cn0b766yvr73r"]
 
+[ext_resource type="Texture2D" uid="uid://c2uwu6spk7gas" path="res://cards/images/battle_Vegeta_Super_Saiyan_God.png" id="1_4gus1"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_nvlrf"]
 
 [resource]
@@ -10,4 +11,4 @@ desc = "[EVOLUTION] Khi sắp dính hiệu ứng từ đối phương, Vegeta tr
 race = "Saiyan"
 ki = "God Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_4gus1")

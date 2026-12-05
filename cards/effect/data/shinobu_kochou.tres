@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://biuw3gmpaay6b"]
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://bgre82dihkqdt"]
 
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_1h56o"]
+[ext_resource type="Texture2D" uid="uid://pwur7rhm7f18" path="res://cards/images/effect_Shinobu_Kochou.png" id="1_72c1p"]
 
 [resource]
 script = ExtResource("1_1h56o")
@@ -9,4 +10,4 @@ desc = "[EFFECT] Hạ một form của 2 lá trên tay đối phương."
 race = "Human"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_72c1p")

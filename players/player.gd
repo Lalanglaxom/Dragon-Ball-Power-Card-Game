@@ -50,7 +50,12 @@ func _unhandled_input(event: InputEvent) -> void:
 
 func _process(delta: float) -> void:
 	_handle_drag_card(delta)
-
+	
+	if card_is_hover and not is_dragging_card:
+		hud.toggle_preview_card(true)
+	else:
+		hud.toggle_preview_card(false)
+		
 
 func _handle_drag_card(delta: float):
 	if not is_dragging_card or not dragged_card:

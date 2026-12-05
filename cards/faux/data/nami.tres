@@ -1,12 +1,13 @@
-[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://b3n5x7i532c3q"]
+[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://dffi5hliapd4n"]
 
 [ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="1_lx0ha"]
+[ext_resource type="Texture2D" uid="uid://cmqkrrbngy8lj" path="res://cards/images/faux_Nami.png" id="1_wv5mr"]
 
 [resource]
 script = ExtResource("1_lx0ha")
 card_name = "Nami"
-desc = "The sharp-witted, treasure-loving navigator of the Straw Hat Pirates in One Piece. Armed with her weather-manipulating Clima-Tact and unmatched meteorological intuition, she charts perilous Grand Line waters toward her dream of drawing a complete world map while keeping her reckless crewmates from financial ruin."
+desc = "Hoa tiêu sắc sảo và mê tiền của băng Hải tặc Mũ Rơm trong One Piece. Sở hữu gậy thời tiết Clima-Tact cùng trực giác khí tượng thiên tài, cô dẫn dắt đồng đội vượt qua Đại Hải Trình hiểm trở để hoàn thành ước mơ vẽ bản đồ thế giới."
 race = "Human"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_wv5mr")

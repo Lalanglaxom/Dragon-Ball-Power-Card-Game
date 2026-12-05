@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://c1n2jrrrud00x"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://b550rsjy6subw"]
 
+[ext_resource type="Texture2D" uid="uid://c48l1c32mgatt" path="res://cards/images/battle_Modified_Reborn_Janemba.png" id="1_hc3dv"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_ok6t7"]
 
 [resource]
@@ -10,4 +11,4 @@ desc = "[SKILL]  Dịch chuyển hiệu ứng mục tiêu hướng về đồng 
 race = "God"
 ki = "Dark Ki"
 moral = "Evil"
-lore = null
+preview_texture = ExtResource("1_hc3dv")

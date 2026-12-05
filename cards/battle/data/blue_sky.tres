@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://w1hmvcd8aax1"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bomgv0tk8u0nu"]
 
+[ext_resource type="Texture2D" uid="uid://dl3yjvn2bpbav" path="res://cards/images/battle_Blue_Sky.png" id="1_5xi1k"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_o6m7x"]
 
 [resource]
@@ -9,4 +10,4 @@ desc = "[PASSIVE] Buff 3000 điểm cho các lá bài trên sân của mình nh�
 race = "Object"
 ki = "No Ki"
 moral = "Neutral"
-lore = null
+preview_texture = ExtResource("1_5xi1k")

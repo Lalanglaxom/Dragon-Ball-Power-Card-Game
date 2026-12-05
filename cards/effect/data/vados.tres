@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://bt7tgg6cheknj"]
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://0h57qc0ltn7w"]
 
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_4337p"]
+[ext_resource type="Texture2D" uid="uid://comgofvadlen2" path="res://cards/images/effect_Vados.png" id="1_req68"]
 
 [resource]
 script = ExtResource("1_4337p")
@@ -9,4 +10,4 @@ desc = "[EFFECT] Bảo vệ 1 lá chỉ định của bất kỳ ai ở bất k�
 race = "Divine"
 ki = "God Ki"
 moral = "Neutral"
-lore = null
+preview_texture = ExtResource("1_req68")

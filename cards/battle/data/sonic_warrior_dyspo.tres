@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://ceujgoblrk0y7"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bt6ka67gf5inc"]
 
+[ext_resource type="Texture2D" uid="uid://w31km84mw35v" path="res://cards/images/battle_Sonic_Warrior_Dyspo.png" id="1_cgddw"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_rvpsl"]
 
 [resource]
@@ -10,4 +11,4 @@ desc = "[PASSIVE] 50% tỷ lệ né được 1 hiệu ứng mục tiêu."
 race = "Alien"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_cgddw")

@@ -1,0 +1,1612 @@
+[
+	{
+		"card_name": "Archon",
+		"is_special": false,
+		"ki": "Dark Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/archon.tres",
+		"power": 0,
+		"race": "Divine",
+		"type": "battler"
+	},
+	{
+		"card_name": "Blue Sky",
+		"is_special": false,
+		"ki": "No Ki",
+		"moral": "Neutral",
+		"path": "res://cards/battle/data/blue_sky.tres",
+		"power": 0,
+		"race": "Object",
+		"type": "battler"
+	},
+	{
+		"card_name": "Time Breaker Mask",
+		"is_special": false,
+		"ki": "Dark Ki",
+		"moral": "Neutral",
+		"path": "res://cards/battle/data/time_breaker_mask.tres",
+		"power": 0,
+		"race": "Object",
+		"type": "battler"
+	},
+	{
+		"card_name": "Commeson",
+		"is_special": false,
+		"ki": "Variety Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/commeson.tres",
+		"power": 1,
+		"race": "Human",
+		"type": "battler"
+	},
+	{
+		"card_name": "Yamcha",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/yamcha.tres",
+		"power": 1,
+		"race": "Human",
+		"type": "battler"
+	},
+	{
+		"card_name": "Bulma",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/bulma.tres",
+		"power": 2,
+		"race": "Human",
+		"type": "battler"
+	},
+	{
+		"card_name": "Cheelai",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/cheelai.tres",
+		"power": 2,
+		"race": "Alien",
+		"type": "battler"
+	},
+	{
+		"card_name": "Videl",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/videl.tres",
+		"power": 3,
+		"race": "Human",
+		"type": "battler"
+	},
+	{
+		"card_name": "Chichi",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/chichi.tres",
+		"power": 4,
+		"race": "Human",
+		"type": "battler"
+	},
+	{
+		"card_name": "Dende",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/dende.tres",
+		"power": 50,
+		"race": "Alien",
+		"type": "battler"
+	},
+	{
+		"card_name": "Hitler - Đức Quốc Xã",
+		"is_special": true,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/hitler_duc_quoc_xa.tres",
+		"power": 150,
+		"race": "Human",
+		"type": "battler"
+	},
+	{
+		"card_name": "Sousou no Frieren",
+		"is_special": true,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/sousou_no_frieren.tres",
+		"power": 250,
+		"race": "Elf",
+		"type": "battler"
+	},
+	{
+		"card_name": "Chiaotzu",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/chiaotzu.tres",
+		"power": 500,
+		"race": "Human",
+		"type": "battler"
+	},
+	{
+		"card_name": "Goku Ginyu",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/goku_ginyu.tres",
+		"power": 500,
+		"race": "Alien",
+		"type": "battler"
+	},
+	{
+		"card_name": "Krillin",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/krillin.tres",
+		"power": 650,
+		"race": "Human",
+		"type": "battler"
+	},
+	{
+		"card_name": "Babidi",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/babidi.tres",
+		"power": 750,
+		"race": "Alien",
+		"type": "battler"
+	},
+	{
+		"card_name": "Super Krillin",
+		"is_special": true,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/super_krillin.tres",
+		"power": 750,
+		"race": "Human",
+		"type": "battler"
+	},
+	{
+		"card_name": "Caway",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/caway.tres",
+		"power": 1000,
+		"race": "Alien",
+		"type": "battler"
+	},
+	{
+		"card_name": "Kakunsa",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/kakunsa.tres",
+		"power": 1200,
+		"race": "Alien",
+		"type": "battler"
+	},
+	{
+		"card_name": "Brianne de Chateau",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/brianne_de_chateau.tres",
+		"power": 1300,
+		"race": "Alien",
+		"type": "battler"
+	},
+	{
+		"card_name": "Tienshinhan",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/tienshinhan.tres",
+		"power": 1500,
+		"race": "Human",
+		"type": "battler"
+	},
+	{
+		"card_name": "Base Cabba",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/base_cabba.tres",
+		"power": 1600,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Towa the Demon Goddess",
+		"is_special": false,
+		"ki": "Dark Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/towa_the_demon_goddess.tres",
+		"power": 1600,
+		"race": "Demon",
+		"type": "battler"
+	},
+	{
+		"card_name": "Android 18",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/android_18.tres",
+		"power": 1700,
+		"race": "Andoird/Human",
+		"type": "battler"
+	},
+	{
+		"card_name": "Supreme Kai Shin",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/supreme_kai_shin.tres",
+		"power": 1700,
+		"race": "God",
+		"type": "battler"
+	},
+	{
+		"card_name": "Caulifla Super Saiyan 2",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/caulifla_super_saiyan_2.tres",
+		"power": 1800,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Kale Legendary Super Saiyan",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/kale_legendary_super_saiyan.tres",
+		"power": 2000,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Sonic Warrior Dyspo",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/sonic_warrior_dyspo.tres",
+		"power": 2100,
+		"race": "Alien",
+		"type": "battler"
+	},
+	{
+		"card_name": "Putine",
+		"is_special": false,
+		"ki": "Dark Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/putine.tres",
+		"power": 2200,
+		"race": "Demon",
+		"type": "battler"
+	},
+	{
+		"card_name": "Goku Super Saiyan God",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/goku_super_saiyan_god.tres",
+		"power": 2300,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Vegeta Super Saiyan God",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/vegeta_super_saiyan_god.tres",
+		"power": 2300,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Lagss of the Glass Tribe",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/lagss_of_the_glass_tribe.tres",
+		"power": 2500,
+		"race": "Alien",
+		"type": "battler"
+	},
+	{
+		"card_name": "Ikari Broly",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/ikari_broly.tres",
+		"power": 2800,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Buff Shenron",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/buff_shenron.tres",
+		"power": 2850,
+		"race": "God",
+		"type": "battler"
+	},
+	{
+		"card_name": "Ultimate Gohan",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/ultimate_gohan.tres",
+		"power": 2900,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Android 17",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/android_17.tres",
+		"power": 3000,
+		"race": "Android/Human",
+		"type": "battler"
+	},
+	{
+		"card_name": "Buff Porunga",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/buff_porunga.tres",
+		"power": 3100,
+		"race": "God",
+		"type": "battler"
+	},
+	{
+		"card_name": "Gamma 2",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/gamma_2.tres",
+		"power": 3100,
+		"race": "Android",
+		"type": "battler"
+	},
+	{
+		"card_name": "Vidro of the Glass Tribe",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/vidro_of_the_glass_tribe.tres",
+		"power": 3100,
+		"race": "Alien",
+		"type": "battler"
+	},
+	{
+		"card_name": "Gamma 1",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/gamma_1.tres",
+		"power": 3200,
+		"race": "Android",
+		"type": "battler"
+	},
+	{
+		"card_name": "Trunks Super Saiyan Rage",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/trunks_super_saiyan_rage.tres",
+		"power": 3300,
+		"race": "Saiyan/Human",
+		"type": "battler"
+	},
+	{
+		"card_name": "Golden Frieza",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/golden_frieza.tres",
+		"power": 3500,
+		"race": "Alien",
+		"type": "battler"
+	},
+	{
+		"card_name": "Hit the Infallible",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/hit_the_infallible.tres",
+		"power": 3600,
+		"race": "Alien",
+		"type": "battler"
+	},
+	{
+		"card_name": "Goku Black SSJ Rose",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/goku_black_ssj_rose.tres",
+		"power": 3700,
+		"race": "Saiyan/God",
+		"type": "battler"
+	},
+	{
+		"card_name": "Supreme Kai of Time Chronoa",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/supreme_kai_of_time_chronoa.tres",
+		"power": 3800,
+		"race": "God",
+		"type": "battler"
+	},
+	{
+		"card_name": "Grand Kaioshin",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/grand_kaioshin.tres",
+		"power": 3900,
+		"race": "God",
+		"type": "battler"
+	},
+	{
+		"card_name": "Xeno Baby Vegeta",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/xeno_baby_vegeta.tres",
+		"power": 3900,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Toppo the Destroyer",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/toppo_the_destroyer.tres",
+		"power": 4000,
+		"race": "Alien",
+		"type": "battler"
+	},
+	{
+		"card_name": "Majin Android 21",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/majin_android_21.tres",
+		"power": 4100,
+		"race": "Demon",
+		"type": "battler"
+	},
+	{
+		"card_name": "Cumber The Evil Saiyan",
+		"is_special": false,
+		"ki": "Dark Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/cumber_the_evil_saiyan.tres",
+		"power": 4300,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Goku Perfected SSJ Blue",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/goku_perfected_ssj_blue.tres",
+		"power": 4400,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Kefla Legendary SSJ2",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/kefla_legendary_ssj2.tres",
+		"power": 4400,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Orange Picolo",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/orange_picolo.tres",
+		"power": 4500,
+		"race": "Demon",
+		"type": "battler"
+	},
+	{
+		"card_name": "Vegeta SSJ Blue Evolution",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/vegeta_ssj_blue_evolution.tres",
+		"power": 4500,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Super Fu",
+		"is_special": false,
+		"ki": "Dark Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/super_fu.tres",
+		"power": 4600,
+		"race": "Demon",
+		"type": "battler"
+	},
+	{
+		"card_name": "Fused Zamasu",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/fused_zamasu.tres",
+		"power": 4700,
+		"race": "Saiyan/God",
+		"type": "battler"
+	},
+	{
+		"card_name": "Anilaza The Four-Fold Union",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/anilaza_the_four_fold_union.tres",
+		"power": 4800,
+		"race": "Alien",
+		"type": "battler"
+	},
+	{
+		"card_name": "Cumber Super Saiyan",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/cumber_super_saiyan.tres",
+		"power": 5000,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Golden Metal Cooler",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/golden_metal_cooler.tres",
+		"power": 5100,
+		"race": "Alien",
+		"type": "battler"
+	},
+	{
+		"card_name": "Modified Reborn Janemba",
+		"is_special": false,
+		"ki": "Dark Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/modified_reborn_janemba.tres",
+		"power": 5200,
+		"race": "God",
+		"type": "battler"
+	},
+	{
+		"card_name": "Xeno Trunks SSJ God",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/xeno_trunks_ssj_god.tres",
+		"power": 5250,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "SSJ 4 Limit Breaker Goku",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/ssj_4_limit_breaker_goku.tres",
+		"power": 5300,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Vegeta SSJ4 Limit Breaker",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/vegeta_ssj4_limit_breaker.tres",
+		"power": 5300,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Majin Xeno Omega Shenron",
+		"is_special": false,
+		"ki": "Dark Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/majin_xeno_omega_shenron.tres",
+		"power": 5400,
+		"race": "Demon",
+		"type": "battler"
+	},
+	{
+		"card_name": "Masked Saiyan SSJ Rose 3",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/masked_saiyan_ssj_rose_3.tres",
+		"power": 5500,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Broly Super Saiyan",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/broly_super_saiyan.tres",
+		"power": 5600,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Supreme Kai of Time Aeos",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/supreme_kai_of_time_aeos.tres",
+		"power": 5600,
+		"race": "God",
+		"type": "battler"
+	},
+	{
+		"card_name": "Gogeta Super Saiyan",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/gogeta_super_saiyan.tres",
+		"power": 5700,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Vegeto Super Saiyan",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/vegeto_super_saiyan.tres",
+		"power": 5700,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Vegeta \"Dark Aura\"",
+		"is_special": false,
+		"ki": "Dark Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/vegeta_dark_aura.tres",
+		"power": 5800,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Cumber (Golden Great Ape)",
+		"is_special": false,
+		"ki": "Dark Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/cumber_golden_great_ape.tres",
+		"power": 5900,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Demon God Demigra",
+		"is_special": false,
+		"ki": "Dark Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/demon_god_demigra.tres",
+		"power": 6000,
+		"race": "Demon",
+		"type": "battler"
+	},
+	{
+		"card_name": "Goku Legendary SSJ",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/goku_legendary_ssj.tres",
+		"power": 6000,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Ozotto",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/ozotto.tres",
+		"power": 6000,
+		"race": "Alien",
+		"type": "battler"
+	},
+	{
+		"card_name": "Broly Legendary Super Saiyan",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/broly_legendary_super_saiyan.tres",
+		"power": 6200,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Cell Max",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/cell_max.tres",
+		"power": 6200,
+		"race": "Android",
+		"type": "battler"
+	},
+	{
+		"card_name": "Jiren The Gray",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/jiren_the_gray.tres",
+		"power": 6300,
+		"race": "Alien",
+		"type": "battler"
+	},
+	{
+		"card_name": "Planet-Eater Moro",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/planet_eater_moro.tres",
+		"power": 6400,
+		"race": "Alien",
+		"type": "battler"
+	},
+	{
+		"card_name": "Gamma 3",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/gamma_3.tres",
+		"power": 6500,
+		"race": "Android",
+		"type": "battler"
+	},
+	{
+		"card_name": "Bounty Hunter Granolah",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/bounty_hunter_granolah.tres",
+		"power": 6600,
+		"race": "Alien",
+		"type": "battler"
+	},
+	{
+		"card_name": "Sealas",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/sealas.tres",
+		"power": 6700,
+		"race": "Alien",
+		"type": "battler"
+	},
+	{
+		"card_name": "Perfect Cell Max",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/perfect_cell_max.tres",
+		"power": 6900,
+		"race": "Android",
+		"type": "battler"
+	},
+	{
+		"card_name": "Super Tienshinhan",
+		"is_special": true,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/super_tienshinhan.tres",
+		"power": 7000,
+		"race": "Human",
+		"type": "battler"
+	},
+	{
+		"card_name": "Cumber Full Power",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/cumber_full_power.tres",
+		"power": 7100,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Beast Gohan",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/beast_gohan.tres",
+		"power": 7200,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Ultra Ego Vegeta",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/ultra_ego_vegeta.tres",
+		"power": 7300,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Goku Ultra Instinct",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/goku_ultra_instinct.tres",
+		"power": 7400,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Heart Ultimate Form",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/heart_ultimate_form.tres",
+		"power": 7500,
+		"race": "Alien",
+		"type": "battler"
+	},
+	{
+		"card_name": "Gas",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/gas.tres",
+		"power": 7600,
+		"race": "Alien",
+		"type": "battler"
+	},
+	{
+		"card_name": "Dark King Fu",
+		"is_special": false,
+		"ki": "Dark Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/dark_king_fu.tres",
+		"power": 8000,
+		"race": "Demon",
+		"type": "battler"
+	},
+	{
+		"card_name": "Dark King Mechikabura",
+		"is_special": true,
+		"ki": "Dark Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/dark_king_mechikabura.tres",
+		"power": 8000,
+		"race": "Demon",
+		"type": "battler"
+	},
+	{
+		"card_name": "Ultra Demigra",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/ultra_demigra.tres",
+		"power": 8000,
+		"race": "Alien",
+		"type": "battler"
+	},
+	{
+		"card_name": "Xeno Trunks Key Sword",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/xeno_trunks_key_sword.tres",
+		"power": 8100,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "SSJ4 Limit Breaker Broly",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/ssj4_limit_breaker_broly.tres",
+		"power": 8200,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Gogeta SSGSS",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/gogeta_ssgss.tres",
+		"power": 8500,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Gogeta SSJ4 Limit Breaker",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/gogeta_ssj4_limit_breaker.tres",
+		"power": 8500,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Vegito SSJ 4 Limit Breaker",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/vegito_ssj_4_limit_breaker.tres",
+		"power": 8500,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Vegito Super Saiyan Blue",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/vegito_super_saiyan_blue.tres",
+		"power": 8500,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Goku Super Saiyan 5",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/goku_super_saiyan_5.tres",
+		"power": 9000,
+		"race": "Saiyan",
+		"type": "battler"
+	},
+	{
+		"card_name": "Black Frieza",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/black_frieza.tres",
+		"power": 10000,
+		"race": "Alien",
+		"type": "battler"
+	},
+	{
+		"card_name": "Universe Tree FU",
+		"is_special": false,
+		"ki": "Dark Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/universe_tree_fu.tres",
+		"power": 12000,
+		"race": "Divine",
+		"type": "battler"
+	},
+	{
+		"card_name": "God of Time Aenoa",
+		"is_special": true,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/god_of_time_aenoa.tres",
+		"power": 13000,
+		"race": "God",
+		"type": "battler"
+	},
+	{
+		"card_name": "Goku God Of Blue Sky",
+		"is_special": true,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/goku_god_of_blue_sky.tres",
+		"power": 15000,
+		"race": "Divine",
+		"type": "battler"
+	},
+	{
+		"card_name": "Moemba",
+		"is_special": true,
+		"ki": "God Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/moemba.tres",
+		"power": 19500,
+		"race": "Divine",
+		"type": "battler"
+	},
+	{
+		"card_name": "Cellzer 21",
+		"is_special": true,
+		"ki": "Normal Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/cellzer_21.tres",
+		"power": 20500,
+		"race": "Divine",
+		"type": "battler"
+	},
+	{
+		"card_name": "Brober",
+		"is_special": true,
+		"ki": "God Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/brober.tres",
+		"power": 21000,
+		"race": "Divine",
+		"type": "battler"
+	},
+	{
+		"card_name": "Gokhan",
+		"is_special": true,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/gokhan.tres",
+		"power": 23000,
+		"race": "Divine",
+		"type": "battler"
+	},
+	{
+		"card_name": "Ultra Instict Yamcha",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/ultra_instict_yamcha.tres",
+		"power": 23000,
+		"race": "Divine",
+		"type": "battler"
+	},
+	{
+		"card_name": "Perfect Friezell Max",
+		"is_special": true,
+		"ki": "Normal Ki",
+		"moral": "Evil",
+		"path": "res://cards/battle/data/perfect_friezell_max.tres",
+		"power": 27000,
+		"race": "Divine",
+		"type": "battler"
+	},
+	{
+		"card_name": "Gogito SSJ Blue",
+		"is_special": true,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/battle/data/gogito_ssj_blue.tres",
+		"power": 35000,
+		"race": "Divine",
+		"type": "battler"
+	},
+	{
+		"card_name": "Omni King Goku",
+		"is_special": true,
+		"ki": "Divine Ki",
+		"moral": "Neutral",
+		"path": "res://cards/battle/data/omni_king_goku.tres",
+		"power": 9999999,
+		"race": "Divine",
+		"type": "battler"
+	},
+	{
+		"card_name": "Anh Liêm",
+		"is_special": true,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/effect/data/anh_liem.tres",
+		"power": 0,
+		"race": "Saiyan",
+		"type": "effect"
+	},
+	{
+		"card_name": "Beerus",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Neutral",
+		"path": "res://cards/effect/data/beerus.tres",
+		"power": 0,
+		"race": "Divine",
+		"type": "effect"
+	},
+	{
+		"card_name": "Belmod",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Neutral",
+		"path": "res://cards/effect/data/belmod.tres",
+		"power": 0,
+		"race": "Divine",
+		"type": "effect"
+	},
+	{
+		"card_name": "Black Smoke Shenron",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Evil",
+		"path": "res://cards/effect/data/black_smoke_shenron.tres",
+		"power": 0,
+		"race": "Demon",
+		"type": "effect"
+	},
+	{
+		"card_name": "Daishinkhan",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Neutral",
+		"path": "res://cards/effect/data/daishinkhan.tres",
+		"power": 0,
+		"race": "Divine",
+		"type": "effect"
+	},
+	{
+		"card_name": "Dark Shenron",
+		"is_special": false,
+		"ki": "Dark Ki",
+		"moral": "Evil",
+		"path": "res://cards/effect/data/dark_shenron.tres",
+		"power": 0,
+		"race": "Demon",
+		"type": "effect"
+	},
+	{
+		"card_name": "Diêm Vương",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/effect/data/diem_vuong.tres",
+		"power": 0,
+		"race": "God",
+		"type": "effect"
+	},
+	{
+		"card_name": "Dogi Dogi",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/effect/data/dogi_dogi.tres",
+		"power": 0,
+		"race": "God",
+		"type": "effect"
+	},
+	{
+		"card_name": "Fortuneteller Baba",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/effect/data/fortuneteller_baba.tres",
+		"power": 0,
+		"race": "Human",
+		"type": "effect"
+	},
+	{
+		"card_name": "God of Lửa và Donut",
+		"is_special": true,
+		"ki": "God Ki hoặc No Ki",
+		"moral": "Neutral",
+		"path": "res://cards/effect/data/god_of_lua_va_donut.tres",
+		"power": 0,
+		"race": "Donut hoặc Divine",
+		"type": "effect"
+	},
+	{
+		"card_name": "God Satan",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/effect/data/god_satan.tres",
+		"power": 0,
+		"race": "Human",
+		"type": "effect"
+	},
+	{
+		"card_name": "Goku Rainbow",
+		"is_special": true,
+		"ki": "Normal Ki",
+		"moral": "Neutral",
+		"path": "res://cards/effect/data/goku_rainbow.tres",
+		"power": 0,
+		"race": "Saiyan",
+		"type": "effect"
+	},
+	{
+		"card_name": "Goku SSJ Infinity",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/effect/data/goku_ssj_infinity.tres",
+		"power": 0,
+		"race": "Divine",
+		"type": "effect"
+	},
+	{
+		"card_name": "Heart Virus",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Neutral",
+		"path": "res://cards/effect/data/heart_virus.tres",
+		"power": 0,
+		"race": "Virus",
+		"type": "effect"
+	},
+	{
+		"card_name": "Kusu",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Neutral",
+		"path": "res://cards/effect/data/kusu.tres",
+		"power": 0,
+		"race": "Divine",
+		"type": "effect"
+	},
+	{
+		"card_name": "Lá bài từ chối",
+		"is_special": true,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/effect/data/la_bai_tu_choi.tres",
+		"power": 0,
+		"race": "Human",
+		"type": "effect"
+	},
+	{
+		"card_name": "Marcarita",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Neutral",
+		"path": "res://cards/effect/data/marcarita.tres",
+		"power": 0,
+		"race": "Divine",
+		"type": "effect"
+	},
+	{
+		"card_name": "Merrus",
+		"is_special": true,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/effect/data/merrus.tres",
+		"power": 0,
+		"race": "Divine",
+		"type": "effect"
+	},
+	{
+		"card_name": "Monaito",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/effect/data/monaito.tres",
+		"power": 0,
+		"race": "Demon",
+		"type": "effect"
+	},
+	{
+		"card_name": "Mr Satan",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/effect/data/mr_satan.tres",
+		"power": 0,
+		"race": "Human",
+		"type": "effect"
+	},
+	{
+		"card_name": "Porunga",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Neutral",
+		"path": "res://cards/effect/data/porunga.tres",
+		"power": 0,
+		"race": "Demon",
+		"type": "effect"
+	},
+	{
+		"card_name": "Potara",
+		"is_special": false,
+		"ki": "No Ki",
+		"moral": "Neutral",
+		"path": "res://cards/effect/data/potara.tres",
+		"power": 0,
+		"race": "Object",
+		"type": "effect"
+	},
+	{
+		"card_name": "Senzu Bean",
+		"is_special": false,
+		"ki": "No Ki",
+		"moral": "Neutral",
+		"path": "res://cards/effect/data/senzu_bean.tres",
+		"power": 0,
+		"race": "Object",
+		"type": "effect"
+	},
+	{
+		"card_name": "Shenron",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Neutral",
+		"path": "res://cards/effect/data/shenron.tres",
+		"power": 0,
+		"race": "Demon",
+		"type": "effect"
+	},
+	{
+		"card_name": "Shinobu Kochou",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/effect/data/shinobu_kochou.tres",
+		"power": 0,
+		"race": "Human",
+		"type": "effect"
+	},
+	{
+		"card_name": "Super Shenron",
+		"is_special": true,
+		"ki": "God Ki",
+		"moral": "Neutral",
+		"path": "res://cards/effect/data/super_shenron.tres",
+		"power": 0,
+		"race": "Divine",
+		"type": "effect"
+	},
+	{
+		"card_name": "Toki Toki",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Good",
+		"path": "res://cards/effect/data/toki_toki.tres",
+		"power": 0,
+		"race": "God",
+		"type": "effect"
+	},
+	{
+		"card_name": "Toronbo",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Neutral",
+		"path": "res://cards/effect/data/toronbo.tres",
+		"power": 0,
+		"race": "Demon",
+		"type": "effect"
+	},
+	{
+		"card_name": "Trái Đất Nổ Tung",
+		"is_special": true,
+		"ki": "No Ki",
+		"moral": "Neutral",
+		"path": "res://cards/effect/data/trai_dat_no_tung.tres",
+		"power": 0,
+		"race": "Object",
+		"type": "effect"
+	},
+	{
+		"card_name": "Trọng Tài",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/effect/data/trong_tai.tres",
+		"power": 0,
+		"race": "Human",
+		"type": "effect"
+	},
+	{
+		"card_name": "Ultimate Shenron",
+		"is_special": true,
+		"ki": "Normal Ki",
+		"moral": "Evil",
+		"path": "res://cards/effect/data/ultimate_shenron.tres",
+		"power": 0,
+		"race": "Demon",
+		"type": "effect"
+	},
+	{
+		"card_name": "Universe Tree",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Neutral",
+		"path": "res://cards/effect/data/universe_tree.tres",
+		"power": 0,
+		"race": "Divine",
+		"type": "effect"
+	},
+	{
+		"card_name": "Vados",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Neutral",
+		"path": "res://cards/effect/data/vados.tres",
+		"power": 0,
+		"race": "Divine",
+		"type": "effect"
+	},
+	{
+		"card_name": "Whis",
+		"is_special": false,
+		"ki": "God Ki",
+		"moral": "Neutral",
+		"path": "res://cards/effect/data/whis.tres",
+		"power": 0,
+		"race": "Divine",
+		"type": "effect"
+	},
+	{
+		"card_name": "Zalama",
+		"is_special": true,
+		"ki": "God Ki",
+		"moral": "Neutral",
+		"path": "res://cards/effect/data/zalama.tres",
+		"power": 0,
+		"race": "Divine",
+		"type": "effect"
+	},
+	{
+		"card_name": "Zeno Sama",
+		"is_special": true,
+		"ki": "God Ki",
+		"moral": "Neutral",
+		"path": "res://cards/effect/data/zeno_sama.tres",
+		"power": 0,
+		"race": "Divine",
+		"type": "effect"
+	},
+	{
+		"card_name": "Pseudo Universe",
+		"is_special": true,
+		"ki": "Normal Ki",
+		"moral": "Neutral",
+		"path": "res://cards/env/data/pseudo_universe.tres",
+		"power": 0,
+		"race": "Divine",
+		"type": "env"
+	},
+	{
+		"card_name": "Zamasu Infinity",
+		"is_special": true,
+		"ki": "God Ki",
+		"moral": "Evil",
+		"path": "res://cards/env/data/zamasu_infinity.tres",
+		"power": 0,
+		"race": "Divine",
+		"type": "env"
+	},
+	{
+		"card_name": "Amelia Watson",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/faux/data/amelia_watson.tres",
+		"power": 0,
+		"race": "Human",
+		"type": "faux"
+	},
+	{
+		"card_name": "Hutao",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/faux/data/hutao.tres",
+		"power": 0,
+		"race": "Human",
+		"type": "faux"
+	},
+	{
+		"card_name": "Ikuto Kita",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/faux/data/ikuto_kita.tres",
+		"power": 0,
+		"race": "Human",
+		"type": "faux"
+	},
+	{
+		"card_name": "KanaK.O",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/faux/data/kanako.tres",
+		"power": 0,
+		"race": "Human",
+		"type": "faux"
+	},
+	{
+		"card_name": "Keqing",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/faux/data/keqing.tres",
+		"power": 0,
+		"race": "Human",
+		"type": "faux"
+	},
+	{
+		"card_name": "Kobeni Higashiyama",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/faux/data/kobeni_higashiyama.tres",
+		"power": 0,
+		"race": "Human",
+		"type": "faux"
+	},
+	{
+		"card_name": "MacKima",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Evil",
+		"path": "res://cards/faux/data/mackima.tres",
+		"power": 0,
+		"race": "Demon",
+		"type": "faux"
+	},
+	{
+		"card_name": "Marin Kitagawa",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/faux/data/marin_kitagawa.tres",
+		"power": 0,
+		"race": "Human",
+		"type": "faux"
+	},
+	{
+		"card_name": "Nami",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/faux/data/nami.tres",
+		"power": 0,
+		"race": "Human",
+		"type": "faux"
+	},
+	{
+		"card_name": "Nigolet Everplantation",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/faux/data/nigolet_everplantation.tres",
+		"power": 0,
+		"race": "Spirit",
+		"type": "faux"
+	},
+	{
+		"card_name": "Torisaki Kurumi",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/faux/data/torisaki_kurumi.tres",
+		"power": 0,
+		"race": "Human",
+		"type": "faux"
+	},
+	{
+		"card_name": "Yor Forger",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/faux/data/yor_forger.tres",
+		"power": 0,
+		"race": "Human",
+		"type": "faux"
+	}
+]

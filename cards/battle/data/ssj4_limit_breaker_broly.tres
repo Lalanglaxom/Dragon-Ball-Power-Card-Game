@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://d34nbfsalyp30"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://uwst3wixptgk"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_61v88"]
+[ext_resource type="Texture2D" uid="uid://bnijc6nfe81ie" path="res://cards/images/battle_SSJ4_Limit_Breaker_Broly.png" id="1_e0a71"]
 
 [resource]
 script = ExtResource("1_61v88")
@@ -10,4 +11,4 @@ desc = "[SKILL] [FLIP] Tấn công lá mạnh nhất đang mở của đối ph�
 race = "Saiyan"
 ki = "Normal Ki"
 moral = "Evil"
-lore = null
+preview_texture = ExtResource("1_e0a71")

@@ -1,12 +1,14 @@
-[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://badsbsr03ue3x"]
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://bngbih5qtjnuu"]
 
+[ext_resource type="Texture2D" uid="uid://bfhgyv2long17" path="res://cards/images/effect_Goku_rainbow.png" id="1_gneet"]
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_ultyd"]
 
 [resource]
 script = ExtResource("1_ultyd")
-card_name = "Goku rainbow"
+card_name = "Goku Rainbow"
 desc = "[EFFECT] Chọn ngẫu nhiên một màu sắc, sau đó sẽ chiêu mộ được 1 thằng Goku màu đó."
 race = "Saiyan"
 ki = "Normal Ki"
 moral = "Neutral"
-lore = null
+preview_texture = ExtResource("1_gneet")
+is_special = true

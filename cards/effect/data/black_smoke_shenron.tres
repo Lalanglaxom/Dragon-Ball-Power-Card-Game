@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://dflyfof3k13ln"]
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://cv0la32c2x7xv"]
 
+[ext_resource type="Texture2D" uid="uid://dbvepxtl30xnn" path="res://cards/images/effect_Black_Smoke_Shenron.png" id="1_7yxpf"]
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_40x2x"]
 
 [resource]
@@ -9,4 +10,4 @@ desc = "[EFFECT] Rút 2 lá ngẫu nhiên trên tay mỗi người chơi rồi h
 race = "Demon"
 ki = "Normal Ki"
 moral = "Evil"
-lore = null
+preview_texture = ExtResource("1_7yxpf")

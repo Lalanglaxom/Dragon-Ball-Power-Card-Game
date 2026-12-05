@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dwo4m73l3r56m"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://brqo6jibw78y4"]
 
+[ext_resource type="Texture2D" uid="uid://bqohnp2swhsil" path="res://cards/images/battle_Sousou_no_Frieren.png" id="1_5ssjs"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_pjgrc"]
 
 [resource]
@@ -11,4 +12,5 @@ desc = "[FUSION] Nữ chiến binh được tạo ra từ hợp thể giữa Fri
 race = "Elf"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_5ssjs")
+is_special = true

@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://b284lplfk6anc"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://con0qivfvbbq0"]
 
+[ext_resource type="Texture2D" uid="uid://s3ybukwac8a1" path="res://cards/images/battle_Gamma_1.png" id="1_7hwgj"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_dcsmn"]
 
 [resource]
@@ -10,4 +11,4 @@ desc = "[SKILL] Chọn 1 lá kẻ xấu bên sân đối phương. Gamma 1 sẽ 
 race = "Android"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_7hwgj")

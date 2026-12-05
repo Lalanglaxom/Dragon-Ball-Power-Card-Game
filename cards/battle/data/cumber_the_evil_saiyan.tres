@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bkknqddu2n50y"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bnndq8m0hbxv6"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_28lpg"]
+[ext_resource type="Texture2D" uid="uid://bg15w6vx47grm" path="res://cards/images/battle_Cumber_The_Evil_Saiyan.png" id="1_hp6uk"]
 
 [resource]
 script = ExtResource("1_28lpg")
@@ -10,4 +11,4 @@ desc = "[SKILL] Tấn công điều khiển lá úp đối phương. Chết nế
 race = "Saiyan"
 ki = "Dark Ki"
 moral = "Evil"
-lore = null
+preview_texture = ExtResource("1_hp6uk")

@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://yfi443vnxdiv"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://brb4a1wfeoi02"]
 
+[ext_resource type="Texture2D" uid="uid://dvava3b5nsc4n" path="res://cards/images/battle_Cumber_Golden_Great_Ape.png" id="1_j1a4b"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_onmp5"]
 
 [resource]
@@ -10,4 +11,4 @@ desc = "[PASSIVE] Sau mỗi lượt, trở thành sở hữu của phe ngẫu nh
 race = "Saiyan"
 ki = "Dark Ki"
 moral = "Evil"
-lore = null
+preview_texture = ExtResource("1_j1a4b")

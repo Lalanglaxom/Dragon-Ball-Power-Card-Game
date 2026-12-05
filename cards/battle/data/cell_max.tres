@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bpvqm3xmmwh0v"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://b1hpx72lgoi0r"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_o0ttp"]
+[ext_resource type="Texture2D" uid="uid://cn1en2mn7weeo" path="res://cards/images/battle_Cell_Max.png" id="1_qedem"]
 
 [resource]
 script = ExtResource("1_o0ttp")
@@ -11,4 +12,4 @@ desc = "[PASSIVE] Không thể bị điều khiển hay đổi vị trí bởi p
 race = "Android"
 ki = "Normal Ki"
 moral = "Evil"
-lore = null
+preview_texture = ExtResource("1_qedem")

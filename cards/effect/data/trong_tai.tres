@@ -1,6 +1,7 @@
-[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://xom4iapet6ni"]
+[gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://bb4dxyr4xbfa1"]
 
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_jyhy5"]
+[ext_resource type="Texture2D" uid="uid://ddxbjp636y0qm" path="res://cards/images/effect_Trong_Tai.png" id="1_w3mio"]
 
 [resource]
 script = ExtResource("1_jyhy5")
@@ -9,4 +10,4 @@ desc = "[EFFECT] Khi sử dụng, lượt đi của các bên sẽ do người s
 race = "Human"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_w3mio")

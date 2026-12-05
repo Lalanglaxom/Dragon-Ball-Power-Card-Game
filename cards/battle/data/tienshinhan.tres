@@ -1,5 +1,6 @@
-[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://ylguaqgvdd0n"]
+[gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://drijao6mi24aw"]
 
+[ext_resource type="Texture2D" uid="uid://c41blwgx5c3mu" path="res://cards/images/battle_Tienshinhan.png" id="1_2cpcr"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_5hwyk"]
 
 [resource]
@@ -10,4 +11,4 @@ desc = "[SKILL] Có thể sử dụng Kihoho để áp chế một lá úp khôn
 race = "Human"
 ki = "Normal Ki"
 moral = "Good"
-lore = null
+preview_texture = ExtResource("1_2cpcr")
