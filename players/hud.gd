@@ -9,12 +9,15 @@ class_name HUD
 @onready var desc_text: RichTextLabel = $CardPreview/Panel/DescText
 @onready var race_text: RichTextLabel = $CardPreview/Panel2/RaceText
 
+@onready var view_face_down: CheckButton = $ViewFaceDown
+
    
 var player: Player
 
 
 func _ready() -> void:
-	pass
+	desc_text.bbcode_enabled = true
+	race_text.bbcode_enabled = true
 
 
 func toggle_field_card_options(val: bool):
@@ -48,13 +51,15 @@ func format_rich_text(raw_text: String) -> String:
 	for phrase in keys:
 		if result.contains(phrase):
 			var hex: String = HoeUtils.KEYWORD_COLORS[phrase].to_html(false)
-			var colored := "[b][color=#%s]%s[/color][/b]" % [hex, phrase]
+			var colored := "[color=#%s]%s[/color]" % [hex, phrase]
 			result = result.replace(phrase, colored)
 
 	return result
 
 
 func set_preview_info(data: CardData):
-	preview_image.texture = data.preview_texture
-	desc_text.text = data.desc
-	race_text.text = data.race + " - " + data.ki + " - " + data.moral
+	if data:
+		preview_image.texture = data.preview_texture
+		desc_text.text = format_rich_text(data.desc)
+		race_text.text = format_rich_text(data.race + " - " + 
+								data.ki + " - " + data.moral)

@@ -1,8 +1,9 @@
 [gd_scene format=3 uid="uid://bktr32a4r1ojo"]
 
 [ext_resource type="Script" uid="uid://cmfgl1h8jab5s" path="res://cards/script/card_3d.gd" id="1_ixhj2"]
-[ext_resource type="Texture2D" uid="uid://ogmpr7exxyry" path="res://cards/images/effect_Toronbo.png" id="2_7ro08"]
+[ext_resource type="Resource" uid="uid://ongnqixn62pl" path="res://cards/battle/data/perfect_cell_max.tres" id="2_t3ouw"]
 [ext_resource type="Texture2D" uid="uid://bpmpexkxhvyap" path="res://cards/back.png" id="3_ixhj2"]
+[ext_resource type="Texture2D" uid="uid://bujh46l1er4qi" path="res://cards/images/faux_Hutao.png" id="3_t3ouw"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_5tc7q"]
 size = Vector3(1, 0.01, 1.4)
@@ -56,6 +57,8 @@ subpixel_positioning = 0
 
 [node name="Card3D" type="Area3D" unique_id=416573849]
 script = ExtResource("1_ixhj2")
+data = ExtResource("2_t3ouw")
+facing = 1
 
 [node name="CardTexture" type="Node3D" parent="." unique_id=2095801443]
 
@@ -66,7 +69,7 @@ pixel_size = 0.00135
 transparent = false
 shaded = true
 double_sided = false
-texture = ExtResource("2_7ro08")
+texture = ExtResource("3_t3ouw")
 region_rect = Rect2(521, 558, 89, 58)
 
 [node name="Back" type="Sprite3D" parent="CardTexture" unique_id=2036906580]
@@ -87,15 +90,15 @@ libraries/ = SubResource("AnimationLibrary_fsas2")
 [node name="PowerLabel" type="Label3D" parent="." unique_id=1932761383]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, -0.9)
 billboard = 1
-text = "6300"
+text = "69000"
 font = SubResource("SystemFont_ixhj2")
 font_size = 64
 
 [node name="AgeLabel" type="Label3D" parent="." unique_id=13148847]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.59400475, 0.1, -0.8)
 billboard = 1
-modulate = Color(0.49599993, 1, 0.37, 1)
-text = "2"
+modulate = Color(0.49411765, 1, 0.36862746, 1)
+text = "69"
 font = SubResource("SystemFont_fsas2")
 font_size = 64
 

@@ -14,6 +14,8 @@ var card_is_focus: Card3D = null
 
 @onready var hud: HUD = $CanvasLayer
 
+@onready var game: Game = $".."
+
 
 func _ready() -> void:
 	drag_plane = Plane(Vector3.UP, drag_height)
@@ -24,6 +26,7 @@ func _input(event: InputEvent) -> void:
 	if event is InputEventMouseButton:
 		if event.button_index == MOUSE_BUTTON_LEFT and not event.pressed:
 			if is_dragging_card and dragged_card:
+				game.update_cards_field_height(dragged_card)
 				dragged_card.switch_state(Card3D.State.ONFIELD)
 				dragged_card = null
 				is_dragging_card = false
@@ -38,7 +41,10 @@ func _unhandled_input(event: InputEvent) -> void:
 			if not card_is_hover:
 				hud.toggle_field_card_options(false)
 				card_is_focus = null
-		
+				
+			if card_is_hover and is_dragging_card:
+				card_is_hover.switch_side()
+				
 		elif event.button_index == MOUSE_BUTTON_LEFT:
 			hud.toggle_field_card_options(false)
 			card_is_focus = null
@@ -46,16 +52,35 @@ func _unhandled_input(event: InputEvent) -> void:
 			if card_is_hover:
 				dragged_card = card_is_hover
 				is_dragging_card = true
+				
 
 
 func _process(delta: float) -> void:
 	_handle_drag_card(delta)
 	
-	if card_is_hover and not is_dragging_card:
+	if check_preview_able():
 		hud.toggle_preview_card(true)
 	else:
 		hud.toggle_preview_card(false)
 		
+
+
+func check_preview_able() -> bool:
+	if !card_is_hover or is_dragging_card:
+		return false
+		
+		
+	if card_is_hover.facing == card_is_hover.Facing.FACEDOWN \
+	and card_is_hover.side != card_is_hover.Side.ALLY:
+		return false
+	
+	if hud.view_face_down.button_pressed == false\
+		and card_is_hover.facing == card_is_hover.Facing.FACEDOWN:
+		return false
+		
+	return true
+	
+
 
 func _handle_drag_card(delta: float):
 	if not is_dragging_card or not dragged_card:
@@ -99,15 +124,31 @@ func _on_flip_button_pressed() -> void:
 		hud.toggle_field_card_options(false)
 
 
-func _on_switch_button_pressed() -> void:
-	if card_is_focus:
-		card_is_focus.switch_side()
-		hud.toggle_field_card_options(false)
-
-
 func _on_down_form_button_pressed() -> void:
 	pass # Replace with function body.
 
 
 func _on_up_form_button_pressed() -> void:
+	pass # Replace with function body.
+
+
+func _on_ally_button_pressed() -> void:
+	if card_is_focus:
+		card_is_focus.choose_side(card_is_focus.Side.ALLY)
+		hud.toggle_field_card_options(false)
+
+
+func _on_enemy_button_pressed() -> void:
+	if card_is_focus:
+		card_is_focus.choose_side(card_is_focus.Side.ENEMY)
+		hud.toggle_field_card_options(false)
+
+
+func _on_neutral_button_pressed() -> void:
+	if card_is_focus:
+		card_is_focus.choose_side(card_is_focus.Side.NEUTRAL)
+		hud.toggle_field_card_options(false)
+
+
+func _on_view_face_down_pressed() -> void:
 	pass # Replace with function body.
