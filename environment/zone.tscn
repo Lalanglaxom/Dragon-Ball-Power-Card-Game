@@ -14,12 +14,11 @@ shader_parameter/line_color = Color(0.95650005, 1, 0.13, 1)
 shader_parameter/rotation_speed = 0.2000000095
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_bhunq"]
-size = Vector3(1.5212936, 2.1397028, 0.22210693)
+size = Vector3(1.521, 1, 0.222)
 
 [node name="Zone" type="Area3D" unique_id=976662932]
 collision_layer = 2
 collision_mask = 2
-input_ray_pickable = false
 script = ExtResource("1_x2h0v")
 
 [node name="Outline" type="Sprite3D" parent="." unique_id=1459316136]
@@ -33,5 +32,8 @@ texture = ExtResource("1_33pqu")
 region_rect = Rect2(521, 558, 89, 58)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2030513303]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -0.005176544, -0.05160522, -0.0038084984)
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -0.005, -0.1, -0.004)
 shape = SubResource("BoxShape3D_bhunq")
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

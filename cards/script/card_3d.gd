@@ -246,6 +246,8 @@ func apply_zone(zone: Zone) -> void:
 
 func _on_mouse_entered() -> void:
 	player.card_is_hover = self
+	#if state == State.ONPILE:
+		#return
 	player.hud.set_preview_info(data)
 	#print("Hovered node: ", name, " | Data path: ", data.resource_path if data else "NULL")
 

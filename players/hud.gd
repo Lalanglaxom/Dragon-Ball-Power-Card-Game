@@ -11,7 +11,9 @@ class_name HUD
 
 @onready var view_face_down: CheckButton = $ViewFaceDown
 var _current_preview_data: CardData = null
-   
+
+@onready var zone_option: HBoxContainer = $ZoneOption
+
 var player: Player
 
 
@@ -65,3 +67,17 @@ func set_preview_info(data: CardData) -> void:
 	preview_image.texture = data.preview_texture
 	desc_text.text = format_rich_text(str(data.desc))
 	race_text.text = format_rich_text(str(data.race) + " - " + str(data.ki) + " - " + str(data.moral))
+
+
+func toggle_field_zone_options(val: bool):
+	if val:
+		zone_option.show()
+		var camera: Camera3D = get_viewport().get_camera_3d()
+		if not camera:
+			return
+
+		var mouse_pos: Vector2 = get_viewport().get_mouse_position()
+		zone_option.position = mouse_pos
+		zone_option.position.x = zone_option.position.x + 10
+	else:
+		zone_option.hide()

@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://bmishxt54cltt"]
 
 [ext_resource type="Script" uid="uid://cqtfk26ncjwvo" path="res://system/game.gd" id="1_2cquw"]
-[ext_resource type="Texture2D" uid="uid://de6q1s2mwvi6r" path="res://environment/texture/wallpapersden.com_the-boys-dawn-of-the-seven_2560x1440.jpg" id="2_8nrpj"]
 [ext_resource type="Texture2D" uid="uid://b6pfq67jv6c7p" path="res://environment/texture/glowing-sky-sphere-orbits-starry-galaxy-generated-by-ai_188544-15599.png" id="2_gmqp1"]
+[ext_resource type="Texture2D" uid="uid://dvuur6ut2yo3v" path="res://environment/texture/dragon-ball-3840x2160-17419.jpg" id="3_8nrpj"]
 [ext_resource type="PackedScene" uid="uid://dkx6uk6xtw1yr" path="res://players/player.tscn" id="4_16ntc"]
 [ext_resource type="PackedScene" uid="uid://0dxkylsw07co" path="res://environment/zone.tscn" id="5_8nrpj"]
 
@@ -21,11 +21,11 @@ glow_enabled = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8nrpj"]
 albedo_color = Color(0.4, 0.4, 0.4, 1)
-albedo_texture = ExtResource("2_8nrpj")
+albedo_texture = ExtResource("3_8nrpj")
 
 [sub_resource type="QuadMesh" id="QuadMesh_16ntc"]
 material = SubResource("StandardMaterial3D_8nrpj")
-size = Vector2(19, 10)
+size = Vector2(18.4, 9.85)
 
 [node name="Game" type="Node3D" unique_id=1113646993]
 script = ExtResource("1_2cquw")
@@ -34,7 +34,7 @@ script = ExtResource("1_2cquw")
 environment = SubResource("Environment_cke4s")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1433358301]
-transform = Transform3D(-0.8660254, -0.09282884, 0.49130732, 2.9802322e-08, 0.9826145, 0.18565762, -0.50000006, 0.16078427, -0.8509691, 2.585612, 5.9770637, -4.4784102)
+transform = Transform3D(-0.8660253, -0.22524531, 0.44639066, 2.9802322e-08, 0.89278126, 0.45049053, -0.50000006, 0.3901363, -0.7731712, 2.585612, 5.9770637, -4.4784102)
 shadow_enabled = true
 directional_shadow_max_distance = 1.0
 
@@ -46,7 +46,7 @@ texture = ExtResource("2_gmqp1")
 metadata/_edit_lock_ = true
 
 [node name="Background" type="MeshInstance3D" parent="." unique_id=1525753100]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 2.6167513e-11, 0.00059866905)
 mesh = SubResource("QuadMesh_16ntc")
 
 [node name="CardsHolder" type="Node3D" parent="." unique_id=1515866122]
@@ -63,8 +63,20 @@ zone_type = 0
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.294836, 0, -2.3288574)
 zone_type = 0
 
+[node name="WinZoneP1" parent="CardsHolder" unique_id=2025712890 instance=ExtResource("5_8nrpj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.951774, 0, 2.4610195)
+zone_type = 0
+
+[node name="WinZoneP2" parent="CardsHolder" unique_id=1402390166 instance=ExtResource("5_8nrpj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.9278197, 0, -2.3288574)
+zone_type = 0
+
+[node name="ShuffleZone" parent="CardsHolder" unique_id=834794994 instance=ExtResource("5_8nrpj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.2691636, 0, -0.05323267)
+zone_type = 0
+
 [node name="FieldZone" parent="CardsHolder" unique_id=983172052 instance=ExtResource("5_8nrpj")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.39, 0, -6.9)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.382322, 9.536743e-07, -7.499909)
 zone_type = 2
 
 [node name="Player" parent="." unique_id=623451927 instance=ExtResource("4_16ntc")]

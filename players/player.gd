@@ -12,6 +12,9 @@ var drag_plane: Plane = Plane(Vector3.UP, 0.5)
 var card_is_hover: Card3D = null
 var card_is_focus: Card3D = null
 
+var zone_is_hover: Zone = null
+var zone_is_focus: Zone = null
+
 @onready var hud: HUD = $CanvasLayer
 
 @onready var game: Game = $".."
@@ -39,6 +42,7 @@ func _input(event: InputEvent) -> void:
 				dragged_card = null
 				is_dragging_card = false
 
+
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton and event.pressed:
 		if event.button_index == MOUSE_BUTTON_RIGHT:
@@ -52,10 +56,20 @@ func _unhandled_input(event: InputEvent) -> void:
 				
 			if card_is_hover and is_dragging_card:
 				card_is_hover.switch_side()
+			
+			if zone_is_hover and not is_dragging_card:
+				hud.toggle_field_zone_options(true)
+				zone_is_focus = zone_is_hover
+			
+			if not zone_is_hover:
+				hud.toggle_field_zone_options(false)
+				zone_is_focus = null
 				
 		elif event.button_index == MOUSE_BUTTON_LEFT:
 			hud.toggle_field_card_options(false)
+			hud.toggle_field_zone_options(false)
 			card_is_focus = null
+			zone_is_focus = null
 			
 			if card_is_hover:
 				claim_card(card_is_hover)
@@ -107,9 +121,12 @@ func check_preview_able() -> bool:
 	if !card_is_hover or is_dragging_card:
 		return false
 		
-		
+	
+	if card_is_hover.state == Card3D.State.ONPILE:
+		return false
+	
 	if card_is_hover.facing == card_is_hover.Facing.FACEDOWN \
-	and card_is_hover.side != card_is_hover.Side.P1:
+	and card_is_hover.side != side:
 		return false
 	
 	if hud.view_face_down.button_pressed == false\
@@ -160,18 +177,6 @@ func _on_up_form_button_pressed() -> void:
 	pass # Replace with function body.
 
 
-#func _on_ally_button_pressed() -> void:
-	#if card_is_focus:
-		#card_is_focus.choose_side(card_is_focus.Side.ALLY)
-		#hud.toggle_field_card_options(false)
-#
-#
-#func _on_enemy_button_pressed() -> void:
-	#if card_is_focus:
-		#card_is_focus.choose_side(card_is_focus.Side.ENEMY)
-		#hud.toggle_field_card_options(false)
-
-
 func _on_neutral_button_pressed() -> void:
 	if card_is_focus:
 		card_is_focus.choose_side(card_is_focus.Side.NEUTRAL)
@@ -180,3 +185,13 @@ func _on_neutral_button_pressed() -> void:
 
 func _on_view_face_down_pressed() -> void:
 	pass # Replace with function body.
+
+
+func _on_flip_zone_button_pressed() -> void:
+	zone_is_focus.flip()
+	hud.toggle_field_zone_options(false)
+
+
+func _on_shuffle_zone_button_pressed() -> void:
+	zone_is_focus.shuffle()
+	hud.toggle_field_zone_options(false)

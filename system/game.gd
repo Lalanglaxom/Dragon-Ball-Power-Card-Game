@@ -8,6 +8,9 @@ class_name Game
 @onready var grave_zone: Zone = $CardsHolder/GraveZone
 @onready var grave_zone_p2: Zone = $CardsHolder/GraveZoneP2
 @onready var field_zone: Zone = $CardsHolder/FieldZone
+@onready var win_zone_p_1: Zone = $CardsHolder/WinZoneP1
+@onready var win_zone_p_2: Zone = $CardsHolder/WinZoneP2
+@onready var shuffle_zone: Zone = $CardsHolder/ShuffleZone
 
 const CARDS_DATABASE := "res://cards/cards_database.json"
 const PILE_CARD_STEP := 0.005 # Thin vertical offset per stacked card in the deck
@@ -47,7 +50,7 @@ func generate_drawpile() -> void:
 
 	# 2. Collect just the file paths into an Array[String] (strings can be sent over RPC!)
 	var shuffled_paths: Array[String] = []
-	for i in valid_entries.size() - 120:
+	for i in valid_entries.size():
 		shuffled_paths.append(str(valid_entries[i]["path"]))
 
 	# 3. Tell BOTH Host and Client ("call_local") to build the exact same deck from those paths
@@ -96,6 +99,15 @@ func update_cards_height(card_on_top: Card3D = null) -> void:
 			step += 1
 
 	step = 0
+	for child in draw_pile_zone.get_children():
+		if child is Card3D:
+			if child.state != child.State.ONPILE:
+				continue
+			child.y_pos_on_field = 0.01 + (step * 0.005)
+			child.position = Vector3(0.0, child.y_pos_on_field, 0.0)
+			step += 1
+			
+	step = 0
 	for child in grave_zone.get_children():
 		if child is Card3D:
 			if child.state != child.State.INGRAVE:
@@ -112,11 +124,30 @@ func update_cards_height(card_on_top: Card3D = null) -> void:
 			child.y_pos_on_field = 0.01 + (step * 0.005)
 			child.position = Vector3(0.0, child.y_pos_on_field, 0.0)
 			step += 1
-
+			
 	step = 0
-	for child in draw_pile_zone.get_children():
+	for child in win_zone_p_1.get_children():
 		if child is Card3D:
-			if child.state != child.State.ONPILE:
+			if child.state != child.State.INGRAVE:
+				continue
+			child.y_pos_on_field = 0.01 + (step * 0.005)
+			child.position = Vector3(0.0, child.y_pos_on_field, 0.0)
+			step += 1
+	
+	step = 0
+	for child in win_zone_p_2.get_children():
+		if child is Card3D:
+			if child.state != child.State.INGRAVE:
+				continue
+			child.y_pos_on_field = 0.01 + (step * 0.005)
+			child.position = Vector3(0.0, child.y_pos_on_field, 0.0)
+			step += 1
+
+			
+	step = 0
+	for child in shuffle_zone.get_children():
+		if child is Card3D:
+			if child.state != child.State.INGRAVE:
 				continue
 			child.y_pos_on_field = 0.01 + (step * 0.005)
 			child.position = Vector3(0.0, child.y_pos_on_field, 0.0)
@@ -155,3 +186,47 @@ func apply_card_zone(sender_id: int, card_name: String, zone_path: NodePath) -> 
 		return
 
 	card.apply_zone(target_zone)
+
+
+# --- ZONE SHUFFLE SYNC ---
+func broadcast_zone_shuffle(zone_path: NodePath, ordered_names: Array[String]) -> void:
+	request_zone_shuffle.rpc_id(1, zone_path, ordered_names)
+
+
+@rpc("any_peer", "call_local", "reliable")
+func request_zone_shuffle(zone_path: NodePath, ordered_names: Array[String]) -> void:
+	if not multiplayer.is_server():
+		return
+	var sender_id := multiplayer.get_remote_sender_id()
+	apply_zone_shuffle.rpc(sender_id, zone_path, ordered_names)
+
+
+@rpc("authority", "call_local", "reliable")
+func apply_zone_shuffle(sender_id: int, zone_path: NodePath, ordered_names: Array[String]) -> void:
+	if multiplayer.get_unique_id() == sender_id:
+		return
+	var zone := get_tree().root.get_node_or_null(zone_path) as Zone
+	if zone:
+		zone.apply_card_order(ordered_names)
+
+
+# --- ZONE FLIP SYNC ---
+func broadcast_zone_flip(zone_path: NodePath, target_facing: int) -> void:
+	request_zone_flip.rpc_id(1, zone_path, target_facing)
+
+
+@rpc("any_peer", "call_local", "reliable")
+func request_zone_flip(zone_path: NodePath, target_facing: int) -> void:
+	if not multiplayer.is_server():
+		return
+	var sender_id := multiplayer.get_remote_sender_id()
+	apply_zone_flip.rpc(sender_id, zone_path, target_facing)
+
+
+@rpc("authority", "call_local", "reliable")
+func apply_zone_flip(sender_id: int, zone_path: NodePath, target_facing: int) -> void:
+	if multiplayer.get_unique_id() == sender_id:
+		return
+	var zone := get_tree().root.get_node_or_null(zone_path) as Zone
+	if zone:
+		zone.apply_zone_flip(target_facing)
