@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://7b5geducc3lu"]
+
+[ext_resource type="Texture2D" uid="uid://1f8cwxnxsbh0" path="res://cards/images/faux_Tang_Tran_Khanh_Dung.png" id="1_t3js3"]
+[ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="2_gomxo"]
+
+[resource]
+script = ExtResource("2_gomxo")
+card_name = "Tăng Trần Khánh Dung"
+desc = "Kayung là thành viên của nhóm nhạc nữ idol Việt Nam HEPIHEPI. Em sinh ngày 01/04/2005, có hình tượng đại diện là chuột hamster và hoạt động với vai trò ca sĩ kiêm cosplayer. Cao 152 cm và thường được fan gọi vui bằng biệt danh \"Cá\"."
+race = "Human"
+ki = "Normal Ki"
+moral = "Good"
+preview_texture = ExtResource("1_t3js3")

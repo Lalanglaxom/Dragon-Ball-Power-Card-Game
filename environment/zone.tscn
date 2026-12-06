@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://0dxkylsw07co"]
+
+[ext_resource type="Shader" uid="uid://i3ulv38wgaoy" path="res://environment/zone.gdshader" id="1_6brgy"]
+[ext_resource type="Texture2D" uid="uid://cf1bmxrono5cj" path="res://cards/images/battle_Archon.png" id="1_33pqu"]
+[ext_resource type="Script" uid="uid://dicpba5lnisq0" path="res://environment/zone.gd" id="1_x2h0v"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_toeq5"]
+render_priority = 0
+shader = ExtResource("1_6brgy")
+shader_parameter/border_thickness = 0.02000000025148
+shader_parameter/dot_spacing = 30.0000011875
+shader_parameter/opacity = 1.0
+shader_parameter/line_color = Color(0.95650005, 1, 0.13, 1)
+shader_parameter/rotation_speed = 0.2000000095
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bhunq"]
+size = Vector3(1.5212936, 2.1397028, 0.22210693)
+
+[node name="Zone" type="Area3D" unique_id=976662932]
+collision_layer = 2
+collision_mask = 2
+input_ray_pickable = false
+script = ExtResource("1_x2h0v")
+
+[node name="Outline" type="Sprite3D" parent="." unique_id=1459316136]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+visible = false
+material_override = SubResource("ShaderMaterial_toeq5")
+pixel_size = 0.0018
+transparent = false
+double_sided = false
+texture = ExtResource("1_33pqu")
+region_rect = Rect2(521, 558, 89, 58)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2030513303]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -0.005176544, -0.05160522, -0.0038084984)
+shape = SubResource("BoxShape3D_bhunq")

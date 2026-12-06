@@ -10,7 +10,7 @@ class_name HUD
 @onready var race_text: RichTextLabel = $CardPreview/Panel2/RaceText
 
 @onready var view_face_down: CheckButton = $ViewFaceDown
-
+var _current_preview_data: CardData = null
    
 var player: Player
 
@@ -57,9 +57,11 @@ func format_rich_text(raw_text: String) -> String:
 	return result
 
 
-func set_preview_info(data: CardData):
-	if data:
-		preview_image.texture = data.preview_texture
-		desc_text.text = format_rich_text(data.desc)
-		race_text.text = format_rich_text(data.race + " - " + 
-								data.ki + " - " + data.moral)
+func set_preview_info(data: CardData) -> void:
+	if data == null or data == _current_preview_data:
+		return
+
+	_current_preview_data = data
+	preview_image.texture = data.preview_texture
+	desc_text.text = format_rich_text(str(data.desc))
+	race_text.text = format_rich_text(str(data.race) + " - " + str(data.ki) + " - " + str(data.moral))

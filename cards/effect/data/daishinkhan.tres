@@ -6,7 +6,7 @@
 [resource]
 script = ExtResource("1_fahyp")
 card_name = "Daishinkhan"
-desc = "[EFFECT] Dịch chuyển tối đa 2 lá trên sân về tay người chơi và thay thế bằng 2 lá khác."
+desc = "[EFFECT] Dịch chuyển tối đa 2 lá đồng minh trên sân về tay người chơi và thay thế bằng 2 lá khác."
 race = "Divine"
 ki = "God Ki"
 moral = "Neutral"

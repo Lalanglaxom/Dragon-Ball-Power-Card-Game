@@ -10,7 +10,7 @@ card_name = "Brober"
 desc = "[FUSION] Hợp thể giữa Broly Full Power và Cumber Full Power.
 [PASSIVE] Cứ mỗi 1 chiến binh của 1 đối phương xuất hiện trên sân, thì điểm sức mạnh của lá bài này được tăng 500. "
 race = "Divine"
-ki = "God Ki"
+ki = "Normal Ki"
 moral = "Evil"
 preview_texture = ExtResource("1_oum0q")
 is_special = true

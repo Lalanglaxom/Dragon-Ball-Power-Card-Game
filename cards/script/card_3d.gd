@@ -2,6 +2,9 @@
 extends Area3D
 class_name Card3D
 
+
+signal on_state_changed(card: Card3D, new_state: State)
+
 var player: Player
 
 @export var data: CardData:
@@ -16,6 +19,7 @@ var player: Player
 
 
 @onready var anim_player: AnimationPlayer = $AnimationPlayer
+var flip_tween: Tween
 
 enum Facing {FACEUP, FACEDOWN}
 @export var facing: Facing = Facing.FACEUP
@@ -23,15 +27,17 @@ enum Facing {FACEUP, FACEDOWN}
 enum State {ONFIELD, INGRAVE, ONHAND, DRAG, ONPILE}
 @export var state: State = State.ONFIELD
 
-enum Side {ALLY, ENEMY, NEUTRAL}
-@export var side = Side.ALLY
-
-var is_dragged: bool = false
+enum Side {P1, P2, NEUTRAL}
+@export var side = Side.P1
 
 @onready var power_label: Label3D = $PowerLabel
 @onready var age_label: Label3D = $AgeLabel
 
+@onready var zone_ray_cast: RayCast3D = $ZoneRayCast
+var zone_belong: Zone = null
+var zone_target: Zone = null
 var y_pos_on_field: float = 0.0
+
 
 func _ready() -> void:
 	player = get_tree().get_nodes_in_group("Player")[0]
@@ -50,23 +56,40 @@ func _process(delta: float) -> void:
 		texture_holder.rotation_degrees.z = lerp(
 			texture_holder.rotation_degrees.z, 180.0, 8 * delta)
 	
-	if side == Side.ALLY:
-		texture_holder.rotation_degrees.y = lerp(
-			texture_holder.rotation_degrees.y, 0.0, 20 * delta)
-		power_label.position.z = -0.9
-		age_label.position.z = -0.8
-	elif side == Side.ENEMY:
-		texture_holder.rotation_degrees.y = lerp(
-			texture_holder.rotation_degrees.y, 180.0, 20 * delta)
-		power_label.position.z = 0.9
-		age_label.position.z = 0.8
 		
-	if state == State.ONPILE:
-		return
+	if state != State.ONPILE:
+		if side == Side.P1:
+			texture_holder.rotation_degrees.y = lerp(
+				texture_holder.rotation_degrees.y, 0.0, 20 * delta)
+			power_label.position.z = -0.9
+			age_label.position.z = -0.8
+		elif side != Side.P1:
+			texture_holder.rotation_degrees.y = lerp(
+				texture_holder.rotation_degrees.y, 180.0, 20 * delta)
+			power_label.position.z = 0.9
+			age_label.position.z = 0.8
 	
 	if state == State.ONFIELD:
 		position.y = lerp(position.y, y_pos_on_field, min(20.0 * delta, 1.0))
 
+
+func _physics_process(delta: float) -> void:
+	zone_ray_cast.force_raycast_update()
+	if state == State.DRAG:
+		if zone_ray_cast.is_colliding():
+			var hit := zone_ray_cast.get_collider() as Zone
+			zone_target = hit
+			if zone_target:
+				zone_target.on_ray_enter()
+		else:
+			if zone_target:
+				zone_target.on_ray_exit()
+				zone_target = null
+				
+	else:
+		if zone_target:
+			zone_target.on_ray_exit()
+			zone_target = null
 
 func init(new_data: CardData) -> void:
 	if data == null:
@@ -108,6 +131,11 @@ func _set_age_label(val: int) -> void:
 
 
 func toggle_label(val: bool):
+	if state == State.INGRAVE:
+		power_label.hide()
+		age_label.hide()
+		return
+	
 	if data is FauxData or data is EffectData:
 		power_label.hide()
 		age_label.hide()
@@ -129,20 +157,35 @@ func add_age(val: int):
 	data.age += val
 
 
-func flip():
+func flip() -> void:
 	if facing == Facing.FACEUP:
 		facing = Facing.FACEDOWN
 		toggle_label(false)
-		anim_player.play("jump")
-
 	elif facing == Facing.FACEDOWN:
 		facing = Facing.FACEUP
 		toggle_label(true)
-		anim_player.play("jump")
+
+	play_jump_tween()
+
+func play_jump_tween() -> void:
+	if flip_tween and flip_tween.is_valid():
+		flip_tween.kill()
+
+	var start_y := y_pos_on_field if state == State.ONFIELD else position.y
+	var jump_height := 1.0 # Adjust height in 3D units
+
+	flip_tween = create_tween()
+	# Move up (decelerate at the peak)
+	flip_tween.tween_property(self, "position:y", start_y + jump_height, 0.15)\
+		.set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_OUT)
+	# Move back down (accelerate onto the table)
+	flip_tween.tween_property(self, "position:y", start_y, 0.3)\
+		.set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_IN)
 
 
 func switch_state(new_state: State):
 	state = new_state
+	on_state_changed.emit(self, state)
 	update_follow_state()
 
 
@@ -152,24 +195,59 @@ func choose_side(new_side: Card3D.Side):
 
 
 func switch_side():
-	if side == Side.ALLY:
-		side = Side.ENEMY
-	elif side == Side.ENEMY:
-		side = Side.ALLY
+	if side == Side.P1:
+		side = Side.P2
+	elif side == Side.P2:
+		side = Side.P1
 
 func update_follow_state():
-	if state == State.DRAG:
-		is_dragged = true
-
-func update_follow_side():
-	if side == Side.ALLY:
+	if state == State.ONFIELD:
 		pass
 
 
+func update_follow_side():
+	if side == Side.P1:
+		pass
+
+
+func set_to_zone(zone: Zone) -> void:
+	if not is_multiplayer_authority():
+		return
+	if zone == null:
+		return
+
+	# 1. Reparent locally right now
+	apply_zone(zone)
+
+	# 2. Send the reparent through Playground (which never changes node path!)
+	var game := get_tree().current_scene
+	if game and game.has_method("broadcast_card_zone"):
+		game.broadcast_card_zone(name, zone.get_path())
+
+
+func apply_zone(zone: Zone) -> void:
+	zone_belong = zone
+
+	if get_parent() != zone:
+		reparent(zone)
+
+	match zone_belong.zone_type:
+		Zone.ZoneType.GRAVE:
+			switch_state(State.INGRAVE)
+		Zone.ZoneType.PILE:
+			switch_state(State.ONPILE)
+		Zone.ZoneType.FIELD:
+			switch_state(State.ONFIELD)
+
+	var game := get_tree().current_scene
+	if game and game.has_method("update_cards_height"):
+		game.update_cards_height(self)
+	
 
 func _on_mouse_entered() -> void:
 	player.card_is_hover = self
 	player.hud.set_preview_info(data)
+	#print("Hovered node: ", name, " | Data path: ", data.resource_path if data else "NULL")
 
 func _on_mouse_exited() -> void:
 	player.card_is_hover = null

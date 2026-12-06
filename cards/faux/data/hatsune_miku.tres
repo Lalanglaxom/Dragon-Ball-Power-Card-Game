@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://dot1amlfw54bt"]
+
+[ext_resource type="Texture2D" uid="uid://bs2wv0gx5y7w5" path="res://cards/images/faux_Hatsune_Miku.png" id="1_euue7"]
+[ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="2_qiseo"]
+
+[resource]
+script = ExtResource("2_qiseo")
+card_name = "Hatsune Miku"
+desc = "Ca sĩ ảo nổi tiếng toàn cầu do Crypton Future Media phát triển từ công nghệ Vocaloid. Với mái tóc xanh buộc hai bên đặc trưng và giọng hát từ Saki Fujita, cô biểu tượng hóa âm nhạc sáng tạo tương lai."
+race = "Virtual"
+ki = "Normal Ki"
+moral = "Good"
+preview_texture = ExtResource("1_euue7")

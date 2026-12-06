@@ -8,7 +8,7 @@ script = ExtResource("1_f1q11")
 power = 8500
 card_name = "Gogeta SSGSS"
 desc = "[SKILL] Trong lượt đầu, Buff sức mạnh Gogeta lên 25%. Lượt sau Debuff sức mạnh 25%.
-[[SKILL] [TARGET] Tấn công một lá úp đối phương, nếu đó lá đó là kẻ xấu thì sẽ chết. Khi thất bại, Gogeta giảm 1000 sức mạnh.
+[[SKILL] [TARGET] Tấn công một lá úp đối phương, nếu đó lá đó là kẻ xấu thì sẽ chết. Sau đó, Gogeta giảm 1000 sức mạnh.
 "
 race = "Saiyan"
 ki = "God Ki"

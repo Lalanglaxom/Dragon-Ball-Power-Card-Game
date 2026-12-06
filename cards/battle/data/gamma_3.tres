@@ -7,7 +7,7 @@
 script = ExtResource("1_q5ivb")
 power = 6500
 card_name = "Gamma 3"
-desc = "Hợp nhất bình thường giữa Gamma 1 & 2. 
+desc = "[FUSION] Hợp nhất bình thường giữa Gamma 1 & 2. 
 [SKILL] Có khả năng tự hủy, khiến toàn bộ đấu thủ từ 6000 điểm trở xuống của team địch phải chết."
 race = "Android"
 ki = "Normal Ki"

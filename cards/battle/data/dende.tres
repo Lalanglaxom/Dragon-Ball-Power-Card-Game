@@ -7,8 +7,8 @@
 script = ExtResource("1_uk5oq")
 power = 50
 card_name = "Dende"
-desc = "[PASSIVE] Sử dụng như lá bài chiến đấu thứ 4, nhưng tách biệt hoàn toàn khỏi sân đấu & chỉ chết khi đồng đội không thể bảo vệ được.  
-[SKILL] Khi kết thúc lượt, sẽ hồi phục sức mạnh của các đấu sĩ về trạng thái tốt nhất. Nếu dende chết, thì rồng trái đất phe Dende vô dụng."
+desc = "[PASSIVE] Sử dụng như lá bài chiến đấu thứ 4, nhưng tách biệt hoàn toàn khỏi sân đấu & chỉ chết khi đồng đội không thể bảo vệ được. Nếu dende chết, thì rồng trái đất phe Dende vô dụng. 
+[SKILL] Khi kết thúc lượt, sẽ hồi phục sức mạnh của các đấu sĩ về trạng thái tốt nhất."
 race = "Alien"
 ki = "Normal Ki"
 moral = "Good"

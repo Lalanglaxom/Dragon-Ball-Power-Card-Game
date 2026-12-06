@@ -7,7 +7,7 @@
 script = ExtResource("1_vntew")
 power = 8500
 card_name = "Gogeta SSJ4 Limit Breaker"
-desc = "[SKILL] [TARGET] Mục tiêu một lá úp trên sân. Nếu lá đó là kẻ xấu và yếu hơn Gogeta, lá đó trở về trên tay. Sau Gogeta giảm 1000 sức mạnh"
+desc = "[SKILL] [TARGET] Mục tiêu một lá úp trên sân. Nếu lá đó là kẻ xấu và yếu hơn Gogeta, lá đó trở về trên tay. Sau đó Gogeta giảm 1000 sức mạnh"
 race = "Saiyan"
 ki = "Normal Ki"
 moral = "Good"

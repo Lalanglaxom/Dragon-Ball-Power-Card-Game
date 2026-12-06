@@ -10,7 +10,7 @@ card_name = "Gokhan"
 desc = "[FUSION] Hợp thể giữa Goku MUI và Gohan Beast.
 [PASSIVE] Mỗi khi có 1 sự kiện ức chế diễn ra , ngoài cộng 500 điểm thì Gokhan còn nhận được 1 lần né tránh như Mui Goku. "
 race = "Divine"
-ki = "Normal Ki"
+ki = "God Ki"
 moral = "Good"
 preview_texture = ExtResource("1_rwwna")
 is_special = true

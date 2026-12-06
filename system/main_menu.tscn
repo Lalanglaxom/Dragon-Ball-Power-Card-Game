@@ -1,0 +1,156 @@
+[gd_scene format=3 uid="uid://2qr2cpxlrumy"]
+
+[ext_resource type="Script" uid="uid://db57la3fo2fwt" path="res://system/multiplayer_menu.gd" id="1_38y82"]
+[ext_resource type="Texture2D" uid="uid://ny08g27rcwch" path="res://hud/texture/bg1.png" id="2_dg4vn"]
+[ext_resource type="AudioStream" uid="uid://snvx013l2f4f" path="res://sound/music/Dragon Soul.mp3" id="3_5dqdh"]
+
+[sub_resource type="SystemFont" id="SystemFont_bqqt6"]
+font_names = PackedStringArray("Cascadia Code")
+
+[node name="Main Menu" type="Control" unique_id=109136809]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_38y82")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1132830208]
+custom_minimum_size = Vector2(1152, 648)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = -324.0
+offset_right = 576.0
+offset_bottom = 324.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_dg4vn")
+expand_mode = 1
+
+[node name="Start" type="Button" parent="." unique_id=1338143623]
+visible = false
+layout_mode = 0
+offset_left = 36.0
+offset_top = 361.0
+offset_right = 252.0
+offset_bottom = 481.0
+text = "Start Game
+"
+
+[node name="ServerNameEdit" type="LineEdit" parent="." unique_id=1833515294]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 0
+offset_left = 40.0
+offset_top = 80.0
+offset_right = 320.63
+offset_bottom = 111.0
+theme_override_font_sizes/font_size = 16
+text = "Minecraft"
+max_length = 20
+
+[node name="Label" type="Label" parent="ServerNameEdit" unique_id=685807625]
+layout_mode = 1
+offset_top = -32.0
+offset_right = 103.0
+offset_bottom = 17.0
+theme_override_font_sizes/font_size = 22
+text = "Server Name
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Host" type="Button" parent="." unique_id=468565620]
+layout_mode = 0
+offset_left = 41.0
+offset_top = 127.0
+offset_right = 394.0
+offset_bottom = 177.0
+theme_override_font_sizes/font_size = 30
+text = "Host
+"
+
+[node name="IPBox" type="LineEdit" parent="." unique_id=1700958041]
+layout_mode = 0
+offset_left = 41.0
+offset_top = 235.0
+offset_right = 321.63
+offset_bottom = 266.0
+
+[node name="Label" type="Label" parent="IPBox" unique_id=818639034]
+layout_mode = 0
+offset_top = -34.0
+offset_right = 72.0
+offset_bottom = -11.0
+theme_override_font_sizes/font_size = 21
+text = "IP Adress"
+
+[node name="Join" type="Button" parent="." unique_id=1262155439]
+layout_mode = 0
+offset_left = 41.0
+offset_top = 277.0
+offset_right = 394.0
+offset_bottom = 327.0
+theme_override_font_sizes/font_size = 30
+text = "Join
+"
+
+[node name="Label" type="Label" parent="." unique_id=2001495834]
+layout_mode = 0
+offset_left = 278.0
+offset_top = 360.0
+offset_right = 389.0
+offset_bottom = 425.0
+theme_override_font_sizes/font_size = 22
+text = "Server List
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ServerList" type="ItemList" parent="." unique_id=1413029402]
+custom_minimum_size = Vector2(350, 100)
+layout_mode = 0
+offset_left = 44.0
+offset_top = 393.0
+offset_right = 394.0
+offset_bottom = 593.0
+theme_override_constants/v_separation = 16
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = SubResource("SystemFont_bqqt6")
+item_count = 3
+fixed_column_width = 350
+item_0/text = "Ronaldo"
+item_1/text = "Messi"
+item_2/text = "Robben"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=307433319]
+stream = ExtResource("3_5dqdh")
+
+[node name="QuitButton" type="Button" parent="." unique_id=1659673538]
+layout_mode = 0
+offset_left = 990.0
+offset_top = 573.0
+offset_right = 1122.0
+offset_bottom = 620.0
+theme_override_font_sizes/font_size = 19
+text = "Quit Game"
+
+[node name="ScreenButton" type="Button" parent="." unique_id=727183960]
+layout_mode = 0
+offset_left = 963.0
+offset_top = 22.0
+offset_right = 1126.0
+offset_bottom = 70.0
+text = "Toggle Full Screen"
+
+[connection signal="pressed" from="Start" to="." method="_on_start_button_pressed"]
+[connection signal="text_changed" from="ServerNameEdit" to="." method="_on_hand_amount_text_changed"]
+[connection signal="pressed" from="Host" to="." method="_on_host_button_pressed"]
+[connection signal="pressed" from="Join" to="." method="_on_join_button_pressed"]
+[connection signal="pressed" from="QuitButton" to="." method="_on_quit_button_pressed"]
+[connection signal="pressed" from="ScreenButton" to="." method="_on_screen_button_pressed"]

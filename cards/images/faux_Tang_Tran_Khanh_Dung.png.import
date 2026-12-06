@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cqvw7sl3bg6st"
-path="res://.godot/imported/battle_Broly_Legendary_Super_Saiyan.png-3fb88fd8b0c1e810b4585c2ad2a00814.ctex"
+uid="uid://1f8cwxnxsbh0"
+path="res://.godot/imported/faux_Tang_Tran_Khanh_Dung.png-3dcf5a8e6ad8541df9da9de0e7bf2b77.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://cards/images/battle_Broly_Legendary_Super_Saiyan.png"
-dest_files=["res://.godot/imported/battle_Broly_Legendary_Super_Saiyan.png-3fb88fd8b0c1e810b4585c2ad2a00814.ctex"]
+source_file="res://cards/images/faux_Tang_Tran_Khanh_Dung.png"
+dest_files=["res://.godot/imported/faux_Tang_Tran_Khanh_Dung.png-3dcf5a8e6ad8541df9da9de0e7bf2b77.ctex"]
 
 [params]
 

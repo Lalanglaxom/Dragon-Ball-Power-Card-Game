@@ -720,11 +720,11 @@
 		"type": "battler"
 	},
 	{
-		"card_name": "Goku Legendary SSJ",
+		"card_name": "Goku Legendary Super Saiyan",
 		"is_special": false,
 		"ki": "Normal Ki",
 		"moral": "Good",
-		"path": "res://cards/battle/data/goku_legendary_ssj.tres",
+		"path": "res://cards/battle/data/goku_legendary_super_saiyan.tres",
 		"power": 6000,
 		"race": "Saiyan",
 		"type": "battler"
@@ -740,11 +740,11 @@
 		"type": "battler"
 	},
 	{
-		"card_name": "Broly Legendary Super Saiyan",
+		"card_name": "Broly Full Power Super Saiyan",
 		"is_special": false,
 		"ki": "Normal Ki",
 		"moral": "Good",
-		"path": "res://cards/battle/data/broly_legendary_super_saiyan.tres",
+		"path": "res://cards/battle/data/broly_full_power_super_saiyan.tres",
 		"power": 6200,
 		"race": "Saiyan",
 		"type": "battler"
@@ -1052,7 +1052,7 @@
 	{
 		"card_name": "Brober",
 		"is_special": true,
-		"ki": "God Ki",
+		"ki": "Normal Ki",
 		"moral": "Evil",
 		"path": "res://cards/battle/data/brober.tres",
 		"power": 21000,
@@ -1062,7 +1062,7 @@
 	{
 		"card_name": "Gokhan",
 		"is_special": true,
-		"ki": "Normal Ki",
+		"ki": "God Ki",
 		"moral": "Good",
 		"path": "res://cards/battle/data/gokhan.tres",
 		"power": 23000,
@@ -1490,13 +1490,13 @@
 		"type": "env"
 	},
 	{
-		"card_name": "Amelia Watson",
+		"card_name": "Hatsune Miku",
 		"is_special": false,
 		"ki": "Normal Ki",
 		"moral": "Good",
-		"path": "res://cards/faux/data/amelia_watson.tres",
+		"path": "res://cards/faux/data/hatsune_miku.tres",
 		"power": 0,
-		"race": "Human",
+		"race": "Virtual",
 		"type": "faux"
 	},
 	{
@@ -1590,11 +1590,31 @@
 		"type": "faux"
 	},
 	{
+		"card_name": "Ronaldo Béo",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Evil",
+		"path": "res://cards/faux/data/ronaldo_beo.tres",
+		"power": 0,
+		"race": "Human",
+		"type": "faux"
+	},
+	{
 		"card_name": "Torisaki Kurumi",
 		"is_special": false,
 		"ki": "Normal Ki",
 		"moral": "Good",
 		"path": "res://cards/faux/data/torisaki_kurumi.tres",
+		"power": 0,
+		"race": "Human",
+		"type": "faux"
+	},
+	{
+		"card_name": "Tăng Trần Khánh Dung",
+		"is_special": false,
+		"ki": "Normal Ki",
+		"moral": "Good",
+		"path": "res://cards/faux/data/tang_tran_khanh_dung.tres",
 		"power": 0,
 		"race": "Human",
 		"type": "faux"

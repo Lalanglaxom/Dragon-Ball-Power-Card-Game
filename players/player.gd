@@ -15,19 +15,27 @@ var card_is_focus: Card3D = null
 @onready var hud: HUD = $CanvasLayer
 
 @onready var game: Game = $".."
+@onready var message: Label = $Message
 
+@export var side = Card3D.Side.P1
 
 func _ready() -> void:
 	drag_plane = Plane(Vector3.UP, drag_height)
 	hud.player = self
+	
+	if not multiplayer.is_server():
+		side = Card3D.Side.P2
 
 
 func _input(event: InputEvent) -> void:
 	if event is InputEventMouseButton:
 		if event.button_index == MOUSE_BUTTON_LEFT and not event.pressed:
 			if is_dragging_card and dragged_card:
-				game.update_cards_field_height(dragged_card)
-				dragged_card.switch_state(Card3D.State.ONFIELD)
+				if dragged_card.zone_target:
+					dragged_card.set_to_zone(dragged_card.zone_target)
+				else:
+					dragged_card.set_to_zone(game.field_zone)
+				game.update_cards_height(dragged_card)
 				dragged_card = null
 				is_dragging_card = false
 
@@ -50,9 +58,14 @@ func _unhandled_input(event: InputEvent) -> void:
 			card_is_focus = null
 			
 			if card_is_hover:
+				claim_card(card_is_hover)
 				dragged_card = card_is_hover
 				is_dragging_card = true
 				
+				var old_state = card_is_hover.state
+				card_is_hover.switch_state(Card3D.State.DRAG)
+				if old_state == Card3D.State.ONPILE:
+					card_is_hover.side = side
 
 
 func _process(delta: float) -> void:
@@ -62,7 +75,32 @@ func _process(delta: float) -> void:
 		hud.toggle_preview_card(true)
 	else:
 		hud.toggle_preview_card(false)
-		
+
+
+# Called locally by player.gd the instant the player clicks a card:
+func claim_card(card: Card3D) -> void:
+	request_card_authority.rpc_id(1, card.name)
+
+
+# 1. Any player -> Host (ID 1)
+@rpc("any_peer", "call_local", "reliable")
+func request_card_authority(card_name: String) -> void:
+	if not multiplayer.is_server():
+		return
+
+	var requester_id := multiplayer.get_remote_sender_id()
+	set_card_authority.rpc(card_name, requester_id)
+
+
+# 2. Host -> Both Screens: Transfer ownership so the clicker's Synchronizer broadcasts
+@rpc("authority", "call_local", "reliable")
+func set_card_authority(card_name: String, new_owner_id: int) -> void:
+	var card := Globals.find_card_by_name(card_name)
+	if card == null:
+		return
+
+	# Setting authority on Card3D automatically updates its child MultiplayerSynchronizer
+	card.set_multiplayer_authority(new_owner_id)
 
 
 func check_preview_able() -> bool:
@@ -71,7 +109,7 @@ func check_preview_able() -> bool:
 		
 		
 	if card_is_hover.facing == card_is_hover.Facing.FACEDOWN \
-	and card_is_hover.side != card_is_hover.Side.ALLY:
+	and card_is_hover.side != card_is_hover.Side.P1:
 		return false
 	
 	if hud.view_face_down.button_pressed == false\
@@ -99,27 +137,17 @@ func _handle_drag_card(delta: float):
 		dragged_card.global_position = dragged_card.global_position.lerp(target_pos, follow_speed * delta)
 
 
-#func set_player_group(index: int):
-	#add_to_group("p" + str(index))
-#
-#
-#func update_player_card() -> void:
-	#for card in hand_cards:
-		#player_piles.set_card_pile(card, player_piles.Piles.hand_pile)
-		#change_parent(card)
-#
-	#for card in grave_cards:
-		#player_piles.set_card_pile(card, player_piles.Piles.grave_pile)
-#
-#
-#func change_parent(card: CardUI) -> void:
-	#var temp_card = card
-	#card.get_parent().remove_child(card)
-	#player_piles.add_child(card)
+func set_message(val: String = ""):
+	if val == "":
+		message.show()
+	
+	await get_tree().create_timer(2).timeout
+	message.hide()
 
 
 func _on_flip_button_pressed() -> void:
 	if card_is_focus:
+		claim_card(card_is_focus)
 		card_is_focus.flip()
 		hud.toggle_field_card_options(false)
 
@@ -132,16 +160,16 @@ func _on_up_form_button_pressed() -> void:
 	pass # Replace with function body.
 
 
-func _on_ally_button_pressed() -> void:
-	if card_is_focus:
-		card_is_focus.choose_side(card_is_focus.Side.ALLY)
-		hud.toggle_field_card_options(false)
-
-
-func _on_enemy_button_pressed() -> void:
-	if card_is_focus:
-		card_is_focus.choose_side(card_is_focus.Side.ENEMY)
-		hud.toggle_field_card_options(false)
+#func _on_ally_button_pressed() -> void:
+	#if card_is_focus:
+		#card_is_focus.choose_side(card_is_focus.Side.ALLY)
+		#hud.toggle_field_card_options(false)
+#
+#
+#func _on_enemy_button_pressed() -> void:
+	#if card_is_focus:
+		#card_is_focus.choose_side(card_is_focus.Side.ENEMY)
+		#hud.toggle_field_card_options(false)
 
 
 func _on_neutral_button_pressed() -> void:

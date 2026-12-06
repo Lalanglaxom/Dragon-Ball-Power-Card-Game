@@ -55,6 +55,23 @@ font_names = PackedStringArray("Footlight MT")
 generate_mipmaps = true
 subpixel_positioning = 0
 
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_t3ouw"]
+properties/0/path = NodePath(".:position")
+properties/0/spawn = false
+properties/0/replication_mode = 2
+properties/1/path = NodePath(".:facing")
+properties/1/spawn = false
+properties/1/replication_mode = 2
+properties/2/path = NodePath(".:state")
+properties/2/spawn = false
+properties/2/replication_mode = 2
+properties/3/path = NodePath(".:y_pos_on_field")
+properties/3/spawn = false
+properties/3/replication_mode = 2
+properties/4/path = NodePath(".:side")
+properties/4/spawn = false
+properties/4/replication_mode = 2
+
 [node name="Card3D" type="Area3D" unique_id=416573849]
 script = ExtResource("1_ixhj2")
 data = ExtResource("2_t3ouw")
@@ -101,6 +118,15 @@ modulate = Color(0.49411765, 1, 0.36862746, 1)
 text = "69"
 font = SubResource("SystemFont_fsas2")
 font_size = 64
+
+[node name="ZoneRayCast" type="RayCast3D" parent="." unique_id=789099738]
+collision_mask = 2
+collide_with_areas = true
+collide_with_bodies = false
+debug_shape_custom_color = Color(0.84, 0, 0, 1)
+
+[node name="MultiplayerSynchronizer" type="MultiplayerSynchronizer" parent="." unique_id=774894406]
+replication_config = SubResource("SceneReplicationConfig_t3ouw")
 
 [connection signal="input_event" from="." to="." method="_on_input_event"]
 [connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]

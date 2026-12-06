@@ -11,4 +11,3 @@ race = "Demon"
 ki = "Normal Ki"
 moral = "Evil"
 preview_texture = ExtResource("1_rjpel")
-is_special = null

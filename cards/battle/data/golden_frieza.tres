@@ -8,7 +8,7 @@ script = ExtResource("1_tucti")
 power = 3500
 card_name = "Golden Frieza"
 desc = "[SKILL] Nổ trái đất nếu lá này chết và chênh lệch tổng sức mạnh tất cả ngươi chơi dưới 2000.
-[Evolution] Tiến hóa thành Black Frieza nếu sống qua 3 lượt trên sân."
+[EVOLUTION] Tiến hóa thành Black Frieza nếu sống qua 3 lượt trên sân."
 race = "Alien"
 ki = "Normal Ki"
 moral = "Evil"

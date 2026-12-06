@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bwwxo7axpwws5"
-path="res://.godot/imported/battle_Goku_Legendary_SSJ.png-b0370d95965ccdc0e8744a94d9fef137.ctex"
+uid="uid://ca8ijryja5m4i"
+path="res://.godot/imported/battle_Broly_Full_Power_Super_Saiyan.png-7f541abde995cc2fa58419da298d02b3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://cards/images/battle_Goku_Legendary_SSJ.png"
-dest_files=["res://.godot/imported/battle_Goku_Legendary_SSJ.png-b0370d95965ccdc0e8744a94d9fef137.ctex"]
+source_file="res://cards/images/battle_Broly_Full_Power_Super_Saiyan.png"
+dest_files=["res://.godot/imported/battle_Broly_Full_Power_Super_Saiyan.png-7f541abde995cc2fa58419da298d02b3.ctex"]
 
 [params]
 

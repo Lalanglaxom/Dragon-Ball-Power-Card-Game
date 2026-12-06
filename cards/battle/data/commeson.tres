@@ -7,7 +7,7 @@
 script = ExtResource("1_i3bbo")
 power = 1
 card_name = "Commeson"
-desc = "[PASSIVE] Trở thành một lá ngẫu nhiên bên phe đối phương.
+desc = "[PASSIVE] [FLIP] Trở thành một lá ngẫu nhiên bên phe đối phương.
 [PASSIVE] Nếu bị tấn công mục tiêu, Commeson sẽ trở thành lá tấn công."
 race = "Human"
 ki = "Variety Ki"

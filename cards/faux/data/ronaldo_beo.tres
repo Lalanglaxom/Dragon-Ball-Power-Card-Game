@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://cci54hkrw0tho"]
+
+[ext_resource type="Texture2D" uid="uid://b76n4t8b42887" path="res://cards/images/faux_Ronaldo_Beo.png" id="1_jxswy"]
+[ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="2_m3nyb"]
+
+[resource]
+script = ExtResource("2_m3nyb")
+card_name = "Ronaldo Béo"
+desc = "Sau khi giải nghệ, Cristiano Ronaldo phát hiện ra sức hấp dẫn của bánh ngọt và từ bỏ chế độ ăn kiêng nghiêm ngặt. Dù sở hữu thân hình mũm mĩm, anh vẫn làm chủ mọi trận bóng phủi và thực hiện pha ăn mừng \"Siu\" rung chuyển mặt đất."
+race = "Human"
+ki = "Normal Ki"
+moral = "Evil"
+preview_texture = ExtResource("1_jxswy")

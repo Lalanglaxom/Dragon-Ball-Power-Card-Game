@@ -44,7 +44,6 @@ corner_radius_bottom_left = 3
 corner_detail = 5
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_i6aj8"]
-load_path = "res://.godot/imported/battle_Base_Cabba.png-99fb0b6e45184c7e70c161965323f68f.bptc.ctex"
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_60y4r"]
 content_margin_left = 0.0
@@ -82,13 +81,14 @@ layout_mode = 2
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 theme_override_fonts/font = SubResource("SystemFont_l271l")
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 16
 theme_override_styles/normal = SubResource("StyleBoxFlat_l271l")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_wu7mp")
 theme_override_styles/hover = SubResource("StyleBoxFlat_i6aj8")
 text = "Lật"
 
 [node name="AllyButton" type="Button" parent="CanvasLayer/CardFieldOption/HBoxContainer" unique_id=605954507]
+visible = false
 custom_minimum_size = Vector2(120, 0)
 layout_mode = 2
 theme_override_fonts/font = SubResource("SystemFont_l271l")
@@ -99,6 +99,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_i6aj8")
 text = "Phe Ta"
 
 [node name="EnemyButton" type="Button" parent="CanvasLayer/CardFieldOption/HBoxContainer" unique_id=134102744]
+visible = false
 custom_minimum_size = Vector2(120, 0)
 layout_mode = 2
 theme_override_fonts/font = SubResource("SystemFont_l271l")
@@ -109,6 +110,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_i6aj8")
 text = "Phe Địch"
 
 [node name="NeutralButton" type="Button" parent="CanvasLayer/CardFieldOption/HBoxContainer" unique_id=82204315]
+visible = false
 custom_minimum_size = Vector2(120, 0)
 layout_mode = 2
 theme_override_fonts/font = SubResource("SystemFont_l271l")
@@ -122,6 +124,7 @@ text = "Trung Lập"
 layout_mode = 2
 
 [node name="UpFormButton" type="Button" parent="CanvasLayer/CardFieldOption/HBoxContainer2" unique_id=203922657]
+visible = false
 custom_minimum_size = Vector2(150, 0)
 layout_mode = 2
 theme_override_fonts/font = SubResource("SystemFont_l271l")
@@ -132,6 +135,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_i6aj8")
 text = "Nâng Form"
 
 [node name="DownFormButton" type="Button" parent="CanvasLayer/CardFieldOption/HBoxContainer2" unique_id=1330172353]
+visible = false
 custom_minimum_size = Vector2(120, 0)
 layout_mode = 2
 theme_override_fonts/font = SubResource("SystemFont_l271l")
@@ -203,8 +207,16 @@ offset_top = 14.0
 offset_right = 186.0
 offset_bottom = 45.0
 focus_mode = 0
-button_pressed = true
 text = "Xem Bài Úp"
+
+[node name="Message" type="Label" parent="." unique_id=1433466402]
+visible = false
+offset_left = 467.0
+offset_top = 22.0
+offset_right = 746.0
+offset_bottom = 87.0
+theme_override_font_sizes/font_size = 47
+text = "Player 2 Join"
 
 [connection signal="pressed" from="CanvasLayer/CardFieldOption/HBoxContainer/FlipButton" to="." method="_on_flip_button_pressed"]
 [connection signal="pressed" from="CanvasLayer/CardFieldOption/HBoxContainer/AllyButton" to="." method="_on_ally_button_pressed"]

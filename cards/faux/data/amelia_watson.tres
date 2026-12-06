@@ -11,4 +11,3 @@ race = "Human"
 ki = "Normal Ki"
 moral = "Good"
 preview_texture = ExtResource("1_cbsao")
-is_special = null

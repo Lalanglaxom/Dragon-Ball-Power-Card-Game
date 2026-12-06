@@ -1,9 +1,10 @@
 [gd_scene format=3 uid="uid://bmishxt54cltt"]
 
 [ext_resource type="Script" uid="uid://cqtfk26ncjwvo" path="res://system/game.gd" id="1_2cquw"]
-[ext_resource type="Texture2D" uid="uid://dqaebtakgg5l3" path="res://environment/texture/space.jpg" id="1_6wjyk"]
+[ext_resource type="Texture2D" uid="uid://de6q1s2mwvi6r" path="res://environment/texture/wallpapersden.com_the-boys-dawn-of-the-seven_2560x1440.jpg" id="2_8nrpj"]
 [ext_resource type="Texture2D" uid="uid://b6pfq67jv6c7p" path="res://environment/texture/glowing-sky-sphere-orbits-starry-galaxy-generated-by-ai_188544-15599.png" id="2_gmqp1"]
 [ext_resource type="PackedScene" uid="uid://dkx6uk6xtw1yr" path="res://players/player.tscn" id="4_16ntc"]
+[ext_resource type="PackedScene" uid="uid://0dxkylsw07co" path="res://environment/zone.tscn" id="5_8nrpj"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_6wjyk"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -18,6 +19,14 @@ sky = SubResource("Sky_gmqp1")
 tonemap_mode = 2
 glow_enabled = true
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8nrpj"]
+albedo_color = Color(0.4, 0.4, 0.4, 1)
+albedo_texture = ExtResource("2_8nrpj")
+
+[sub_resource type="QuadMesh" id="QuadMesh_16ntc"]
+material = SubResource("StandardMaterial3D_8nrpj")
+size = Vector2(19, 10)
+
 [node name="Game" type="Node3D" unique_id=1113646993]
 script = ExtResource("1_2cquw")
 
@@ -29,13 +38,6 @@ transform = Transform3D(-0.8660254, -0.09282884, 0.49130732, 2.9802322e-08, 0.98
 shadow_enabled = true
 directional_shadow_max_distance = 1.0
 
-[node name="Background" type="Sprite3D" parent="." unique_id=485519085]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
-transparent = false
-shaded = true
-texture = ExtResource("1_6wjyk")
-metadata/_edit_lock_ = true
-
 [node name="Background2" type="Sprite3D" parent="." unique_id=227816515]
 transform = Transform3D(10, 0, 0, 0, -4.371139e-07, 10, 0, -10, -4.371139e-07, 0, -0.1, 0)
 transparent = false
@@ -43,24 +45,37 @@ shaded = true
 texture = ExtResource("2_gmqp1")
 metadata/_edit_lock_ = true
 
-[node name="Camera3D" type="Camera3D" parent="." unique_id=2125756162]
-transform = Transform3D(1, 0, 0, 0, 0.30234823, 0.95319754, 0, -0.95319754, 0.30234823, 0, 5.024393, 2.3076944)
+[node name="Background" type="MeshInstance3D" parent="." unique_id=1525753100]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+mesh = SubResource("QuadMesh_16ntc")
 
 [node name="CardsHolder" type="Node3D" parent="." unique_id=1515866122]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, 0)
+
+[node name="DrawPileZone" parent="CardsHolder" unique_id=976662932 instance=ExtResource("5_8nrpj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.487, 0, 0.117)
+
+[node name="GraveZone" parent="CardsHolder" unique_id=1715018351 instance=ExtResource("5_8nrpj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.219, 0, 2.4610195)
+zone_type = 0
+
+[node name="GraveZoneP2" parent="CardsHolder" unique_id=2071726502 instance=ExtResource("5_8nrpj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.294836, 0, -2.3288574)
+zone_type = 0
+
+[node name="FieldZone" parent="CardsHolder" unique_id=983172052 instance=ExtResource("5_8nrpj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.39, 0, -6.9)
+zone_type = 2
 
 [node name="Player" parent="." unique_id=623451927 instance=ExtResource("4_16ntc")]
 
-[node name="PilePos" type="Node3D" parent="." unique_id=1686496763]
+[node name="CamHolder" type="Node3D" parent="." unique_id=586577961]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, -0.15167356, 0)
 
-[node name="DrawPilePos" type="Node3D" parent="PilePos" unique_id=600188964]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.486974, 0, 0.11724603)
+[node name="CameraPlayer" type="Camera3D" parent="CamHolder" unique_id=2125756162]
+transform = Transform3D(-1, 8.591259e-08, -1.6179273e-08, 0, 0.18506931, 0.9827255, 8.742278e-08, 0.9827255, -0.18506931, -1.10927964e-07, 5.2200274, -1.268868)
+fov = 80.0
 
-[node name="PlayerGrave" type="Node3D" parent="PilePos" unique_id=1157340469]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.2186933, 0, 2.9348435)
-
-[node name="OpponentGrave" type="Node3D" parent="PilePos" unique_id=242255993]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.4850783, 0, -2.6173816)
-
-[node name="OpponentGrave2" type="Node3D" parent="PilePos" unique_id=1712694403]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7205405, 0, 0.19009376)
+[node name="CameraOpp" type="Camera3D" parent="CamHolder" unique_id=1691510967]
+transform = Transform3D(1, 0, 0, 0, 0.18506931, 0.9827255, 0, -0.9827255, 0.18506932, 0, 5.2200274, 1.268868)
+fov = 80.0
