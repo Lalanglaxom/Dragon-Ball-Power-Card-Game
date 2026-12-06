@@ -91,3 +91,8 @@ fov = 80.0
 [node name="CameraOpp" type="Camera3D" parent="CamHolder" unique_id=1691510967]
 transform = Transform3D(1, 0, 0, 0, 0.18506931, 0.9827255, 0, -0.9827255, 0.18506932, 0, 5.2200274, 1.268868)
 fov = 80.0
+
+[node name="Timer" type="Timer" parent="." unique_id=602749489]
+wait_time = 1.5
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

@@ -21,14 +21,48 @@ const CARD_3D = preload("uid://bktr32a4r1ojo")
 
 var full_pile: Array[Card3D] = []
 
+const CARDS_ROOT := "res://cards/"
+const BATCH_SIZE := 5
+var _loaded_peers: Array[int] = []
+
+var _deck_sent := false
+
 func _ready() -> void:
-	# Only the Host reads JSON and shuffles!
+	print("GAME SCENE READY on peer: ", multiplayer.get_unique_id(), " | Path: ", get_path())
 	if multiplayer.is_server():
-		generate_drawpile()
+		_on_peer_playground_ready(1)
 	else:
 		camera_opp.current = true
+		# Keep notifying host every 0.5s until we actually receive cards
+		_handshake_loop()
 
-func generate_drawpile() -> void:
+func _handshake_loop() -> void:
+	while full_pile.is_empty() and is_inside_tree():
+		report_playground_ready.rpc_id(1)
+		await get_tree().create_timer(0.5).timeout
+
+@rpc("any_peer", "call_remote", "reliable")
+func report_playground_ready() -> void:
+	if not multiplayer.is_server():
+		return
+	var sender_id := multiplayer.get_remote_sender_id()
+	_on_peer_playground_ready(sender_id)
+
+
+func _on_peer_playground_ready(peer_id: int) -> void:
+	if _deck_sent:
+		return
+	if peer_id not in _loaded_peers:
+		_loaded_peers.append(peer_id)
+
+	# Use a known player count (e.g., 2) instead of get_peers().size()
+	var expected_count := 2 
+	if _loaded_peers.size() >= expected_count:
+		_deck_sent = true
+		_host_build_and_send_deck()
+
+
+func _host_build_and_send_deck() -> void:
 	var file := FileAccess.open(CARDS_DATABASE, FileAccess.READ)
 	if file == null:
 		push_error("Failed to open cards database: " + CARDS_DATABASE)
@@ -45,38 +79,51 @@ func generate_drawpile() -> void:
 	for entry in parsed:
 		valid_entries.append(entry)
 
-	# 1. Host shuffles ONCE
 	valid_entries.shuffle()
 
-	# 2. Collect just the file paths into an Array[String] (strings can be sent over RPC!)
-	var shuffled_paths: Array[String] = []
-	for i in valid_entries.size():
-		shuffled_paths.append(str(valid_entries[i]["path"]))
+	var relative_paths: Array[String] = []
+	for entry in valid_entries:
+		var path: String = entry if entry is String else str(entry.get("path", ""))
+		if not path.is_empty():
+			relative_paths.append(path.trim_prefix(CARDS_ROOT))
 
-	# 3. Tell BOTH Host and Client ("call_local") to build the exact same deck from those paths
-	spawn_draw_pile.rpc(shuffled_paths)
+	clear_draw_pile.rpc()
+	await get_tree().create_timer(0.05).timeout
+
+	for start_idx in range(0, relative_paths.size(), BATCH_SIZE):
+		var chunk := relative_paths.slice(start_idx, start_idx + BATCH_SIZE)
+		spawn_draw_pile_chunk.rpc(start_idx, chunk)
+		# Pace packets by 50ms so playit.gg UDP relay never drops a burst
+		await get_tree().create_timer(0.05).timeout
 
 
 @rpc("authority", "call_local", "reliable")
-func spawn_draw_pile(card_paths: Array[String]) -> void:
+func clear_draw_pile() -> void:
 	full_pile.clear()
+	Globals.full_pile = full_pile
 
-	for i in card_paths.size():
-		var card_res: CardData = load(card_paths[i]) as CardData
+
+@rpc("authority", "call_local", "reliable")
+func spawn_draw_pile_chunk(start_idx: int, chunk: Array[String]) -> void:
+	print("Peer ", multiplayer.get_unique_id(), " spawning cards ", start_idx, " to ", start_idx + chunk.size() - 1)
+	for offset in chunk.size():
+		var i := start_idx + offset
+		var full_path := CARDS_ROOT + chunk[offset]
+		var card_res := load(full_path) as CardData
 		if card_res == null:
-			push_warning("Could not load CardData at: " + card_paths[i])
+			push_warning("Could not load CardData at: " + full_path)
 			continue
 
 		var card_node := CARD_3D.instantiate() as Card3D
 		draw_pile_zone.add_child(card_node)
-		card_node.name = card_res.resource_path.get_file().get_basename()
+		card_node.name = "card_" + str(i)
 		card_node.zone_belong = draw_pile_zone
 		card_node.state = card_node.State.ONPILE
 		card_node.facing = card_node.Facing.FACEDOWN
 		card_node.data = card_res
 		if not multiplayer.is_server():
 			card_node.side = Card3D.Side.P2
-		
+
 		card_node.on_state_changed.connect(set_card_new_state)
 		card_node.global_position = draw_pile_zone.global_position + Vector3(0.0, i * PILE_CARD_STEP, 0.0)
 
@@ -95,7 +142,7 @@ func update_cards_height(card_on_top: Card3D = null) -> void:
 		if child is Card3D:
 			if child.state != child.State.ONFIELD:
 				continue
-			child.y_pos_on_field = 0.01 + (step * 0.005)
+			child.y_pos_on_field = 0.01 + (step * 0.001)
 			step += 1
 
 	step = 0
@@ -230,3 +277,17 @@ func apply_zone_flip(sender_id: int, zone_path: NodePath, target_facing: int) ->
 	var zone := get_tree().root.get_node_or_null(zone_path) as Zone
 	if zone:
 		zone.apply_zone_flip(target_facing)
+
+
+# Add a Timer node (Wait Time = 1.5s, Autostart = true) connected to _on_keepalive_timeout():
+func _on_keepalive_timeout() -> void:
+	if multiplayer.has_multiplayer_peer() and not multiplayer.is_server():
+		_udp_keepalive.rpc_id(1)
+
+@rpc("any_peer", "call_local", "unreliable", 2)
+func _udp_keepalive() -> void:
+	pass
+
+
+func _on_timer_timeout() -> void:
+	_on_keepalive_timeout()

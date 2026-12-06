@@ -1,6 +1,6 @@
 extends Control
 
-const PORT = 7000
+const PORT = 6900
 var server_ip = "127.0.0.1" # Default to localhost if IPBox is empty
 const MAX_CONNECTIONS = 2
 
@@ -76,15 +76,23 @@ func _on_host_button_pressed() -> void:
 
 
 func _on_join_button_pressed() -> void:
-	if not ip_box.text.strip_edges().is_empty():
-		server_ip = ip_box.text.strip_edges()
+	var server_ip: String = "127.0.0.1"
+	var join_port: int = PORT
+
+	var raw_input: String = ip_box.text.strip_edges()
+	if not raw_input.is_empty():
+		if ":" in raw_input:
+			var parts := raw_input.split(":", false, 1)
+			server_ip = parts[0]
+			join_port = int(parts[1])
+		else:
+			server_ip = raw_input
 
 	var peer := ENetMultiplayerPeer.new()
-	var error := peer.create_client(server_ip, PORT)
+	var error := peer.create_client(server_ip, join_port)
 	if error != OK:
 		push_error("Failed to join: " + str(error))
 		return
-
 	multiplayer.multiplayer_peer = peer
 	print("Connecting to ", server_ip, "...")
 

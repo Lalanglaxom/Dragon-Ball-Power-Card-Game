@@ -11,7 +11,7 @@ var player: Player
 
 func _ready() -> void:
 	player = get_tree().get_nodes_in_group("Player")[0]
-	print(player)
+
 
 func on_ray_enter() -> void:
 	if zone_type == ZoneType.FIELD:
@@ -62,8 +62,8 @@ func apply_card_order(ordered_names: Array[String]) -> void:
 			continue
 			
 		# 1. Flip every card in the shuffled pile face-down
-		if card.facing != Card3D.Facing.FACEDOWN:
-			card.flip()
+		#if card.facing != Card3D.Facing.FACEDOWN:
+		card.facing = Card3D.Facing.FACEDOWN
 			
 		# Reorder child index inside the Zone so stack height matches the new shuffle order
 		move_child(card, i)

@@ -38,6 +38,10 @@ var zone_belong: Zone = null
 var zone_target: Zone = null
 var y_pos_on_field: float = 0.0
 
+var _drag_sync_timer: float = 0.0
+var _last_sent_pos: Vector3 = Vector3.ZERO
+const DRAG_SYNC_INTERVAL := 0.05 # 20 updates per second
+var _drag_tween: Tween
 
 func _ready() -> void:
 	player = get_tree().get_nodes_in_group("Player")[0]
@@ -55,7 +59,6 @@ func _process(delta: float) -> void:
 		toggle_label(false)
 		texture_holder.rotation_degrees.z = lerp(
 			texture_holder.rotation_degrees.z, 180.0, 8 * delta)
-	
 		
 	if state != State.ONPILE:
 		if side == Side.P1:
@@ -90,6 +93,17 @@ func _physics_process(delta: float) -> void:
 		if zone_target:
 			zone_target.on_ray_exit()
 			zone_target = null
+	
+	if state == State.DRAG and is_multiplayer_authority():
+		if global_position.distance_squared_to(_last_sent_pos) > 0.0001:
+			_last_sent_pos = global_position
+			sync_position_drag.rpc(global_position)
+
+
+@rpc("any_peer", "call_remote", "unreliable_ordered", 1)
+func sync_position_drag(target_pos: Vector3) -> void:
+	global_position = target_pos
+
 
 func init(new_data: CardData) -> void:
 	if data == null:
@@ -156,7 +170,7 @@ func toggle_label(val: bool):
 func add_age(val: int):
 	data.age += val
 
-
+@rpc("any_peer","call_local","reliable")
 func flip() -> void:
 	if facing == Facing.FACEUP:
 		facing = Facing.FACEDOWN
@@ -166,6 +180,7 @@ func flip() -> void:
 		toggle_label(true)
 
 	play_jump_tween()
+
 
 func play_jump_tween() -> void:
 	if flip_tween and flip_tween.is_valid():
@@ -246,10 +261,7 @@ func apply_zone(zone: Zone) -> void:
 
 func _on_mouse_entered() -> void:
 	player.card_is_hover = self
-	#if state == State.ONPILE:
-		#return
 	player.hud.set_preview_info(data)
-	#print("Hovered node: ", name, " | Data path: ", data.resource_path if data else "NULL")
 
 func _on_mouse_exited() -> void:
 	player.card_is_hover = null

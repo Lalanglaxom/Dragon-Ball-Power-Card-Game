@@ -165,7 +165,7 @@ func set_message(val: String = ""):
 func _on_flip_button_pressed() -> void:
 	if card_is_focus:
 		claim_card(card_is_focus)
-		card_is_focus.flip()
+		card_is_focus.flip.rpc()
 		hud.toggle_field_card_options(false)
 
 
