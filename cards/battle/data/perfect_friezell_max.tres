@@ -6,6 +6,7 @@
 [resource]
 script = ExtResource("1_8ax8k")
 power = 27000
+age = 1
 card_name = "Perfect Friezell Max"
 desc = "[FUSION] Hợp thể giữa Black Frieza và Perfect Cell Max.
 [PASSIVE] Chiếm 3 slot. Ở cuối mỗi lượt, Friezell có thể tấn công một lá ngẫu nhiên trên tay người khác."

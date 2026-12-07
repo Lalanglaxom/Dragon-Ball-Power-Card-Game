@@ -6,6 +6,7 @@
 [resource]
 script = ExtResource("1_k4f2k")
 power = 9999999
+age = 9
 card_name = "Omni King Goku"
 desc = "[FUSION] Zeno & Goku Infinity fusion lại với nhau thông qua potara.
 [PASSIVE] Sở hữu kỹ năng & hiệu ứng của tất cả các lá bài còn lại. 

@@ -3,7 +3,6 @@
 [ext_resource type="Script" uid="uid://2p6u352uncrl" path="res://system/test_cards.gd" id="1_kdyy3"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_cp45w"]
-load_path = "res://.godot/imported/battle_Brober.png-d363da140dd2b278c64e6d21bb4da8e9.ctex"
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cp45w"]
 content_margin_left = 0.0

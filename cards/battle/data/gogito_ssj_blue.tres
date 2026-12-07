@@ -6,6 +6,7 @@
 [resource]
 script = ExtResource("1_c4vp4")
 power = 35000
+age = 1
 card_name = "Gogito SSJ Blue"
 desc = "[FUSION] Hợp thể giữa Gogeta Blue và Vegito Blue.
 [PASSIVE] Chiến binh tối thượng sở hữu sức mạnh áp đảo, không bị ảnh hưởng bởi các chiêu trò & kỹ năng vớ vẩn. 

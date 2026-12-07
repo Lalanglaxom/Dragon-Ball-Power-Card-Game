@@ -6,11 +6,10 @@
 [resource]
 script = ExtResource("1_k80cx")
 power = 13000
-age = 3
 card_name = "God of Time Aenoa"
 desc = "[FUSION] Hợp thể từ Chronoa và Aeos
-[SKILL] Đóng băng một lá trên tay đối phương, chỉ có thể dùng khi Aenoa chết hoặc không còn lá nào trên tay. Trừ cấp God, Divine
-[SKILL] Tăng một tuổi cho toàn bộ đấu sĩ phe ta trên sân, khi hiến tế Toki Toki thì mỗi lượt Aenoa trên sân, đấu sĩ phe ta tăng 1 tuổi.
+[SKILL] Đóng băng một lá trên tay đối phương, chỉ có thể dùng khi Aenoa chết hoặc không còn đấu sĩ. Trừ cấp Divine.
+[SKILL] Tăng một tuổi cho toàn bộ đấu sĩ phe ta trên sân.
 [SKILL] Có khả năng điều khiển thời gian ra trận cùa 1 chiến binh bên team địch."
 race = "God"
 ki = "God Ki"

@@ -2,7 +2,6 @@
 
 [ext_resource type="Script" uid="uid://db57la3fo2fwt" path="res://system/multiplayer_menu.gd" id="1_38y82"]
 [ext_resource type="Texture2D" uid="uid://ny08g27rcwch" path="res://hud/texture/bg1.png" id="2_dg4vn"]
-[ext_resource type="AudioStream" uid="uid://snvx013l2f4f" path="res://sound/music/Dragon Soul.mp3" id="3_5dqdh"]
 
 [sub_resource type="SystemFont" id="SystemFont_bqqt6"]
 font_names = PackedStringArray("Cascadia Code")
@@ -127,9 +126,6 @@ fixed_column_width = 350
 item_0/text = "Ronaldo"
 item_1/text = "Messi"
 item_2/text = "Robben"
-
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=307433319]
-stream = ExtResource("3_5dqdh")
 
 [node name="QuitButton" type="Button" parent="." unique_id=1659673538]
 layout_mode = 0

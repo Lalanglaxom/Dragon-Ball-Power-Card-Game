@@ -6,6 +6,7 @@
 [resource]
 script = ExtResource("1_1pkes")
 power = 19500
+age = 1
 card_name = "Moemba"
 desc = "[FUSION] Hợp thể bởi Moro & Janemba. 
 [PASSIVE] Sao chép 2 kỹ năng mỗi lượt.
