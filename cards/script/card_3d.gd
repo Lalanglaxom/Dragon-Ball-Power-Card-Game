@@ -4,6 +4,7 @@ class_name Card3D
 
 
 signal on_state_changed(card: Card3D, new_state: State)
+signal on_card_flipped(card: Card3D)
 
 var player: Player
 
@@ -50,30 +51,34 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if Engine.is_editor_hint():
 		return
-	
+
+	var z_weight := clampf(8.0 * delta, 0.0, 1.0)
 	if facing == Facing.FACEUP:
 		toggle_label(true)
-		texture_holder.rotation_degrees.z = lerp(
-			texture_holder.rotation_degrees.z, 0.0, 8 * delta)
+		texture_holder.rotation_degrees.z = clampf(
+			lerp(texture_holder.rotation_degrees.z, 0.0, z_weight), 0.0, 180.0)
 	elif facing == Facing.FACEDOWN:
 		toggle_label(false)
-		texture_holder.rotation_degrees.z = lerp(
-			texture_holder.rotation_degrees.z, 180.0, 8 * delta)
-		
+		texture_holder.rotation_degrees.z = clampf(
+			lerp(texture_holder.rotation_degrees.z, 180.0, z_weight), 0.0, 180.0)
+
 	if state != State.ONPILE:
+		var y_weight := clampf(20.0 * delta, 0.0, 1.0)
 		if side == Side.P1:
-			texture_holder.rotation_degrees.y = lerp(
-				texture_holder.rotation_degrees.y, 0.0, 20 * delta)
-			power_label.position.z = -0.9
-			age_label.position.z = -0.8
-		elif side != Side.P1:
-			texture_holder.rotation_degrees.y = lerp(
-				texture_holder.rotation_degrees.y, 180.0, 20 * delta)
-			power_label.position.z = 0.9
-			age_label.position.z = 0.8
-	
+			texture_holder.rotation_degrees.y = clampf(
+				lerp(texture_holder.rotation_degrees.y, 0.0, y_weight), 0.0, 180.0)
+			power_label.position.z = clampf(-0.9, -0.9, 0.9)
+			age_label.position.z = clampf(-0.8, -0.8, 0.8)
+		else:
+			texture_holder.rotation_degrees.y = clampf(
+				lerp(texture_holder.rotation_degrees.y, 180.0, y_weight), 0.0, 180.0)
+			power_label.position.z = clampf(0.9, -0.9, 0.9)
+			age_label.position.z = clampf(0.8, -0.8, 0.8)
+
 	if state == State.ONFIELD:
-		position.y = lerp(position.y, y_pos_on_field, min(20.0 * delta, 1.0))
+		var pos_y_weight := clampf(20.0 * delta, 0.0, 1.0)
+		position.y = clampf(
+			lerp(position.y, y_pos_on_field, pos_y_weight), 0.0, maxf(y_pos_on_field, 0.01))
 
 
 func _physics_process(delta: float) -> void:
@@ -170,6 +175,7 @@ func toggle_label(val: bool):
 func add_age(val: int):
 	data.age += val
 
+
 @rpc("any_peer","call_local","reliable")
 func flip() -> void:
 	if facing == Facing.FACEUP:
@@ -178,7 +184,8 @@ func flip() -> void:
 	elif facing == Facing.FACEDOWN:
 		facing = Facing.FACEUP
 		toggle_label(true)
-
+	
+	on_card_flipped.emit(self)
 	play_jump_tween()
 
 
@@ -194,7 +201,7 @@ func play_jump_tween() -> void:
 	flip_tween.tween_property(self, "position:y", start_y + jump_height, 0.15)\
 		.set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_OUT)
 	# Move back down (accelerate onto the table)
-	flip_tween.tween_property(self, "position:y", start_y, 0.3)\
+	flip_tween.tween_property(self, "position:y", start_y, 0.55)\
 		.set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_IN)
 
 

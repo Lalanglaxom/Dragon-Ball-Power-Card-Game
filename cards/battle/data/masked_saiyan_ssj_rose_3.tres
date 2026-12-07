@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://blbsfvlhx23v1"]
 
-[ext_resource type="Texture2D" uid="uid://dee41vrw50ukd" path="res://cards/images/battle_Masked_Saiyan_SSJ_Rose_3.png" id="1_n6x04"]
+[ext_resource type="Texture2D" uid="uid://cniscypp05dgu" path="res://cards/images/battle_Masked_Saiyan_SSJ_Rose_3.jpeg" id="1_n6x04"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_ow8bk"]
 
 [resource]

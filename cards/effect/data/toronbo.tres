@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://bc7av2dru8lbq"]
 
-[ext_resource type="Texture2D" uid="uid://beefidnm8tedl" path="res://cards/images/effect_Toronbo.png" id="1_73haa"]
+[ext_resource type="Texture2D" uid="uid://stg8c6vco0wf" path="res://cards/images/effect_Toronbo.jpeg" id="1_73haa"]
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_mjc1j"]
 
 [resource]

@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://bgna3gelora8q"]
 
-[ext_resource type="Texture2D" uid="uid://d0i5r3ogr6nxg" path="res://cards/images/effect_Dark_Shenron.png" id="1_gxtca"]
+[ext_resource type="Texture2D" uid="uid://6ybcgvh1xs0g" path="res://cards/images/effect_Dark_Shenron.jpeg" id="1_gxtca"]
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_obyfi"]
 
 [resource]

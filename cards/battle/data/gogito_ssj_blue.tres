@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://ckcnmr1mllvyo"]
 
-[ext_resource type="Texture2D" uid="uid://o4bd2mj81dtg" path="res://cards/images/battle_Gogito_SSJ_Blue.png" id="1_2ob0l"]
+[ext_resource type="Texture2D" uid="uid://bwgqrvq4g4wp" path="res://cards/images/battle_Gogito_SSJ_Blue.jpeg" id="1_2ob0l"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_c4vp4"]
 
 [resource]

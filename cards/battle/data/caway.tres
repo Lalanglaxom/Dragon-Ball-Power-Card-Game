@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://djqhbxu2a8xrb"]
 
-[ext_resource type="Texture2D" uid="uid://bhk6rbkfbki78" path="res://cards/images/battle_Caway.png" id="1_p4e5m"]
+[ext_resource type="Texture2D" uid="uid://bdpc5f6xlxfo0" path="res://cards/images/battle_Caway.jpeg" id="1_p4e5m"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_srhq5"]
 
 [resource]

@@ -13,10 +13,15 @@ func _ready() -> void:
 	player = get_tree().get_nodes_in_group("Player")[0]
 
 
+#func _process(delta: float) -> void:
+	#if outline.visible:
+		#print("SHOWING")
+
+
 func on_ray_enter() -> void:
 	if zone_type == ZoneType.FIELD:
 		return
-	
+		
 	is_ray_pointing = true
 	outline.show()
 
@@ -37,11 +42,32 @@ func shuffle() -> void:
 	if zone_type == ZoneType.FIELD:
 		return
 
+	if get_cards().size() <= 1:
+		return
+
+	var shuffle_seed := randi()
+	shuffle_with_seed(shuffle_seed)
+
+	var game := get_tree().current_scene
+	if game and game.has_method("broadcast_zone_shuffle"):
+		game.broadcast_zone_shuffle(get_path(), shuffle_seed)
+
+
+func shuffle_with_seed(shuffle_seed: int) -> void:
 	var cards := get_cards()
 	if cards.size() <= 1:
 		return
 
-	cards.shuffle()
+	# Sort by node name first so Host and Client start from the exact same order
+	cards.sort_custom(func(a: Card3D, b: Card3D) -> bool: return a.name < b.name)
+
+	var rng := RandomNumberGenerator.new()
+	rng.seed = shuffle_seed
+	for i in range(cards.size() - 1, 0, -1):
+		var j := rng.randi_range(0, i)
+		var tmp := cards[i]
+		cards[i] = cards[j]
+		cards[j] = tmp
 
 	var ordered_names: Array[String] = []
 	for c in cards:
@@ -49,26 +75,20 @@ func shuffle() -> void:
 
 	apply_card_order(ordered_names)
 
-	var game := get_tree().current_scene
-	if game and game.has_method("broadcast_zone_shuffle"):
-		game.broadcast_zone_shuffle(get_path(), ordered_names)
-
 
 func apply_card_order(ordered_names: Array[String]) -> void:
-	var game := get_tree().current_scene
 	for i in ordered_names.size():
 		var card := get_node_or_null(ordered_names[i]) as Card3D
 		if card == null:
 			continue
-			
-		# 1. Flip every card in the shuffled pile face-down
-		#if card.facing != Card3D.Facing.FACEDOWN:
+
 		card.facing = Card3D.Facing.FACEDOWN
-			
-		# Reorder child index inside the Zone so stack height matches the new shuffle order
 		move_child(card, i)
-		if game and game.has_method("update_cards_height"):
-			game.update_cards_height(card)
+
+	# Recalculate stack heights ONCE after all cards are reordered
+	var game := get_tree().current_scene
+	if game and game.has_method("update_cards_height"):
+		game.update_cards_height()
 
 
 func flip() -> void:

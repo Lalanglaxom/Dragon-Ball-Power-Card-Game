@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://13blktp2af35"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_41m7f"]
-[ext_resource type="Texture2D" uid="uid://dorv1vmq3fks6" path="res://cards/images/battle_Jiren_The_Gray.png" id="1_e6d1o"]
+[ext_resource type="Texture2D" uid="uid://d4jc776elkw77" path="res://cards/images/battle_Jiren_The_Gray.jpeg" id="1_e6d1o"]
 
 [resource]
 script = ExtResource("1_41m7f")

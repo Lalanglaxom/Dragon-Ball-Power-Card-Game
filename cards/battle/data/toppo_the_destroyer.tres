@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://vq66juhk72ts"]
 
-[ext_resource type="Texture2D" uid="uid://dmo7t6vs1xjmw" path="res://cards/images/battle_Toppo_the_Destroyer.png" id="1_0fe5r"]
+[ext_resource type="Texture2D" uid="uid://beejorspbjn6t" path="res://cards/images/battle_Toppo_the_Destroyer.jpeg" id="1_0fe5r"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_mvn4g"]
 
 [resource]

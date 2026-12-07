@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://drpuximsyfcrl"]
 
-[ext_resource type="Texture2D" uid="uid://oigqygccnkv4" path="res://cards/images/effect_Merrus.png" id="1_drfsq"]
+[ext_resource type="Texture2D" uid="uid://y140gu5gyivi" path="res://cards/images/effect_Merrus.jpeg" id="1_drfsq"]
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_qh76r"]
 
 [resource]

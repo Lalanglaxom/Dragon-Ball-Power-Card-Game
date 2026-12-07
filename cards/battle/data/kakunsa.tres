@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://b4fxsol7m61x2"]
 
-[ext_resource type="Texture2D" uid="uid://u22bltxbemp8" path="res://cards/images/battle_Kakunsa.png" id="1_c5btl"]
+[ext_resource type="Texture2D" uid="uid://bx0btri7cm120" path="res://cards/images/battle_Kakunsa.jpeg" id="1_c5btl"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_fht85"]
 
 [resource]

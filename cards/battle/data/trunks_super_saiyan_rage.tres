@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cer8v3rc0xd6k"]
 
-[ext_resource type="Texture2D" uid="uid://pe3eyyo1sxx5" path="res://cards/images/battle_Trunks_Super_Saiyan_Rage.png" id="1_6srlf"]
+[ext_resource type="Texture2D" uid="uid://bpnf7oxsisv8t" path="res://cards/images/battle_Trunks_Super_Saiyan_Rage.jpeg" id="1_6srlf"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_j4hy7"]
 
 [resource]

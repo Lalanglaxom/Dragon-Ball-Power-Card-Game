@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://bp8vjymnvq8li"]
 
-[ext_resource type="Texture2D" uid="uid://cf2w56x6vjyb5" path="res://cards/images/faux_Yor_Forger.png" id="1_ltsim"]
+[ext_resource type="Texture2D" uid="uid://x5a3dv2np8ll" path="res://cards/images/faux_Yor_Forger.jpeg" id="1_ltsim"]
 [ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="1_nbdab"]
 
 [resource]

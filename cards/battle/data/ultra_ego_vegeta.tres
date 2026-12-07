@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://x7b06sgoe3vi"]
 
-[ext_resource type="Texture2D" uid="uid://r2oimconekb4" path="res://cards/images/battle_Ultra_Ego_Vegeta.png" id="1_e35ay"]
+[ext_resource type="Texture2D" uid="uid://bgs2b0kjdxrs" path="res://cards/images/battle_Ultra_Ego_Vegeta.jpeg" id="1_e35ay"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_yhjfn"]
 
 [resource]

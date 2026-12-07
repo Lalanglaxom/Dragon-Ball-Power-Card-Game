@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://n0r65mj7mw5c"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_kp032"]
-[ext_resource type="Texture2D" uid="uid://0pinpnoc5766" path="res://cards/images/battle_Bounty_Hunter_Granolah.png" id="1_rtocs"]
+[ext_resource type="Texture2D" uid="uid://i6tdgcbkopol" path="res://cards/images/battle_Bounty_Hunter_Granolah.jpeg" id="1_rtocs"]
 
 [resource]
 script = ExtResource("1_kp032")

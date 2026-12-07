@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://daryo4jh5ebrd"]
 
-[ext_resource type="Texture2D" uid="uid://vskao7ui1cxa" path="res://cards/images/battle_Cumber_Full_Power.png" id="1_qfx5j"]
+[ext_resource type="Texture2D" uid="uid://cyu56xdsrdnpo" path="res://cards/images/battle_Cumber_Full_Power.jpeg" id="1_qfx5j"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_yb4df"]
 
 [resource]

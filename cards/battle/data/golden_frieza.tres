@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bw7niyag7p167"]
 
-[ext_resource type="Texture2D" uid="uid://dx1jyyfql46wg" path="res://cards/images/battle_Golden_Frieza.png" id="1_sjo3y"]
+[ext_resource type="Texture2D" uid="uid://hno4wfcrdohk" path="res://cards/images/battle_Golden_Frieza.jpeg" id="1_sjo3y"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_tucti"]
 
 [resource]

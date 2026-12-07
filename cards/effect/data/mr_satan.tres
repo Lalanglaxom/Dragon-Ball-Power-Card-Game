@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://c2c61hshf21g7"]
 
-[ext_resource type="Texture2D" uid="uid://bt0ekbmvhmcpx" path="res://cards/images/effect_Mr_Satan.png" id="1_g48mx"]
+[ext_resource type="Texture2D" uid="uid://bepmmilq4ffih" path="res://cards/images/effect_Mr_Satan.jpeg" id="1_g48mx"]
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_xg8ny"]
 
 [resource]

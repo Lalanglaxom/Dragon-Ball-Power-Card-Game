@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://cwvaxyacfqy8n"]
 
 [ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="1_h4x2a"]
-[ext_resource type="Texture2D" uid="uid://b7yrsd0d1t3gh" path="res://cards/images/faux_Marin_Kitagawa.png" id="1_q366d"]
+[ext_resource type="Texture2D" uid="uid://cvllv78skvtn7" path="res://cards/images/faux_Marin_Kitagawa.jpeg" id="1_q366d"]
 
 [resource]
 script = ExtResource("1_h4x2a")

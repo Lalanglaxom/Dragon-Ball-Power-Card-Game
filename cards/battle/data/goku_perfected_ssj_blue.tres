@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://8h2irkuimm84"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_36nen"]
-[ext_resource type="Texture2D" uid="uid://b6vl74cgw6abh" path="res://cards/images/battle_Goku_Perfected_SSJ_Blue.png" id="1_hhaop"]
+[ext_resource type="Texture2D" uid="uid://ye2xv8x3xr1e" path="res://cards/images/battle_Goku_Perfected_SSJ_Blue.jpeg" id="1_hhaop"]
 
 [resource]
 script = ExtResource("1_36nen")

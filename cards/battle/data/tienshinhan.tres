@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://drijao6mi24aw"]
 
-[ext_resource type="Texture2D" uid="uid://c41blwgx5c3mu" path="res://cards/images/battle_Tienshinhan.png" id="1_2cpcr"]
+[ext_resource type="Texture2D" uid="uid://0cpd2yc3yv7q" path="res://cards/images/battle_Tienshinhan.jpeg" id="1_2cpcr"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_5hwyk"]
 
 [resource]

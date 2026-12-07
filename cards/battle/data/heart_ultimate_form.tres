@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bwmd24m4fv4d1"]
 
-[ext_resource type="Texture2D" uid="uid://c4ifryf1o58k1" path="res://cards/images/battle_Heart_Ultimate_Form.png" id="1_dtfjq"]
+[ext_resource type="Texture2D" uid="uid://genqorif6m2k" path="res://cards/images/battle_Heart_Ultimate_Form.jpeg" id="1_dtfjq"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_y70s5"]
 
 [resource]

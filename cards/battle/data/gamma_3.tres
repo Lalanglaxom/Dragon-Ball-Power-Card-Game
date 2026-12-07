@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://x48mxnu70uc5"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_q5ivb"]
-[ext_resource type="Texture2D" uid="uid://c3u6rsox0ajxa" path="res://cards/images/battle_Gamma_3.png" id="1_v46nq"]
+[ext_resource type="Texture2D" uid="uid://dx8xkai8sld0h" path="res://cards/images/battle_Gamma_3.jpeg" id="1_v46nq"]
 
 [resource]
 script = ExtResource("1_q5ivb")

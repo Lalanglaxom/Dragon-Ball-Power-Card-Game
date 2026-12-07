@@ -253,18 +253,22 @@ func _rewrite_csv_image_column() -> void:
 	if read_file == null:
 		push_error("Cannot open CSV: " + error_string(FileAccess.get_open_error()))
 		return
-		
+
 	var first_line := read_file.get_line()
 	var delimiter := ";" if first_line.count(";") > first_line.count(",") else ","
-	read_file.seek(0) # Rewind back to header row
+	read_file.seek(0)
 
 	var rows: Array[PackedStringArray] = []
 	while not read_file.eof_reached():
 		var row := read_file.get_csv_line(delimiter)
 		if row.is_empty() or (row.size() == 1 and row[0] == ""):
 			continue
-		if row.size() >= 10:
-			row[10] = row[10].replace("\\", "/").replace("D:/baiGoku/cards", "res://cards/images")
+		if row.size() > 10:
+			var raw_path: String = row[10].strip_edges().replace("\\", "/")
+			if not raw_path.begins_with("res://"):
+				row[10] = (raw_path
+					.replacen("D:/baiGoku/cards_print_ready/", "res://cards/images/")
+					.replacen("D:/baiGoku/cards/", "res://cards/images/"))
 		rows.append(row)
 	read_file.close()
 
@@ -272,11 +276,11 @@ func _rewrite_csv_image_column() -> void:
 	if write_file == null:
 		push_error("Cannot write CSV: " + error_string(FileAccess.get_open_error()))
 		return
+
 	for row in rows:
 		write_file.store_csv_line(row, delimiter)
 	write_file.close()
 
-	print("Rewrote column 10 image paths cleanly in: " + CARD_CSV_PATH)
 
 # --- 4 Card Type Parsers ---
 # Columns: [0]Type, [1]Name, [2]Power, [3]Desc, [4]Age, [5]Race, [6]Ki, [7]Moral, [8]Lore, [9]ImagePath
@@ -306,6 +310,7 @@ func _parse_battler(row: PackedStringArray, save_path: String) -> BattlerData:
 	
 	if image_path != "" and ResourceLoader.exists(image_path):
 		card.preview_texture = load(image_path)
+		print(card.preview_texture)
 	
 	return card
 

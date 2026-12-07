@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://cqdi3e0oem8wu"]
 
-[ext_resource type="Texture2D" uid="uid://d3wft14g4343f" path="res://cards/images/faux_Kobeni_Higashiyama.png" id="1_dnrlr"]
+[ext_resource type="Texture2D" uid="uid://uqv8gt35m7au" path="res://cards/images/faux_Kobeni_Higashiyama.jpeg" id="1_dnrlr"]
 [ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="1_i1oj6"]
 
 [resource]

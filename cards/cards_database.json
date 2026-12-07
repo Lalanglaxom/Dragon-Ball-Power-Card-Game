@@ -1586,7 +1586,7 @@
 		"moral": "Good",
 		"path": "res://cards/faux/data/nigolet_everplantation.tres",
 		"power": 0,
-		"race": "Spirit",
+		"race": "Human",
 		"type": "faux"
 	},
 	{
@@ -1606,7 +1606,7 @@
 		"moral": "Good",
 		"path": "res://cards/faux/data/torisaki_kurumi.tres",
 		"power": 0,
-		"race": "Human",
+		"race": "Spirit",
 		"type": "faux"
 	},
 	{

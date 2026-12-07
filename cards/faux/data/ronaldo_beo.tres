@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://cci54hkrw0tho"]
 
-[ext_resource type="Texture2D" uid="uid://b76n4t8b42887" path="res://cards/images/faux_Ronaldo_Beo.png" id="1_jxswy"]
+[ext_resource type="Texture2D" uid="uid://cd8tb7npr2vd3" path="res://cards/images/faux_Ronaldo_Beo.jpeg" id="1_jxswy"]
 [ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="2_m3nyb"]
 
 [resource]

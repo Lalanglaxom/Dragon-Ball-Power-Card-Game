@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://b10dkwryr8v2o"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_nfmem"]
-[ext_resource type="Texture2D" uid="uid://py27unkk0jnj" path="res://cards/images/battle_Vegito_Super_Saiyan_Blue.png" id="1_uasle"]
+[ext_resource type="Texture2D" uid="uid://boiualv40phxq" path="res://cards/images/battle_Vegito_Super_Saiyan_Blue.jpeg" id="1_uasle"]
 
 [resource]
 script = ExtResource("1_nfmem")

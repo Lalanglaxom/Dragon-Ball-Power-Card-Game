@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://chym87gq1r8mg"]
 
-[ext_resource type="Texture2D" uid="uid://ddip3qkwdv321" path="res://cards/images/battle_Vegeta_SSJ4_Limit_Breaker.png" id="1_dw3mn"]
+[ext_resource type="Texture2D" uid="uid://bgu6aqhquhoga" path="res://cards/images/battle_Vegeta_SSJ4_Limit_Breaker.jpeg" id="1_dw3mn"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_hveql"]
 
 [resource]

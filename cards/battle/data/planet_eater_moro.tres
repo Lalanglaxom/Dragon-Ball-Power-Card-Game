@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://d00i27vwbwn37"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_306cb"]
-[ext_resource type="Texture2D" uid="uid://dwrhqe1vwjbvw" path="res://cards/images/battle_Planet-Eater_Moro.png" id="1_e13rt"]
+[ext_resource type="Texture2D" uid="uid://dxfptv34525f3" path="res://cards/images/battle_Planet-Eater_Moro.jpeg" id="1_e13rt"]
 
 [resource]
 script = ExtResource("1_306cb")

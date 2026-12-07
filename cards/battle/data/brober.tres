@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://q7wtcjwpnt0b"]
 
-[ext_resource type="Texture2D" uid="uid://c2myf712gxlxn" path="res://cards/images/battle_Brober.png" id="1_oum0q"]
+[ext_resource type="Texture2D" uid="uid://d05ej4g6wl5p4" path="res://cards/images/battle_Brober.jpeg" id="1_oum0q"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_u8rpc"]
 
 [resource]

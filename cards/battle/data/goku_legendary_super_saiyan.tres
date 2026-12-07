@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://c0sr637hhn0vn"]
 
-[ext_resource type="Texture2D" uid="uid://ul3riqpee804" path="res://cards/images/battle_Goku_Legendary_Super_Saiyan.png" id="1_iqhpy"]
+[ext_resource type="Texture2D" uid="uid://x8jx1px2oina" path="res://cards/images/battle_Goku_Legendary_Super_Saiyan.jpeg" id="1_iqhpy"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="2_ew2ah"]
 
 [resource]

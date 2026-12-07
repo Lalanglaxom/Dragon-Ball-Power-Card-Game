@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://cmfgl1h8jab5s" path="res://cards/script/card_3d.gd" id="1_ixhj2"]
 [ext_resource type="Resource" uid="uid://ongnqixn62pl" path="res://cards/battle/data/perfect_cell_max.tres" id="2_t3ouw"]
 [ext_resource type="Texture2D" uid="uid://bpmpexkxhvyap" path="res://cards/back.png" id="3_ixhj2"]
-[ext_resource type="Texture2D" uid="uid://bujh46l1er4qi" path="res://cards/images/faux_Hutao.png" id="3_t3ouw"]
+[ext_resource type="Texture2D" uid="uid://db1wpjs7fixfr" path="res://cards/images/battle_Gogeta_Super_Saiyan.jpeg" id="3_t3ouw"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_5tc7q"]
 size = Vector3(1, 0.01, 1.4)
@@ -111,6 +111,7 @@ font = SubResource("SystemFont_fsas2")
 font_size = 64
 
 [node name="ZoneRayCast" type="RayCast3D" parent="." unique_id=789099738]
+target_position = Vector3(0, -2, 0)
 collision_mask = 2
 collide_with_areas = true
 collide_with_bodies = false

@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://drjhp8pxrn3gg"]
 
-[ext_resource type="Texture2D" uid="uid://b70666vp6yver" path="res://cards/images/battle_Demon_God_Demigra.png" id="1_a3lv6"]
+[ext_resource type="Texture2D" uid="uid://db78mwveolsqo" path="res://cards/images/battle_Demon_God_Demigra.jpeg" id="1_a3lv6"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_b5r7w"]
 
 [resource]

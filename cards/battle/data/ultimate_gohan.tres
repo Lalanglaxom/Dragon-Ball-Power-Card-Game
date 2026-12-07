@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://hm41rdhlmgid"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_ess10"]
-[ext_resource type="Texture2D" uid="uid://cew8uxckcfhnb" path="res://cards/images/battle_Ultimate_Gohan.png" id="1_ocf5i"]
+[ext_resource type="Texture2D" uid="uid://dh5lle245dbbg" path="res://cards/images/battle_Ultimate_Gohan.jpeg" id="1_ocf5i"]
 
 [resource]
 script = ExtResource("1_ess10")

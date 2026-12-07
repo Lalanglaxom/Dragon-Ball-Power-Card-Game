@@ -28,7 +28,6 @@ var _loaded_peers: Array[int] = []
 var _deck_sent := false
 
 func _ready() -> void:
-	print("GAME SCENE READY on peer: ", multiplayer.get_unique_id(), " | Path: ", get_path())
 	if multiplayer.is_server():
 		_on_peer_playground_ready(1)
 	else:
@@ -124,7 +123,8 @@ func spawn_draw_pile_chunk(start_idx: int, chunk: Array[String]) -> void:
 		if not multiplayer.is_server():
 			card_node.side = Card3D.Side.P2
 
-		card_node.on_state_changed.connect(set_card_new_state)
+		card_node.on_state_changed.connect(update_cards_height)
+		card_node.on_card_flipped.connect(update_cards_height)
 		card_node.global_position = draw_pile_zone.global_position + Vector3(0.0, i * PILE_CARD_STEP, 0.0)
 
 		full_pile.append(card_node)
@@ -134,7 +134,7 @@ func spawn_draw_pile_chunk(start_idx: int, chunk: Array[String]) -> void:
 func update_cards_height(card_on_top: Card3D = null) -> void:
 	if card_on_top != null:
 		var parent := card_on_top.get_parent()
-		if parent in [field_zone, grave_zone, draw_pile_zone]:
+		if parent in [field_zone, grave_zone, draw_pile_zone, win_zone_p_1, win_zone_p_2, shuffle_zone]:
 			parent.move_child(card_on_top, -1)
 
 	var step := 0
@@ -201,8 +201,8 @@ func update_cards_height(card_on_top: Card3D = null) -> void:
 			step += 1
 
 
-func set_card_new_state(card: Card3D, state: Card3D.State):
-	update_cards_height(card)
+#func set_card_new_state(card: Card3D, state: Card3D.State):
+	#update_cards_height(card)
 
 
 # Called by Card3D when dropped:
@@ -236,25 +236,27 @@ func apply_card_zone(sender_id: int, card_name: String, zone_path: NodePath) -> 
 
 
 # --- ZONE SHUFFLE SYNC ---
-func broadcast_zone_shuffle(zone_path: NodePath, ordered_names: Array[String]) -> void:
-	request_zone_shuffle.rpc_id(1, zone_path, ordered_names)
+func broadcast_zone_shuffle(zone_path: NodePath, shuffle_seed: int) -> void:
+	request_zone_shuffle.rpc_id(1, zone_path, shuffle_seed)
 
 
 @rpc("any_peer", "call_local", "reliable")
-func request_zone_shuffle(zone_path: NodePath, ordered_names: Array[String]) -> void:
+func request_zone_shuffle(zone_path: NodePath, shuffle_seed: int) -> void:
 	if not multiplayer.is_server():
 		return
 	var sender_id := multiplayer.get_remote_sender_id()
-	apply_zone_shuffle.rpc(sender_id, zone_path, ordered_names)
+	if sender_id == 0:
+		sender_id = 1
+	apply_zone_shuffle.rpc(sender_id, zone_path, shuffle_seed)
 
 
 @rpc("authority", "call_local", "reliable")
-func apply_zone_shuffle(sender_id: int, zone_path: NodePath, ordered_names: Array[String]) -> void:
+func apply_zone_shuffle(sender_id: int, zone_path: NodePath, shuffle_seed: int) -> void:
 	if multiplayer.get_unique_id() == sender_id:
 		return
 	var zone := get_tree().root.get_node_or_null(zone_path) as Zone
 	if zone:
-		zone.apply_card_order(ordered_names)
+		zone.shuffle_with_seed(shuffle_seed)
 
 
 # --- ZONE FLIP SYNC ---

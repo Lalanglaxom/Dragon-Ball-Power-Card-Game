@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://drtovuljkfei"]
 
-[ext_resource type="Texture2D" uid="uid://ploi3pnrvw5j" path="res://cards/images/battle_Ikari_Broly.png" id="1_6v37g"]
+[ext_resource type="Texture2D" uid="uid://ftp6058fc1sm" path="res://cards/images/battle_Ikari_Broly.jpeg" id="1_6v37g"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_kr5uj"]
 
 [resource]

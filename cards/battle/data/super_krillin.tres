@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dmpguj5wcv6vk"]
 
-[ext_resource type="Texture2D" uid="uid://di5ffb50pgtvw" path="res://cards/images/battle_Super_Krillin.png" id="1_am7dj"]
+[ext_resource type="Texture2D" uid="uid://kgs6vahnygfe" path="res://cards/images/battle_Super_Krillin.jpeg" id="1_am7dj"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_w7wyb"]
 
 [resource]

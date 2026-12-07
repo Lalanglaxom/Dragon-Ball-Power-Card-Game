@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://b22dlbqt2bjbu"]
 
-[ext_resource type="Texture2D" uid="uid://bujh46l1er4qi" path="res://cards/images/faux_Hutao.png" id="1_jin8s"]
+[ext_resource type="Texture2D" uid="uid://bcnanugn4e2kd" path="res://cards/images/faux_Hutao.jpeg" id="1_jin8s"]
 [ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="1_n8uig"]
 
 [resource]

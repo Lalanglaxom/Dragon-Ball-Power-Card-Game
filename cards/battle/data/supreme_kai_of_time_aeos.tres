@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://clbwrg14esf6c"]
 
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_bhagf"]
-[ext_resource type="Texture2D" uid="uid://grmpp3d80qf5" path="res://cards/images/battle_Supreme_Kai_of_Time_Aeos.png" id="1_rr8uw"]
+[ext_resource type="Texture2D" uid="uid://b6r0v4om4dnb2" path="res://cards/images/battle_Supreme_Kai_of_Time_Aeos.jpeg" id="1_rr8uw"]
 
 [resource]
 script = ExtResource("1_bhagf")

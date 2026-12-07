@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://7ybl2aq4qy2k"]
 
-[ext_resource type="Texture2D" uid="uid://unqciw3nrcdw" path="res://cards/images/effect_Diem_Vuong.png" id="1_0l5c0"]
+[ext_resource type="Texture2D" uid="uid://je1rm3i72i02" path="res://cards/images/effect_Diem_Vuong.jpeg" id="1_0l5c0"]
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_e0yxn"]
 
 [resource]

@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://dbmgqbeqoki6o"]
 
-[ext_resource type="Texture2D" uid="uid://cx80uu33olmcs" path="res://cards/images/faux_Ikuto_Kita.png" id="1_uvaao"]
+[ext_resource type="Texture2D" uid="uid://di7dn2j7tujih" path="res://cards/images/faux_Ikuto_Kita.jpeg" id="1_uvaao"]
 [ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="1_yl3vj"]
 
 [resource]

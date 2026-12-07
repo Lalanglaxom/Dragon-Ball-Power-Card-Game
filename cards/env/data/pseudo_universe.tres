@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="EnvData" format=3 uid="uid://b2aiv32y5tg7h"]
 
-[ext_resource type="Texture2D" uid="uid://b4fki3f6laf6j" path="res://cards/images/environment_Pseudo_Universe.png" id="1_e1w3c"]
+[ext_resource type="Texture2D" uid="uid://dmophddi6n65d" path="res://cards/images/environment_Pseudo_Universe.jpeg" id="1_e1w3c"]
 [ext_resource type="Script" uid="uid://blypn4o0mhjhx" path="res://cards/script/env_data.gd" id="1_p0nvs"]
 
 [resource]

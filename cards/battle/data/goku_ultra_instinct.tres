@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://brlyh73dxwpsk"]
 
-[ext_resource type="Texture2D" uid="uid://bxkb1dpgc85xg" path="res://cards/images/battle_Goku_Ultra_Instinct.png" id="1_e85sa"]
+[ext_resource type="Texture2D" uid="uid://b4dgj2bsmcl6o" path="res://cards/images/battle_Goku_Ultra_Instinct.jpeg" id="1_e85sa"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_udxww"]
 
 [resource]

@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://6hh1d7q2h6ys"]
 
-[ext_resource type="Texture2D" uid="uid://dxhn2iyjicdiq" path="res://cards/images/effect_Toki_Toki.png" id="1_6n5pv"]
+[ext_resource type="Texture2D" uid="uid://8hhxb1vv5osv" path="res://cards/images/effect_Toki_Toki.jpeg" id="1_6n5pv"]
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_sif13"]
 
 [resource]

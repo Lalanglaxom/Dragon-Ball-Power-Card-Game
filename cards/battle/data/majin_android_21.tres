@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://c12k5tej2npo1"]
 
-[ext_resource type="Texture2D" uid="uid://bt76y6e87i6aw" path="res://cards/images/battle_Majin_Android_21.png" id="1_c1qi6"]
+[ext_resource type="Texture2D" uid="uid://dcrpt8ot7j5a0" path="res://cards/images/battle_Majin_Android_21.jpeg" id="1_c1qi6"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_l3mi1"]
 
 [resource]

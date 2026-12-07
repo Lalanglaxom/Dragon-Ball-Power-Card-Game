@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://cnnkdjwm5j7qh"]
 
-[ext_resource type="Texture2D" uid="uid://kqjdc17u48wi" path="res://cards/images/battle_Supreme_Kai_Shin.png" id="1_0kmc7"]
+[ext_resource type="Texture2D" uid="uid://c81avk8a4tbih" path="res://cards/images/battle_Supreme_Kai_Shin.jpeg" id="1_0kmc7"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_3v1gy"]
 
 [resource]

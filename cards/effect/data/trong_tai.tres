@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://bb4dxyr4xbfa1"]
 
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_jyhy5"]
-[ext_resource type="Texture2D" uid="uid://ddxbjp636y0qm" path="res://cards/images/effect_Trong_Tai.png" id="1_w3mio"]
+[ext_resource type="Texture2D" uid="uid://bepfnl33t1fd7" path="res://cards/images/effect_Trong_Tai.jpeg" id="1_w3mio"]
 
 [resource]
 script = ExtResource("1_jyhy5")

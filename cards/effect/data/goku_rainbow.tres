@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://bngbih5qtjnuu"]
 
-[ext_resource type="Texture2D" uid="uid://bfhgyv2long17" path="res://cards/images/effect_Goku_rainbow.png" id="1_gneet"]
+[ext_resource type="Texture2D" uid="uid://boiykkvwrf0bb" path="res://cards/images/effect_Goku_rainbow.jpeg" id="1_gneet"]
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_ultyd"]
 
 [resource]

@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://dpm43ag3ulyap"]
 
-[ext_resource type="Texture2D" uid="uid://csk1neb3f0xdt" path="res://cards/images/battle_Bulma.png" id="1_assyb"]
+[ext_resource type="Texture2D" uid="uid://33yn7u6cftsa" path="res://cards/images/battle_Bulma.jpeg" id="1_assyb"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_jseh1"]
 
 [resource]

@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="FauxData" format=3 uid="uid://7b5geducc3lu"]
 
-[ext_resource type="Texture2D" uid="uid://1f8cwxnxsbh0" path="res://cards/images/faux_Tang_Tran_Khanh_Dung.png" id="1_t3js3"]
+[ext_resource type="Texture2D" uid="uid://dglve0r2ehror" path="res://cards/images/faux_Tang_Tran_Khanh_Dung.jpeg" id="1_t3js3"]
 [ext_resource type="Script" uid="uid://bpkve56ipvdtw" path="res://cards/script/faux_data.gd" id="2_gomxo"]
 
 [resource]

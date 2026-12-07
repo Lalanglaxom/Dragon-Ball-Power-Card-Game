@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://c7fot7tbq1kma"]
 
-[ext_resource type="Texture2D" uid="uid://iurbe341gqg8" path="res://cards/images/battle_Super_Fu.png" id="1_c4ekl"]
+[ext_resource type="Texture2D" uid="uid://mv03r4dvqs71" path="res://cards/images/battle_Super_Fu.jpeg" id="1_c4ekl"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_fr2ku"]
 
 [resource]

@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://boa2vaahn8838"]
 
-[ext_resource type="Texture2D" uid="uid://cry00xrrkrkw7" path="res://cards/images/battle_Dark_King_Mechikabura.png" id="1_cvf64"]
+[ext_resource type="Texture2D" uid="uid://ba7efmwea0427" path="res://cards/images/battle_Dark_King_Mechikabura.jpeg" id="1_cvf64"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_ekgvp"]
 
 [resource]

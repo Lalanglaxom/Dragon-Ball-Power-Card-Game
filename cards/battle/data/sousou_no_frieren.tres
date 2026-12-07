@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://brqo6jibw78y4"]
 
-[ext_resource type="Texture2D" uid="uid://bqohnp2swhsil" path="res://cards/images/battle_Sousou_no_Frieren.png" id="1_5ssjs"]
+[ext_resource type="Texture2D" uid="uid://b3sdjcwtsl35j" path="res://cards/images/battle_Sousou_no_Frieren.jpeg" id="1_5ssjs"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_pjgrc"]
 
 [resource]

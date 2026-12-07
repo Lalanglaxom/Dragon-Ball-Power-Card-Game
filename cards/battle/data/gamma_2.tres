@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://wippa37s0ljx"]
 
-[ext_resource type="Texture2D" uid="uid://d0bxboe4p343u" path="res://cards/images/battle_Gamma_2.png" id="1_gh1k0"]
+[ext_resource type="Texture2D" uid="uid://b565qxw8jguve" path="res://cards/images/battle_Gamma_2.jpeg" id="1_gh1k0"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_xrlmq"]
 
 [resource]

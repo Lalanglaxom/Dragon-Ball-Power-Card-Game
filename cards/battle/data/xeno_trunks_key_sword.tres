@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://h2uvn1jx6err"]
 
-[ext_resource type="Texture2D" uid="uid://cpyn2ne0oq2vn" path="res://cards/images/battle_Xeno_Trunks_Key_Sword.png" id="1_fmgdr"]
+[ext_resource type="Texture2D" uid="uid://dts1ftdxysk4g" path="res://cards/images/battle_Xeno_Trunks_Key_Sword.jpeg" id="1_fmgdr"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_ntcgm"]
 
 [resource]

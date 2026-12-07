@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://hh8u1ar4mx6i"]
 
-[ext_resource type="Texture2D" uid="uid://c23ivkocm3qnx" path="res://cards/images/battle_Babidi.png" id="1_175u8"]
+[ext_resource type="Texture2D" uid="uid://bk2770tw1pgvm" path="res://cards/images/battle_Babidi.jpeg" id="1_175u8"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_tm5m5"]
 
 [resource]

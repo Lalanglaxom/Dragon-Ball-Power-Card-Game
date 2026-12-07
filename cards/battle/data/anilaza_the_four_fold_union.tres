@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bdcaou1ty3xxp"]
 
-[ext_resource type="Texture2D" uid="uid://bp4vb3fydyciu" path="res://cards/images/battle_Anilaza_The_Four-Fold_Union.png" id="1_jkwcu"]
+[ext_resource type="Texture2D" uid="uid://d0wl6eg8b3p3v" path="res://cards/images/battle_Anilaza_The_Four-Fold_Union.jpeg" id="1_jkwcu"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_o12u3"]
 
 [resource]

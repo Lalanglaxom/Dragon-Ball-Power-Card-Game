@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://bhlv8dcdyyqia"]
 
-[ext_resource type="Texture2D" uid="uid://4kbt7u5o2b5g" path="res://cards/images/battle_Vidro_of_the_Glass_Tribe.png" id="1_arrxe"]
+[ext_resource type="Texture2D" uid="uid://dskhyxq1wp0h1" path="res://cards/images/battle_Vidro_of_the_Glass_Tribe.jpeg" id="1_arrxe"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_ixkam"]
 
 [resource]

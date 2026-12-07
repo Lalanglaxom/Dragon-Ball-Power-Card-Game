@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="BattlerData" format=3 uid="uid://da8rqkvo68ilk"]
 
-[ext_resource type="Texture2D" uid="uid://c4lw2ycwm4p3j" path="res://cards/images/battle_God_of_Time_Aenoa.png" id="1_ca20c"]
+[ext_resource type="Texture2D" uid="uid://bq78qidnatyyq" path="res://cards/images/battle_God_of_Time_Aenoa.jpeg" id="1_ca20c"]
 [ext_resource type="Script" uid="uid://m5otkw6x5jc5" path="res://cards/script/battle_data.gd" id="1_k80cx"]
 
 [resource]

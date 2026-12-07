@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="EffectData" format=3 uid="uid://dr54cfe07pr4h"]
 
-[ext_resource type="Texture2D" uid="uid://b5t4dya45pqhr" path="res://cards/images/effect_Beerus.png" id="1_bvhu7"]
+[ext_resource type="Texture2D" uid="uid://4p4s6he7ova1" path="res://cards/images/effect_Beerus.jpeg" id="1_bvhu7"]
 [ext_resource type="Script" uid="uid://dofrhhqqq0q6" path="res://cards/script/effect_data.gd" id="1_hbb7c"]
 
 [resource]
