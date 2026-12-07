@@ -28,7 +28,6 @@ run/max_fps=100
 boot_splash/bg_color=Color(0, 0, 0, 1)
 boot_splash/show_image=false
 boot_splash/stretch_mode=0
-boot_splash/image="res://hud/texture/dragonball.png"
 config/icon="res://icon.png"
 
 [autoload]
