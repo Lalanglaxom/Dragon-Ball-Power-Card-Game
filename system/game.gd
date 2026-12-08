@@ -18,6 +18,7 @@ const CARD_3D = preload("uid://bktr32a4r1ojo")
 
 @onready var camera_player: Camera3D = $CamHolder/CameraPlayer
 @onready var camera_opp: Camera3D = $CamHolder/CameraOpp
+@onready var background: MeshInstance3D = $Background
 
 var full_pile: Array[Card3D] = []
 
@@ -26,12 +27,15 @@ const BATCH_SIZE := 5
 var _loaded_peers: Array[int] = []
 
 var _deck_sent := false
+@onready var player: Player = $Player
 
 func _ready() -> void:
 	if multiplayer.is_server():
 		_on_peer_playground_ready(1)
 	else:
 		camera_opp.current = true
+		background.rotate_y(deg_to_rad(180))
+		
 		# Keep notifying host every 0.5s until we actually receive cards
 		_handshake_loop()
 

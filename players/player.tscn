@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://by3fc084wfy47" path="res://players/hud.gd" id="2_i6aj8"]
 [ext_resource type="Texture2D" uid="uid://6h4jw2b27ha1" path="res://hud/button/rotate_ccw.png" id="3_wu7mp"]
 [ext_resource type="Texture2D" uid="uid://bc50xgq0xkl7r" path="res://hud/button/perspective-dice-six-faces-four.svg" id="4_60y4r"]
+[ext_resource type="PackedScene" uid="uid://bkbm581jmpsx8" path="res://hud/chat_box.tscn" id="5_g8xtg"]
 
 [sub_resource type="SystemFont" id="SystemFont_l271l"]
 font_names = PackedStringArray("Century Gothic")
@@ -63,8 +64,12 @@ corner_detail = 5
 font_names = PackedStringArray("Leelawadee")
 subpixel_positioning = 0
 
+[sub_resource type="SystemFont" id="SystemFont_g8xtg"]
+font_names = PackedStringArray("Cambria")
+
 [node name="Player" type="Node" unique_id=1164593419 groups=["Player"]]
 script = ExtResource("1_jnab5")
+player_name = "Nguoi Moi"
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=637057904]
 script = ExtResource("2_i6aj8")
@@ -219,7 +224,7 @@ layout_mode = 2
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 theme_override_fonts/font = SubResource("SystemFont_l271l")
-theme_override_font_sizes/font_size = 16
+theme_override_font_sizes/font_size = 24
 theme_override_styles/normal = SubResource("StyleBoxFlat_l271l")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_wu7mp")
 theme_override_styles/hover = SubResource("StyleBoxFlat_i6aj8")
@@ -246,14 +251,34 @@ offset_bottom = 45.0
 focus_mode = 0
 text = "Xem Bài Úp"
 
-[node name="Message" type="Label" parent="." unique_id=1433466402]
-visible = false
-offset_left = 467.0
-offset_top = 22.0
-offset_right = 746.0
-offset_bottom = 87.0
-theme_override_font_sizes/font_size = 47
-text = "Player 2 Join"
+[node name="ChatZone" type="VBoxContainer" parent="CanvasLayer" unique_id=1900132193]
+custom_minimum_size = Vector2(200, 200)
+custom_maximum_size = Vector2(200, 200)
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -211.0
+offset_top = 58.0
+offset_right = -11.0
+offset_bottom = 338.0
+grow_horizontal = 0
+
+[node name="ChatBox5" parent="CanvasLayer/ChatZone" unique_id=1365550194 instance=ExtResource("5_g8xtg")]
+custom_minimum_size = Vector2(250, 50)
+layout_mode = 2
+
+[node name="ChatInput" type="LineEdit" parent="CanvasLayer/ChatZone" unique_id=1841693388]
+layout_mode = 2
+theme_override_fonts/font = SubResource("SystemFont_g8xtg")
+theme_override_font_sizes/font_size = 12
+max_length = 100
+
+[node name="MenuButton" type="Button" parent="." unique_id=2035419866]
+offset_left = 1082.0
+offset_top = 15.0
+offset_right = 1135.0
+offset_bottom = 46.0
+text = "Menu"
 
 [connection signal="pressed" from="CanvasLayer/CardFieldOption/HBoxContainer/FlipButton" to="." method="_on_flip_button_pressed"]
 [connection signal="pressed" from="CanvasLayer/CardFieldOption/HBoxContainer/AllyButton" to="." method="_on_ally_button_pressed"]
@@ -264,3 +289,4 @@ text = "Player 2 Join"
 [connection signal="pressed" from="CanvasLayer/ZoneOption/HBoxContainer/FlipZoneButton" to="." method="_on_flip_zone_button_pressed"]
 [connection signal="pressed" from="CanvasLayer/ZoneOption/HBoxContainer/ShuffleZoneButton" to="." method="_on_shuffle_zone_button_pressed"]
 [connection signal="pressed" from="CanvasLayer/ViewFaceDown" to="." method="_on_view_face_down_pressed"]
+[connection signal="pressed" from="MenuButton" to="." method="_on_menu_button_pressed"]

@@ -1,6 +1,6 @@
 extends Node
 
-var Players: Array[int] = []
+var Players: Dictionary = {} # Format: { peer_id (int): player_name (String) }
 var full_pile :Array[Card3D] = []
 var expected_players = 2
 

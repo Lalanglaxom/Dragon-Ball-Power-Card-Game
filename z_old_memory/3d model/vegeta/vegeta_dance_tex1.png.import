@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c32guov02usva"
-path.s3tc="res://.godot/imported/vegeta_dance_tex2.png-e6d80a45952a8a0aa0ede8c7a2d9dfaa.s3tc.ctex"
+uid="uid://dg7nxa66d8jt8"
+path.s3tc="res://.godot/imported/vegeta_dance_tex1.png-a75a17e02f479bfa641f38ec4e03f697.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "cfbebfdd55f423ec13a463374b47ddbc"
+"md5": "b024adddee4001a6dcda1ebc4c3a0d84"
 }
 
 [deps]
 
-source_file="res://environment/3d model/vegeta/vegeta_dance_tex2.png"
-dest_files=["res://.godot/imported/vegeta_dance_tex2.png-e6d80a45952a8a0aa0ede8c7a2d9dfaa.s3tc.ctex"]
+source_file="res://z_old_memory/3d model/vegeta/vegeta_dance_tex1.png"
+dest_files=["res://.godot/imported/vegeta_dance_tex1.png-a75a17e02f479bfa641f38ec4e03f697.s3tc.ctex"]
 
 [params]
 

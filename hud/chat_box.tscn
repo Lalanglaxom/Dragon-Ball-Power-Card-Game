@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://bkbm581jmpsx8"]
+
+[ext_resource type="Script" uid="uid://bkr5k4qtfmwnh" path="res://hud/chat_box.gd" id="1_dql3u"]
+
+[sub_resource type="SystemFont" id="SystemFont_hqmga"]
+font_names = PackedStringArray("Cambria")
+
+[sub_resource type="LabelSettings" id="LabelSettings_g8xtg"]
+font = SubResource("SystemFont_hqmga")
+font_size = 9
+font_color = Color(1, 1, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_dql3u"]
+font = SubResource("SystemFont_hqmga")
+font_size = 9
+
+[node name="ChatBox" type="HBoxContainer" unique_id=1542502674]
+offset_right = 212.0
+offset_bottom = 23.0
+script = ExtResource("1_dql3u")
+
+[node name="Name" type="Label" parent="." unique_id=962595592]
+custom_minimum_size = Vector2(20, 0)
+custom_maximum_size = Vector2(100, -1)
+layout_mode = 2
+size_flags_vertical = 0
+text = "Người Moi:"
+label_settings = SubResource("LabelSettings_g8xtg")
+
+[node name="Content" type="Label" parent="." unique_id=39842498]
+custom_minimum_size = Vector2(250, 0)
+custom_maximum_size = Vector2(250, 400)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 1
+text = "addadaadsdsadád ádasdasdsadasdasdasdasdasdasdasdasdasdasd"
+label_settings = SubResource("LabelSettings_dql3u")
+autowrap_mode = 3

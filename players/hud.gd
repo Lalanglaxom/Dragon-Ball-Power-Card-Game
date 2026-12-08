@@ -14,12 +14,54 @@ var _current_preview_data: CardData = null
 
 @onready var zone_option: HBoxContainer = $ZoneOption
 
+@onready var chat_zone: VBoxContainer = $ChatZone
+@onready var chat_input: LineEdit = $ChatZone/ChatInput
+const CHAT_BOX = preload("uid://bkbm581jmpsx8")
+
 var player: Player
 
 
 func _ready() -> void:
 	desc_text.bbcode_enabled = true
 	race_text.bbcode_enabled = true
+	
+	chat_input.hide()
+	for child in chat_zone.get_children():
+		if child is LineEdit:
+			continue
+			
+		child.queue_free()
+		
+	chat_input.text_submitted.connect(_on_chat_submitted)
+
+
+func _on_chat_submitted(new_text: String) -> void:
+	if not new_text.strip_edges().is_empty():
+		add_chat_content.rpc(player.player_name, new_text)
+	chat_input.hide()
+	chat_input.clear()
+	chat_input.release_focus()
+
+
+@rpc("any_peer","call_local","reliable")
+func add_chat_content(sender_name: String, content: String):
+	var box = CHAT_BOX.instantiate() as ChatBox
+	chat_zone.add_child(box)
+	box.chat_name.text = sender_name + ":"
+	box.content.text = content
+	
+	var sender_id := multiplayer.get_remote_sender_id()
+	# When using "call_local", get_remote_sender_id() returns 0 for the local caller
+	if sender_id == 0:
+		sender_id = multiplayer.get_unique_id()
+
+	# Peer ID 1 is always the Host/Server; anyone else is a Client
+	if sender_id != 1:
+		box.chat_name.label_settings = box.chat_name.label_settings.duplicate()
+		box.chat_name.label_settings.font_color = Color.RED
+	
+	# Keep chat_input at the very bottom of chat_zone
+	chat_zone.move_child(chat_input, -1)
 
 
 func toggle_field_card_options(val: bool):

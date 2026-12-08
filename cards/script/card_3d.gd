@@ -3,7 +3,7 @@ extends Area3D
 class_name Card3D
 
 
-signal on_state_changed(card: Card3D, new_state: State)
+signal on_state_changed(card: Card3D)
 signal on_card_flipped(card: Card3D)
 
 var player: Player
@@ -207,7 +207,7 @@ func play_jump_tween() -> void:
 
 func switch_state(new_state: State):
 	state = new_state
-	on_state_changed.emit(self, state)
+	on_state_changed.emit(self)
 	update_follow_state()
 
 

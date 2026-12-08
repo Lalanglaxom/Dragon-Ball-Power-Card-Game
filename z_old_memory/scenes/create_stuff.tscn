@@ -1,6 +1,6 @@
-[gd_scene load_steps=2 format=3 uid="uid://csawnhiee0fb1"]
+[gd_scene format=3 uid="uid://csawnhiee0fb1"]
 
-[ext_resource type="Script" path="res://scenes/scripts/create_stuff.gd" id="1_mp8ma"]
+[ext_resource type="Script" uid="uid://dle8gbgdygxh0" path="res://z_old_memory/scenes/scripts/create_stuff.gd" id="1_mp8ma"]
 
 [node name="Node3D" type="Node3D"]
 script = ExtResource("1_mp8ma")

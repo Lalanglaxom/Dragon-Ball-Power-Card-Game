@@ -1,8 +1,16 @@
+@tool
 extends Area3D
 class_name Zone
 
 enum ZoneType {GRAVE, PILE, FIELD}
 @export var zone_type: ZoneType = ZoneType.PILE
+var mat: ShaderMaterial
+
+@export var zone_color: Color = Color.WHITE:
+	set(value):
+		zone_color = value
+		if is_node_ready():
+			_set_color()
 
 var is_ray_pointing: bool = true
 @onready var outline: Sprite3D = $Outline
@@ -10,12 +18,21 @@ var is_ray_pointing: bool = true
 var player: Player
 
 func _ready() -> void:
+	_set_color()
+	if Engine.is_editor_hint():
+		return
+	
 	player = get_tree().get_nodes_in_group("Player")[0]
+	outline.hide()
 
 
-#func _process(delta: float) -> void:
-	#if outline.visible:
-		#print("SHOWING")
+func _set_color():
+	if not mat:
+		mat = outline.material_override as ShaderMaterial
+		mat = mat.duplicate()
+		outline.material_override = mat
+	
+	mat.set_shader_parameter("line_color", zone_color)
 
 
 func on_ray_enter() -> void:

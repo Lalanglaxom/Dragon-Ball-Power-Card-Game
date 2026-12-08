@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c3ft1c824ffrk"
-path.s3tc="res://.godot/imported/vegeta_dance_tex3.png-0a7c025584fcea9e6644744290a58e75.s3tc.ctex"
+path.s3tc="res://.godot/imported/vegeta_dance_tex3.png-9d82057cc3c76625efaa7f29fd909146.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://environment/3d model/vegeta/vegeta_dance_tex3.png"
-dest_files=["res://.godot/imported/vegeta_dance_tex3.png-0a7c025584fcea9e6644744290a58e75.s3tc.ctex"]
+source_file="res://z_old_memory/3d model/vegeta/vegeta_dance_tex3.png"
+dest_files=["res://.godot/imported/vegeta_dance_tex3.png-9d82057cc3c76625efaa7f29fd909146.s3tc.ctex"]
 
 [params]
 

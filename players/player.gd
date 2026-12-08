@@ -2,6 +2,7 @@ extends Node
 class_name Player
 
 @export var id: int
+@export var player_name: String
 
 @export var drag_height: float = 0.5
 @export var follow_speed: float = 40.0
@@ -25,6 +26,9 @@ var zone_is_focus: Zone = null
 func _ready() -> void:
 	drag_plane = Plane(Vector3.UP, drag_height)
 	hud.player = self
+	
+	var auth_id := multiplayer.get_unique_id()
+	player_name = Globals.Players.get(auth_id, "Người Moi")
 	
 	if not multiplayer.is_server():
 		side = Card3D.Side.P2
@@ -80,6 +84,12 @@ func _unhandled_input(event: InputEvent) -> void:
 				card_is_hover.switch_state(Card3D.State.DRAG)
 				if old_state == Card3D.State.ONPILE:
 					card_is_hover.side = side
+					
+	if event is InputEventKey and event.pressed and not event.echo:
+		if event.keycode == KEY_ENTER or event.keycode == KEY_KP_ENTER:
+			hud.chat_input.show()
+			hud.chat_input.grab_focus()
+			get_viewport().set_input_as_handled()
 
 
 func _process(delta: float) -> void:
@@ -195,3 +205,7 @@ func _on_flip_zone_button_pressed() -> void:
 func _on_shuffle_zone_button_pressed() -> void:
 	zone_is_focus.shuffle()
 	hud.toggle_field_zone_options(false)
+
+
+func _on_menu_button_pressed() -> void:
+	get_tree().change_scene_to_file("res://system/main_menu.tscn")

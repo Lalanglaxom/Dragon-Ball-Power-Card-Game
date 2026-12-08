@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b8am5drfns37s"
-path="res://.godot/imported/vegeta_dance.glb-ba8446570bbfe207eea66a25d9fc98f8.scn"
+path="res://.godot/imported/vegeta_dance.glb-ad11de403436daa3b3895c033c685537.scn"
 
 [deps]
 
-source_file="res://environment/3d model/vegeta/vegeta_dance.glb"
-dest_files=["res://.godot/imported/vegeta_dance.glb-ba8446570bbfe207eea66a25d9fc98f8.scn"]
+source_file="res://z_old_memory/3d model/vegeta/vegeta_dance.glb"
+dest_files=["res://.godot/imported/vegeta_dance.glb-ad11de403436daa3b3895c033c685537.scn"]
 
 [params]
 

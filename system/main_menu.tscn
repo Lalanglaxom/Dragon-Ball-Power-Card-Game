@@ -42,7 +42,7 @@ offset_bottom = 481.0
 text = "Start Game
 "
 
-[node name="ServerNameEdit" type="LineEdit" parent="." unique_id=1833515294]
+[node name="NameEdit" type="LineEdit" parent="." unique_id=1833515294]
 custom_minimum_size = Vector2(200, 0)
 layout_mode = 0
 offset_left = 40.0
@@ -50,18 +50,17 @@ offset_top = 80.0
 offset_right = 320.63
 offset_bottom = 111.0
 theme_override_font_sizes/font_size = 16
-text = "Minecraft"
+text = "Người Moi"
 max_length = 20
 
-[node name="Label" type="Label" parent="ServerNameEdit" unique_id=685807625]
+[node name="Label" type="Label" parent="NameEdit" unique_id=685807625]
 layout_mode = 1
 offset_top = -32.0
 offset_right = 103.0
 offset_bottom = 17.0
 theme_override_font_sizes/font_size = 22
-text = "Server Name
+text = "Name
 "
-horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Host" type="Button" parent="." unique_id=468565620]
@@ -121,11 +120,7 @@ offset_bottom = 593.0
 theme_override_constants/v_separation = 16
 theme_override_constants/outline_size = 8
 theme_override_fonts/font = SubResource("SystemFont_bqqt6")
-item_count = 3
 fixed_column_width = 350
-item_0/text = "Ronaldo"
-item_1/text = "Messi"
-item_2/text = "Robben"
 
 [node name="QuitButton" type="Button" parent="." unique_id=1659673538]
 layout_mode = 0
@@ -145,7 +140,7 @@ offset_bottom = 70.0
 text = "Toggle Full Screen"
 
 [connection signal="pressed" from="Start" to="." method="_on_start_button_pressed"]
-[connection signal="text_changed" from="ServerNameEdit" to="." method="_on_hand_amount_text_changed"]
+[connection signal="text_changed" from="NameEdit" to="." method="_on_hand_amount_text_changed"]
 [connection signal="pressed" from="Host" to="." method="_on_host_button_pressed"]
 [connection signal="pressed" from="Join" to="." method="_on_join_button_pressed"]
 [connection signal="pressed" from="QuitButton" to="." method="_on_quit_button_pressed"]

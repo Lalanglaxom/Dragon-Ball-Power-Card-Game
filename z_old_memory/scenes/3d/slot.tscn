@@ -1,6 +1,6 @@
-[gd_scene load_steps=5 format=3 uid="uid://fhihbq6ixpx4"]
+[gd_scene format=3 uid="uid://fhihbq6ixpx4"]
 
-[ext_resource type="Script" path="res://scenes/3d/slot.gd" id="1_dnq2c"]
+[ext_resource type="Script" uid="uid://1hwruku0ensw" path="res://z_old_memory/scenes/3d/slot.gd" id="1_dnq2c"]
 [ext_resource type="SystemFont" uid="uid://u2gscpfvqfcr" path="res://environment/power_font.tres" id="4_buhie"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nnjvd"]

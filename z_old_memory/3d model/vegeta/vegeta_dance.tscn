@@ -1,6 +1,6 @@
-[gd_scene load_steps=2 format=3 uid="uid://bbp1jqii210lk"]
+[gd_scene format=3 uid="uid://bbp1jqii210lk"]
 
-[ext_resource type="PackedScene" uid="uid://b8am5drfns37s" path="res://environment/3d model/vegeta/vegeta_dance.glb" id="1_c3sla"]
+[ext_resource type="PackedScene" uid="uid://b8am5drfns37s" path="res://z_old_memory/3d model/vegeta/vegeta_dance.glb" id="1_c3sla"]
 
 [node name="vegeta_dance" instance=ExtResource("1_c3sla")]
 

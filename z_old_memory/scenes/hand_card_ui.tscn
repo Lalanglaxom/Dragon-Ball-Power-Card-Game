@@ -1,6 +1,6 @@
-[gd_scene load_steps=2 format=3 uid="uid://by8nuncu56nl0"]
+[gd_scene format=3 uid="uid://by8nuncu56nl0"]
 
-[ext_resource type="PackedScene" uid="uid://cnivjgxf0idvg" path="res://scenes/card_2d.tscn" id="1_8tkiw"]
+[ext_resource type="PackedScene" uid="uid://cnivjgxf0idvg" path="res://z_old_memory/scenes/card_2d.tscn" id="1_8tkiw"]
 
 [node name="HandCardUI" type="Control"]
 custom_minimum_size = Vector2(0, 603)
