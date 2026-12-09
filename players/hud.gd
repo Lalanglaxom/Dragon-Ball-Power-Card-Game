@@ -19,8 +19,8 @@ const MAX_MESSAGES := 12
 @onready var view_face_down: CheckButton = $ViewFaceDown
 
 # Card Search & Summon
-@onready var results_box: VBoxContainer = $"../ResultsVBox"
-@onready var search_input: LineEdit = $"../ResultsVBox/SearchInput"
+@onready var results_box: VBoxContainer = $ResultsVBox
+@onready var search_input: LineEdit = $ResultsVBox/SearchInput
 
 # Chat
 @onready var chat_zone: VBoxContainer = $ChatZone
@@ -53,7 +53,7 @@ func _ready() -> void:
 	search_input.text_submitted.connect(_on_search_submitted)
 
 func clear():
-	#results_box.hide()
+	search_input.release_focus()
 	chat_input.hide()
 	card_field_option.hide()
 	zone_option.hide()

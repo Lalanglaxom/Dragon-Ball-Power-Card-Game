@@ -255,6 +255,7 @@ text = "Xem Bài Úp"
 [node name="ChatZone" type="VBoxContainer" parent="CanvasLayer" unique_id=1900132193]
 custom_minimum_size = Vector2(200, 200)
 custom_maximum_size = Vector2(200, 600)
+propagate_maximum_size = false
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
@@ -272,31 +273,31 @@ layout_mode = 2
 layout_mode = 2
 theme_override_fonts/font = SubResource("SystemFont_g8xtg")
 theme_override_font_sizes/font_size = 12
-max_length = 100
+max_length = 60
 
-[node name="MenuButton" type="Button" parent="." unique_id=2035419866]
+[node name="MenuButton" type="Button" parent="CanvasLayer" unique_id=2035419866]
 offset_left = 1082.0
 offset_top = 15.0
 offset_right = 1135.0
 offset_bottom = 46.0
 text = "Menu"
 
-[node name="SpawnButton" type="Button" parent="." unique_id=469190662]
+[node name="SpawnButton" type="Button" parent="CanvasLayer" unique_id=469190662]
 offset_left = 228.0
 offset_top = 15.0
 offset_right = 281.0
 offset_bottom = 46.0
-mouse_filter = 2
 text = "Tạo"
 
-[node name="ResultsVBox" type="VBoxContainer" parent="." unique_id=1909889706]
+[node name="ResultsVBox" type="VBoxContainer" parent="CanvasLayer" unique_id=1909889706]
 custom_minimum_size = Vector2(260, 0)
 offset_left = 293.0
 offset_top = 15.0
 offset_right = 553.0
 offset_bottom = 55.0
+mouse_filter = 2
 
-[node name="SearchInput" type="LineEdit" parent="ResultsVBox" unique_id=1142353822]
+[node name="SearchInput" type="LineEdit" parent="CanvasLayer/ResultsVBox" unique_id=1142353822]
 layout_mode = 2
 max_length = 30
 
@@ -309,5 +310,5 @@ max_length = 30
 [connection signal="pressed" from="CanvasLayer/ZoneOption/HBoxContainer/FlipZoneButton" to="." method="_on_flip_zone_button_pressed"]
 [connection signal="pressed" from="CanvasLayer/ZoneOption/HBoxContainer/ShuffleZoneButton" to="." method="_on_shuffle_zone_button_pressed"]
 [connection signal="pressed" from="CanvasLayer/ViewFaceDown" to="." method="_on_view_face_down_pressed"]
-[connection signal="pressed" from="MenuButton" to="." method="_on_menu_button_pressed"]
-[connection signal="pressed" from="SpawnButton" to="." method="_on_spawn_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/MenuButton" to="." method="_on_menu_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/SpawnButton" to="." method="_on_spawn_button_pressed"]
