@@ -69,6 +69,7 @@ data = ExtResource("2_t3ouw")
 facing = 1
 
 [node name="CardTexture" type="Node3D" parent="." unique_id=2095801443]
+transform = Transform3D(-1, -8.742278e-08, 0, 8.742278e-08, -1, 0, 0, 0, 1, 0, 0, 0)
 
 [node name="Front" type="Sprite3D" parent="CardTexture" unique_id=473156784]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
@@ -97,6 +98,7 @@ libraries/ = SubResource("AnimationLibrary_fsas2")
 
 [node name="PowerLabel" type="Label3D" parent="." unique_id=1932761383]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, -0.9)
+visible = false
 billboard = 1
 text = "69000"
 font = SubResource("SystemFont_ixhj2")
@@ -104,6 +106,7 @@ font_size = 64
 
 [node name="AgeLabel" type="Label3D" parent="." unique_id=13148847]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.59400475, 0.1, -0.8)
+visible = false
 billboard = 1
 modulate = Color(0.49411765, 1, 0.36862746, 1)
 text = "69"
@@ -118,8 +121,8 @@ collide_with_bodies = false
 debug_shape_custom_color = Color(0.84, 0, 0, 1)
 
 [node name="MultiplayerSynchronizer" type="MultiplayerSynchronizer" parent="." unique_id=774894406]
-replication_interval = 0.1
 replication_config = SubResource("SceneReplicationConfig_t3ouw")
+visibility_update_mode = 1
 
 [connection signal="input_event" from="." to="." method="_on_input_event"]
 [connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]

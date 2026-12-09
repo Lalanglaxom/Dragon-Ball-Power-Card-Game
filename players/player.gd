@@ -19,7 +19,6 @@ var zone_is_focus: Zone = null
 @onready var hud: HUD = $CanvasLayer
 
 @onready var game: Game = $".."
-@onready var message: Label = $Message
 
 @export var side = Card3D.Side.P1
 
@@ -74,6 +73,7 @@ func _unhandled_input(event: InputEvent) -> void:
 			hud.toggle_field_zone_options(false)
 			card_is_focus = null
 			zone_is_focus = null
+			hud.clear()
 			
 			if card_is_hover:
 				claim_card(card_is_hover)
@@ -81,9 +81,9 @@ func _unhandled_input(event: InputEvent) -> void:
 				is_dragging_card = true
 				
 				var old_state = card_is_hover.state
-				card_is_hover.switch_state(Card3D.State.DRAG)
 				if old_state == Card3D.State.ONPILE:
 					card_is_hover.side = side
+				card_is_hover.switch_state(Card3D.State.DRAG)
 					
 	if event is InputEventKey and event.pressed and not event.echo:
 		if event.keycode == KEY_ENTER or event.keycode == KEY_KP_ENTER:
@@ -113,12 +113,18 @@ func request_card_authority(card_name: String) -> void:
 		return
 
 	var requester_id := multiplayer.get_remote_sender_id()
+	if requester_id == 0:
+		requester_id = multiplayer.get_unique_id() # Host is 1, never 0!
 	set_card_authority.rpc(card_name, requester_id)
 
 
 # 2. Host -> Both Screens: Transfer ownership so the clicker's Synchronizer broadcasts
 @rpc("authority", "call_local", "reliable")
 func set_card_authority(card_name: String, new_owner_id: int) -> void:
+	if new_owner_id <= 0:
+		push_error("Blocked invalid authority ID: " + str(new_owner_id))
+		return
+		
 	var card := Globals.find_card_by_name(card_name)
 	if card == null:
 		return
@@ -164,12 +170,12 @@ func _handle_drag_card(delta: float):
 		dragged_card.global_position = dragged_card.global_position.lerp(target_pos, follow_speed * delta)
 
 
-func set_message(val: String = ""):
-	if val == "":
-		message.show()
-	
-	await get_tree().create_timer(2).timeout
-	message.hide()
+#func set_message(val: String = ""):
+	#if val == "":
+		#message.show()
+	#
+	#await get_tree().create_timer(2).timeout
+	#message.hide()
 
 
 func _on_flip_button_pressed() -> void:
@@ -209,3 +215,7 @@ func _on_shuffle_zone_button_pressed() -> void:
 
 func _on_menu_button_pressed() -> void:
 	get_tree().change_scene_to_file("res://system/main_menu.tscn")
+
+
+func _on_spawn_button_pressed() -> void:
+	hud.results_box.show()

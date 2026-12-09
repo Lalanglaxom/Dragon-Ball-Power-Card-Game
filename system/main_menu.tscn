@@ -143,5 +143,6 @@ text = "Toggle Full Screen"
 [connection signal="text_changed" from="NameEdit" to="." method="_on_hand_amount_text_changed"]
 [connection signal="pressed" from="Host" to="." method="_on_host_button_pressed"]
 [connection signal="pressed" from="Join" to="." method="_on_join_button_pressed"]
+[connection signal="item_selected" from="ServerList" to="." method="_on_server_selected"]
 [connection signal="pressed" from="QuitButton" to="." method="_on_quit_button_pressed"]
 [connection signal="pressed" from="ScreenButton" to="." method="_on_screen_button_pressed"]

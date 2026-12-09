@@ -4,6 +4,7 @@
 
 [sub_resource type="SystemFont" id="SystemFont_hqmga"]
 font_names = PackedStringArray("Cambria")
+subpixel_positioning = 0
 
 [sub_resource type="LabelSettings" id="LabelSettings_g8xtg"]
 font = SubResource("SystemFont_hqmga")
@@ -15,6 +16,7 @@ font = SubResource("SystemFont_hqmga")
 font_size = 9
 
 [node name="ChatBox" type="HBoxContainer" unique_id=1542502674]
+custom_maximum_size = Vector2(200, 40)
 offset_right = 212.0
 offset_bottom = 23.0
 script = ExtResource("1_dql3u")
@@ -33,6 +35,6 @@ custom_maximum_size = Vector2(250, 400)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 1
-text = "addadaadsdsadád ádasdasdsadasdasdasdasdasdasdasdasdasdasd"
+text = "adsdassdasdsadasdasdasdasdf6sad6fsad561f6as1df65a1f65asd1f65as1d6f1s6a5df16sad1f6as5fd16a5sd1f56asd1"
 label_settings = SubResource("LabelSettings_dql3u")
 autowrap_mode = 3

@@ -100,9 +100,12 @@ func _physics_process(delta: float) -> void:
 			zone_target = null
 	
 	if state == State.DRAG and is_multiplayer_authority():
-		if global_position.distance_squared_to(_last_sent_pos) > 0.0001:
-			_last_sent_pos = global_position
-			sync_position_drag.rpc(global_position)
+		#_drag_sync_timer += delta
+		#if _drag_sync_timer >= 0.05 and \
+			#global_position.distance_squared_to(_last_sent_pos) > 0.01:
+			#_drag_sync_timer = 0.0
+			#_last_sent_pos = global_position
+		sync_position_drag.rpc(global_position)
 
 
 @rpc("any_peer", "call_remote", "unreliable_ordered", 1)
